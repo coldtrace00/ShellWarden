@@ -1,5 +1,6 @@
 // Part of AppController: opening sessions: routes, challenges, connect parameters.
 #include "AppController.h"
+#include "core/Pgp.h"
 #include "core/Shadowsocks.h"
 #include "TerminalSession.h"
 #include "core/AgentClient.h"
@@ -287,6 +288,7 @@ ConnectParams AppController::paramsFor(const QJsonObject &host, const QJsonObjec
     const QJsonObject key = findIn(kKeys, host.value(QStringLiteral("keyId")).toString());
     if (!key.isEmpty()) {
         p.privateKey = secretOf(key, QStringLiteral("privateKey"), opened).toUtf8();
+        p.privateKeyPgp = pgp::isMessage(p.privateKey);   // extra PGP layer: the worker asks GnuPG
         p.keyName = key.value(QStringLiteral("name")).toString();
         p.keyPassphrase = host.value(QStringLiteral("alwaysAskPassphrase")).toBool()
                               ? QString() : secretOf(key, QStringLiteral("passphrase"), opened);
@@ -305,6 +307,7 @@ ConnectParams AppController::paramsFor(const QJsonObject &host, const QJsonObjec
         const QJsonObject jk = findIn(kKeys, jumpHost.value(QStringLiteral("keyId")).toString());
         if (!jk.isEmpty()) {
             p.jump.privateKey = secretOf(jk, QStringLiteral("privateKey"), opened).toUtf8();
+            p.jump.privateKeyPgp = pgp::isMessage(p.jump.privateKey);
             p.jump.keyPassphrase = secretOf(jk, QStringLiteral("passphrase"), opened);
         }
     }

@@ -27,30 +27,30 @@
 <context>
     <name>AppController</name>
     <message>
-        <location filename="../src/app/AppController.cpp" line="150" />
+        <location filename="../src/app/AppController.cpp" line="151" />
         <source>Vault locked after inactivity.</source>
         <translation>Coffre verrouillé après inactivité.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="395" />
+        <location filename="../src/app/AppController.cpp" line="396" />
         <source>Passwords do not match.</source>
         <translation>Les mots de passe ne correspondent pas.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="493" />
+        <location filename="../src/app/AppController.cpp" line="494" />
         <source>New passwords do not match.</source>
         <translation>Les nouveaux mots de passe ne correspondent pas.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="892" />
+        <location filename="../src/app/AppController.cpp" line="893" />
         <location filename="../src/app/AppControllerHosts.cpp" line="75" />
         <location filename="../src/app/AppControllerHosts.cpp" line="252" />
-        <location filename="../src/app/AppControllerKeys.cpp" line="66" />
-        <location filename="../src/app/AppControllerKeys.cpp" line="109" />
+        <location filename="../src/app/AppControllerKeys.cpp" line="67" />
+        <location filename="../src/app/AppControllerKeys.cpp" line="110" />
         <location filename="../src/app/AppControllerProxies.cpp" line="125" />
-        <location filename="../src/app/AppControllerBatch.cpp" line="65" />
-        <location filename="../src/app/AppControllerBatch.cpp" line="144" />
-        <location filename="../src/app/AppControllerBatch.cpp" line="169" />
+        <location filename="../src/app/AppControllerBatch.cpp" line="66" />
+        <location filename="../src/app/AppControllerBatch.cpp" line="145" />
+        <location filename="../src/app/AppControllerBatch.cpp" line="170" />
         <source>The vault is locked.</source>
         <translation>Le coffre est verrouillé.</translation>
     </message>
@@ -71,52 +71,52 @@
         <translation>Le port doit être compris entre 1 et 65535.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="702" />
-        <location filename="../src/app/AppController.cpp" line="898" />
+        <location filename="../src/app/AppController.cpp" line="703" />
+        <location filename="../src/app/AppController.cpp" line="899" />
         <location filename="../src/app/AppControllerProtect.cpp" line="310" />
         <location filename="../src/app/AppControllerHosts.cpp" line="89" />
         <location filename="../src/app/AppControllerHosts.cpp" line="156" />
-        <location filename="../src/app/AppControllerKeys.cpp" line="97" />
-        <location filename="../src/app/AppControllerKeys.cpp" line="155" />
-        <location filename="../src/app/AppControllerKeys.cpp" line="251" />
-        <location filename="../src/app/AppControllerKeys.cpp" line="344" />
+        <location filename="../src/app/AppControllerKeys.cpp" line="98" />
+        <location filename="../src/app/AppControllerKeys.cpp" line="156" />
+        <location filename="../src/app/AppControllerKeys.cpp" line="264" />
+        <location filename="../src/app/AppControllerPgp.cpp" line="127" />
         <location filename="../src/app/AppControllerProxies.cpp" line="188" />
-        <location filename="../src/app/AppControllerBatch.cpp" line="429" />
+        <location filename="../src/app/AppControllerBatch.cpp" line="431" />
         <source>Could not save the vault.</source>
         <translation>Impossible d'enregistrer le coffre.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="162" />
+        <location filename="../src/app/AppController.cpp" line="163" />
         <source>Vault locked: the computer went to sleep</source>
         <translation>Coffre verrouillé : l'ordinateur s'est mis en veille</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="163" />
+        <location filename="../src/app/AppController.cpp" line="164" />
         <source>Vault locked: the computer was locked</source>
         <translation>Coffre verrouillé : l'ordinateur a été verrouillé</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="177" />
+        <location filename="../src/app/AppController.cpp" line="178" />
         <source>%1 %2 started</source>
         <translation>%1 %2 démarré</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="178" />
+        <location filename="../src/app/AppController.cpp" line="179" />
         <source>portable mode · %1</source>
         <translation>mode portable · %1</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="270" />
+        <location filename="../src/app/AppController.cpp" line="271" />
         <source>My theme</source>
         <translation>Mon thème</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="280" />
+        <location filename="../src/app/AppController.cpp" line="281" />
         <source>Image not found: %1</source>
         <translation>Image introuvable : %1</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="282" />
+        <location filename="../src/app/AppController.cpp" line="283" />
         <source>The image is too large (max 25 MB).</source>
         <translation>L'image est trop grande (25 Mo max).</translation>
     </message>
@@ -125,170 +125,170 @@
         <translation>Ce fichier n'est pas une image.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="287" />
+        <location filename="../src/app/AppController.cpp" line="288" />
         <source>Cannot copy the image to %1</source>
         <translation>Impossible de copier l'image vers %1</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="410" />
+        <location filename="../src/app/AppController.cpp" line="411" />
         <source>Vault created</source>
         <translation>Coffre créé</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="425" />
+        <location filename="../src/app/AppController.cpp" line="426" />
         <source>Failed unlock attempt</source>
         <translation>Échec de déverrouillage</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="430" />
+        <location filename="../src/app/AppController.cpp" line="431" />
         <source>Vault unlocked</source>
         <translation>Coffre déverrouillé</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="478" />
+        <location filename="../src/app/AppController.cpp" line="479" />
         <source>Vault locked</source>
         <translation>Coffre verrouillé</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="495" />
+        <location filename="../src/app/AppController.cpp" line="496" />
         <source>The master password must be at least 8 characters.</source>
         <translation>Le mot de passe maître doit comporter au moins 8 caractères.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="509" />
+        <location filename="../src/app/AppController.cpp" line="510" />
         <location filename="../src/app/AppControllerProtect.cpp" line="213" />
-        <location filename="../src/app/AppControllerKeys.cpp" line="292" />
+        <location filename="../src/app/AppControllerPgp.cpp" line="68" />
         <source>Not enough secure memory.</source>
         <translation>Pas assez de mémoire sécurisée.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="513" />
-        <location filename="../src/app/AppController.cpp" line="554" />
+        <location filename="../src/app/AppController.cpp" line="514" />
+        <location filename="../src/app/AppController.cpp" line="555" />
         <source>Master password change failed</source>
         <translation>Échec du changement de mot de passe maître</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="549" />
+        <location filename="../src/app/AppController.cpp" line="550" />
         <source>A protected secret could not be decrypted; nothing was changed.</source>
         <translation>Un secret protégé n'a pas pu être déchiffré ; rien n'a été modifié.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="560" />
+        <location filename="../src/app/AppController.cpp" line="561" />
         <source>Master password changed</source>
         <translation>Mot de passe maître modifié</translation>
     </message>
     <message numerus="yes">
-        <location filename="../src/app/AppController.cpp" line="561" />
+        <location filename="../src/app/AppController.cpp" line="562" />
         <source>%n backup(s) re-encrypted with the new password</source>
         <translation><numerusform>%n sauvegarde rechiffrée avec le nouveau mot de passe</numerusform><numerusform>%n sauvegardes rechiffrées avec le nouveau mot de passe</numerusform></translation>
     </message>
     <message numerus="yes">
-        <location filename="../src/app/AppController.cpp" line="564" />
+        <location filename="../src/app/AppController.cpp" line="565" />
         <source>%n older backup(s) not opened by the old password</source>
         <translation><numerusform>%n sauvegarde plus ancienne non ouverte par l'ancien mot de passe</numerusform><numerusform>%n sauvegardes plus anciennes non ouvertes par l'ancien mot de passe</numerusform></translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="670" />
+        <location filename="../src/app/AppController.cpp" line="671" />
         <source>Old backups deleted</source>
         <translation>Anciennes sauvegardes supprimées</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="672" />
+        <location filename="../src/app/AppController.cpp" line="673" />
         <source>Could not delete: %1</source>
         <translation>Suppression impossible : %1</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="777" />
+        <location filename="../src/app/AppController.cpp" line="778" />
         <source>Choose a file.</source>
         <translation>Choisissez un fichier.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="780" />
+        <location filename="../src/app/AppController.cpp" line="781" />
         <source>Cannot write %1</source>
         <translation>Impossible d'écrire %1</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="781" />
+        <location filename="../src/app/AppController.cpp" line="782" />
         <source>Vault backup saved</source>
         <translation>Sauvegarde du coffre enregistrée</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="788" />
+        <location filename="../src/app/AppController.cpp" line="789" />
         <source>Lock the vault first.</source>
         <translation>Verrouillez d'abord le coffre.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="795" />
+        <location filename="../src/app/AppController.cpp" line="796" />
         <source>Cannot move the old vault: %1</source>
         <translation>Impossible de déplacer l'ancien coffre : %1</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="800" />
+        <location filename="../src/app/AppController.cpp" line="801" />
         <source>Started over with a new vault</source>
         <translation>Nouveau départ avec un nouveau coffre</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="801" />
+        <location filename="../src/app/AppController.cpp" line="802" />
         <source>Old vault kept as %1</source>
         <translation>Ancien coffre conservé sous %1</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="823" />
+        <location filename="../src/app/AppController.cpp" line="824" />
         <source>Cannot replace the vault file.</source>
         <translation>Impossible de remplacer le fichier du coffre.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="831" />
+        <location filename="../src/app/AppController.cpp" line="832" />
         <source>Vault restored from backup</source>
         <translation>Coffre restauré depuis une sauvegarde</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="850" />
+        <location filename="../src/app/AppController.cpp" line="851" />
         <source>shorter than 19 characters</source>
         <translation>moins de 19 caractères</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="851" />
+        <location filename="../src/app/AppController.cpp" line="852" />
         <source>contains a very common password</source>
         <translation>contient un mot de passe très courant</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="852" />
+        <location filename="../src/app/AppController.cpp" line="853" />
         <source>keyboard or alphabet sequence</source>
         <translation>suite de touches ou de lettres</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="853" />
+        <location filename="../src/app/AppController.cpp" line="854" />
         <source>too many repeated characters</source>
         <translation>trop de caractères répétés</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="854" />
+        <location filename="../src/app/AppController.cpp" line="855" />
         <source>mix upper/lower case, digits and symbols</source>
         <translation>mélangez majuscules, minuscules, chiffres et symboles</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="856" />
+        <location filename="../src/app/AppController.cpp" line="857" />
         <source>Very weak</source>
         <translation>Très faible</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="856" />
+        <location filename="../src/app/AppController.cpp" line="857" />
         <source>Weak</source>
         <translation>Faible</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="856" />
+        <location filename="../src/app/AppController.cpp" line="857" />
         <source>Fair</source>
         <translation>Moyen</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="857" />
+        <location filename="../src/app/AppController.cpp" line="858" />
         <source>Good</source>
         <translation>Bon</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="857" />
+        <location filename="../src/app/AppController.cpp" line="858" />
         <source>Strong</source>
         <translation>Fort</translation>
     </message>
@@ -318,7 +318,7 @@
     </message>
     <message>
         <location filename="../src/app/AppControllerHosts.cpp" line="81" />
-        <location filename="../src/app/AppControllerSessions.cpp" line="239" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="240" />
         <source>Choose a serial port.</source>
         <translation>Choisissez un port série.</translation>
     </message>
@@ -380,87 +380,87 @@
         <translation>les hôtes qui l'utilisent se connectent en direct (ou via le proxy par défaut quand le kill switch est actif)</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="118" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="119" />
         <source>Connection check passed (master password)</source>
         <translation>Vérification de connexion réussie (mot de passe maître)</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="135" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="136" />
         <source>Connection cancelled: the master password was not entered.</source>
         <translation>Connexion annulée : le mot de passe maître n'a pas été saisi.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="159" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="160" />
         <source>This proxy no longer exists.</source>
         <translation>Ce proxy n'existe plus.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="165" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="166" />
         <source>direct</source>
         <translation>en direct</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="166" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="167" />
         <source>Route of the host changed: %1</source>
         <translation>Route de l'hôte modifiée : %1</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="168" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="169" />
         <source>%1 now connects: %2</source>
         <translation>%1 se connecte désormais : %2</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="347" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="350" />
         <source>Kill switch is on: proxy "%1" is turned off and no default proxy is set. Direct connection blocked.</source>
         <translation>Kill switch actif : le proxy « %1 » est désactivé et aucun proxy par défaut n'est défini. Connexion directe bloquée.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="363" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="366" />
         <source>The Shadowsocks route is for SSH hosts.</source>
         <translation>La route Shadowsocks est réservée aux hôtes SSH.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="435" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="438" />
         <source>This host asks for the master password.</source>
         <translation>Cet hôte demande le mot de passe maître.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="464" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="467" />
         <source>Direct · proxy "%1" is off</source>
         <translation>Direct · le proxy « %1 » est désactivé</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="1008" />
+        <location filename="../src/app/AppController.cpp" line="1009" />
         <source>Behind a jump host: checked only when you connect.</source>
         <translation>Derrière un hôte de rebond : vérifié seulement à la connexion.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="1021" />
+        <location filename="../src/app/AppController.cpp" line="1022" />
         <source>Kill switch is on: not checked directly.</source>
         <translation>Kill switch actif : pas de vérification directe.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="1028" />
+        <location filename="../src/app/AppController.cpp" line="1029" />
         <source>Via Tor: not checked in the background.</source>
         <translation>Via Tor : pas de vérification en arrière-plan.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="1029" />
+        <location filename="../src/app/AppController.cpp" line="1030" />
         <source>Via Cloudflare Tunnel: checked only when you connect.</source>
         <translation>Via Cloudflare Tunnel : vérifié seulement à la connexion.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="1034" />
+        <location filename="../src/app/AppController.cpp" line="1035" />
         <source>The proxy of this host is not complete.</source>
         <translation>Le proxy de cet hôte est incomplet.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="1059" />
+        <location filename="../src/app/AppController.cpp" line="1060" />
         <source>The port is open, but no SSH server answered.</source>
         <translation>Le port est ouvert, mais aucun serveur SSH n'a répondu.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerBatch.cpp" line="114" />
+        <location filename="../src/app/AppControllerBatch.cpp" line="115" />
         <source>Asks for the master password: enter it to include this host.</source>
         <translation>Demande le mot de passe maître : saisissez-le pour inclure cet hôte.</translation>
     </message>
@@ -512,101 +512,184 @@
         <translation> (copie)</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerKeys.cpp" line="68" />
+        <location filename="../src/app/AppControllerKeys.cpp" line="69" />
         <source>Passphrases do not match.</source>
         <translation>Les phrases secrètes ne correspondent pas.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerKeys.cpp" line="98" />
+        <location filename="../src/app/AppControllerKeys.cpp" line="99" />
         <source>Key generated</source>
         <translation>Clé générée</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerKeys.cpp" line="99" />
+        <location filename="../src/app/AppControllerKeys.cpp" line="100" />
         <source> · no passphrase</source>
         <translation> · sans phrase secrète</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerKeys.cpp" line="118" />
+        <location filename="../src/app/AppControllerKeys.cpp" line="119" />
         <source>This key is protected. Enter its passphrase.</source>
         <translation>Cette clé est protégée. Saisissez sa phrase secrète.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerKeys.cpp" line="122" />
-        <location filename="../src/app/AppControllerKeys.cpp" line="247" />
+        <location filename="../src/app/AppControllerKeys.cpp" line="123" />
+        <location filename="../src/app/AppControllerKeys.cpp" line="260" />
         <source>Wrong passphrase.</source>
         <translation>Phrase secrète incorrecte.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerKeys.cpp" line="133" />
+        <location filename="../src/app/AppControllerKeys.cpp" line="134" />
         <source>This key is already in the keychain ("%1").</source>
         <translation>Cette clé est déjà dans le trousseau (« %1 »).</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerKeys.cpp" line="159" />
+        <location filename="../src/app/AppControllerKeys.cpp" line="160" />
         <source>Key imported</source>
         <translation>Clé importée</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerKeys.cpp" line="187" />
-        <location filename="../src/app/AppControllerKeys.cpp" line="199" />
-        <location filename="../src/app/AppControllerKeys.cpp" line="210" />
-        <location filename="../src/app/AppControllerKeys.cpp" line="253" />
-        <location filename="../src/app/AppControllerKeys.cpp" line="278" />
+        <location filename="../src/app/AppControllerKeys.cpp" line="188" />
+        <location filename="../src/app/AppControllerKeys.cpp" line="200" />
+        <location filename="../src/app/AppControllerKeys.cpp" line="213" />
+        <location filename="../src/app/AppControllerKeys.cpp" line="266" />
+        <location filename="../src/app/AppControllerKeys.cpp" line="292" />
+        <location filename="../src/app/AppControllerPgp.cpp" line="131" />
+        <location filename="../src/app/AppControllerPgp.cpp" line="178" />
+        <location filename="../src/app/AppControllerPgp.cpp" line="247" />
         <source>Key not found.</source>
         <translation>Clé introuvable.</translation>
+    </message>
+    <message>
+        <location filename="../src/app/AppControllerKeys.cpp" line="210" />
+        <location filename="../src/app/AppControllerKeys.cpp" line="289" />
+        <location filename="../src/app/AppControllerPgp.cpp" line="175" />
+        <location filename="../src/app/AppControllerPgp.cpp" line="244" />
+        <source>Another key operation is still running.</source>
+        <translation>Une autre opération sur une clé est en cours.</translation>
     </message>
     <message>
         <source>This key is protected with OpenPGP. Remove the protection first (it asks for your PIN).</source>
         <translation>Cette clé est protégée par OpenPGP. Retirez d'abord la protection (le PIN sera demandé).</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerKeys.cpp" line="231" />
+        <location filename="../src/app/AppControllerKeys.cpp" line="235" />
+        <location filename="../src/app/AppControllerKeys.cpp" line="243" />
         <source>Private key exported</source>
         <translation>Clé privée exportée</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerKeys.cpp" line="244" />
+        <location filename="../src/app/AppControllerKeys.cpp" line="255" />
         <source>This key is protected by the master password (a host that uses it asks for it). Its saved passphrase is protected the same way.</source>
         <translation>Cette clé est protégée par le mot de passe maître (un hôte qui l'utilise le demande). Sa phrase de passe enregistrée est protégée de la même façon.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerKeys.cpp" line="271" />
+        <location filename="../src/app/AppControllerKeys.cpp" line="287" />
         <source>The new passphrases do not match.</source>
         <translation>Les nouvelles phrases de passe ne correspondent pas.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerKeys.cpp" line="281" />
+        <location filename="../src/app/AppControllerKeys.cpp" line="294" />
+        <location filename="../src/app/AppControllerPgp.cpp" line="180" />
         <source>Only the public key of "%1" is stored, so there is no private key to protect.</source>
         <translation>Seule la clé publique de « %1 » est enregistrée : il n'y a pas de clé privée à protéger.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerKeys.cpp" line="322" />
+        <location filename="../src/app/AppControllerPgp.cpp" line="296" />
         <source>Enter the current passphrase of the key.</source>
         <translation>Saisissez la phrase de passe actuelle de la clé.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerKeys.cpp" line="337" />
+        <location filename="../src/app/AppControllerPgp.cpp" line="121" />
         <source>Could not protect the key with the master password; nothing was changed.</source>
         <translation>Impossible de protéger la clé par le mot de passe maître ; rien n'a été modifié.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerKeys.cpp" line="346" />
+        <location filename="../src/app/AppControllerPgp.cpp" line="109" />
+        <source>The key was changed meanwhile; nothing was saved. Try again.</source>
+        <translation>La clé a été modifiée entre-temps ; rien n'a été enregistré. Réessayez.</translation>
+    </message>
+    <message>
+        <location filename="../src/app/AppControllerPgp.cpp" line="162" />
+        <source>The program is closing.</source>
+        <translation>Le programme se ferme.</translation>
+    </message>
+    <message>
+        <location filename="../src/app/AppControllerPgp.cpp" line="183" />
+        <source>This key is already encrypted with PGP. Remove that layer first to choose another PGP key.</source>
+        <translation>Cette clé est déjà chiffrée avec PGP. Retirez d'abord cette couche pour choisir une autre clé PGP.</translation>
+    </message>
+    <message>
+        <location filename="../src/app/AppControllerPgp.cpp" line="192" />
+        <source>Only the public part of this PGP key is on this computer: ShellWarden could encrypt to it, but you could not decrypt it here. Choose a key whose secret part is in GnuPG or on your YubiKey.</source>
+        <translation>Seule la partie publique de cette clé PGP est sur cet ordinateur : ShellWarden pourrait chiffrer pour elle, mais vous ne pourriez pas déchiffrer ici. Choisissez une clé dont la partie secrète est dans GnuPG ou sur votre YubiKey.</translation>
+    </message>
+    <message>
+        <location filename="../src/app/AppControllerPgp.cpp" line="197" />
+        <source>This PGP key is not in GnuPG (or cannot encrypt).</source>
+        <translation>Cette clé PGP n'est pas dans GnuPG (ou ne peut pas chiffrer).</translation>
+    </message>
+    <message>
+        <location filename="../src/app/AppControllerPgp.cpp" line="205" />
+        <source>The stored private key is not in a format that can be encrypted.</source>
+        <translation>La clé privée enregistrée n'est pas dans un format qui peut être chiffré.</translation>
+    </message>
+    <message>
+        <location filename="../src/app/AppControllerPgp.cpp" line="219" />
+        <source>The test decryption did not work, so the key was left as it was: %1</source>
+        <translation>Le déchiffrement de test a échoué, la clé est donc restée telle quelle : %1</translation>
+    </message>
+    <message>
+        <location filename="../src/app/AppControllerPgp.cpp" line="223" />
+        <source>The test decryption returned something else; the key was left as it was.</source>
+        <translation>Le déchiffrement de test a renvoyé autre chose ; la clé est restée telle quelle.</translation>
+    </message>
+    <message>
+        <location filename="../src/app/AppControllerPgp.cpp" line="234" />
+        <source>Key encrypted with PGP</source>
+        <translation>Clé chiffrée avec PGP</translation>
+    </message>
+    <message>
+        <location filename="../src/app/AppControllerPgp.cpp" line="235" />
+        <source>PGP key %1 (%2)</source>
+        <translation>Clé PGP %1 (%2)</translation>
+    </message>
+    <message>
+        <location filename="../src/app/AppControllerPgp.cpp" line="254" />
+        <source>This key is not encrypted with PGP.</source>
+        <translation>Cette clé n'est pas chiffrée avec PGP.</translation>
+    </message>
+    <message>
+        <location filename="../src/app/AppControllerPgp.cpp" line="266" />
+        <source>PGP: the decrypted text is not a private key.</source>
+        <translation>PGP : le texte déchiffré n'est pas une clé privée.</translation>
+    </message>
+    <message>
+        <location filename="../src/app/AppControllerPgp.cpp" line="279" />
+        <source>PGP layer removed from the key</source>
+        <translation>Couche PGP retirée de la clé</translation>
+    </message>
+    <message>
+        <location filename="../src/app/AppControllerPgp.cpp" line="303" />
+        <source>PGP: %1 Nothing was changed.</source>
+        <translation>PGP : %1 Rien n'a été modifié.</translation>
+    </message>
+    <message>
+        <location filename="../src/app/AppControllerPgp.cpp" line="318" />
         <source>Key passphrase removed</source>
         <translation>Phrase de passe de la clé supprimée</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerKeys.cpp" line="347" />
+        <location filename="../src/app/AppControllerPgp.cpp" line="319" />
         <source>Key passphrase changed</source>
         <translation>Phrase de passe de la clé modifiée</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerKeys.cpp" line="347" />
+        <location filename="../src/app/AppControllerPgp.cpp" line="319" />
         <source>Key passphrase added</source>
         <translation>Phrase de passe ajoutée à la clé</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerKeys.cpp" line="392" />
+        <location filename="../src/app/AppControllerKeys.cpp" line="372" />
         <source>Key deleted</source>
         <translation>Clé supprimée</translation>
     </message>
@@ -687,13 +770,13 @@
         <translation>Verrouillage pare-feu retiré</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="895" />
-        <location filename="../src/app/AppControllerBatch.cpp" line="67" />
+        <location filename="../src/app/AppController.cpp" line="896" />
+        <location filename="../src/app/AppControllerBatch.cpp" line="68" />
         <source>Enter a command.</source>
         <translation>Saisissez une commande.</translation>
     </message>
     <message numerus="yes">
-        <location filename="../src/app/AppController.cpp" line="957" />
+        <location filename="../src/app/AppController.cpp" line="958" />
         <source>Snippet sent to %n session(s)</source>
         <translation><numerusform>Extrait envoyé à %n session</numerusform><numerusform>Extrait envoyé à %n sessions</numerusform></translation>
     </message>
@@ -707,27 +790,26 @@
     </message>
     <message>
         <location filename="../src/app/AppControllerProtect.cpp" line="271" />
-        <location filename="../src/app/AppControllerSessions.cpp" line="95" />
-        <location filename="../src/app/AppControllerSessions.cpp" line="171" />
-        <location filename="../src/app/AppControllerSessions.cpp" line="195" />
-        <location filename="../src/app/AppControllerBatch.cpp" line="433" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="96" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="172" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="196" />
+        <location filename="../src/app/AppControllerBatch.cpp" line="435" />
         <source>This host no longer exists.</source>
         <translation>Cet hôte n'existe plus.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="98" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="99" />
         <source>Too many wrong attempts. Try again in %1 s.</source>
         <translation>Trop de tentatives incorrectes. Réessayez dans %1 s.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="513" />
         <location filename="../src/app/AppController.cpp" line="514" />
+        <location filename="../src/app/AppController.cpp" line="515" />
         <location filename="../src/app/AppControllerProtect.cpp" line="220" />
         <location filename="../src/app/AppControllerProtect.cpp" line="235" />
-        <location filename="../src/app/AppControllerKeys.cpp" line="221" />
-        <location filename="../src/app/AppControllerKeys.cpp" line="307" />
-        <location filename="../src/app/AppControllerSessions.cpp" line="106" />
-        <location filename="../src/app/AppControllerBatch.cpp" line="240" />
+        <location filename="../src/app/AppControllerPgp.cpp" line="83" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="107" />
+        <location filename="../src/app/AppControllerBatch.cpp" line="241" />
         <source>Wrong master password.</source>
         <translation>Mot de passe maître incorrect.</translation>
     </message>
@@ -736,7 +818,7 @@
         <translation>Code 2FA incorrect ou expiré.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="114" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="115" />
         <source>Connection check failed</source>
         <translation>Échec de la vérification de connexion</translation>
     </message>
@@ -749,7 +831,7 @@
         <translation>Connexion annulée : la vérification 2FA / mot de passe maître n'a pas abouti.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="195" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="196" />
         <source>Unlock the vault to reconnect.</source>
         <translation>Déverrouillez le coffre pour vous reconnecter.</translation>
     </message>
@@ -758,68 +840,68 @@
         <translation>En attente du PIN OpenPGP (Kleopatra)…</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="214" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="215" />
         <source>Use the form user@host or user@host:port</source>
         <translation>Utilisez la forme user@hôte ou user@hôte:port</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="220" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="221" />
         <source>Invalid port.</source>
         <translation>Port invalide.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="327" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="330" />
         <source>Serial</source>
         <translation>Série</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="345" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="348" />
         <source>Blocked by kill switch</source>
         <translation>Bloqué par le kill switch</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="350" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="353" />
         <source>Kill switch is on: this host has no proxy and no default proxy is set. Direct connection blocked.</source>
         <translation>Kill switch actif : cet hôte n'a pas de proxy et aucun proxy par défaut n'est défini. Connexion directe bloquée.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="359" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="362" />
         <source>The Cloudflare Tunnel route is for SSH hosts.</source>
         <translation>La route Cloudflare Tunnel est pour les hôtes SSH.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="369" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="372" />
         <source>Tor is starting — press Reconnect in a moment.</source>
         <translation>Tor démarre — appuyez sur Reconnecter dans un instant.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="373" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="376" />
         <source>Telnet · direct · not encrypted</source>
         <translation>Telnet · direct · non chiffré</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="374" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="377" />
         <source>Telnet · %1 · not encrypted</source>
         <translation>Telnet · %1 · non chiffré</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="386" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="389" />
         <source>Starting Tor…</source>
         <translation>Démarrage de Tor…</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="393" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="396" />
         <source>Tor: %1</source>
         <translation>Tor : %1</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="407" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="410" />
         <source>Starting cloudflared… (the first time a browser window may ask you to log in to Cloudflare Access)</source>
         <translation>Démarrage de cloudflared… (la première fois, le navigateur peut demander une connexion à Cloudflare Access)</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="420" />
-        <location filename="../src/app/AppControllerSessions.cpp" line="426" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="423" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="429" />
         <source>Cloudflare Tunnel: %1</source>
         <translation>Cloudflare Tunnel : %1</translation>
     </message>
@@ -828,124 +910,124 @@
         <translation>La clé SSH est protégée par OpenPGP : appuyez sur Reconnecter et saisissez votre PIN.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="459" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="462" />
         <source> → jump %1</source>
         <translation> → rebond %1</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="465" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="468" />
         <source>Direct</source>
         <translation>Direct</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="467" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="470" />
         <source>Connecting…</source>
         <translation>Connexion…</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="468" />
-        <location filename="../src/app/AppControllerSessions.cpp" line="504" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="471" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="507" />
         <source>checking…</source>
         <translation>vérification…</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="476" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="479" />
         <source>unknown</source>
         <translation>inconnue</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="487" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="490" />
         <source>Cloudflare Tunnel: cloudflared is not running. Press Reconnect.</source>
         <translation>Cloudflare Tunnel : cloudflared ne tourne pas. Cliquez sur Reconnecter.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="494" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="497" />
         <source>Connecting through Cloudflare…</source>
         <translation>Connexion via Cloudflare…</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="503" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="506" />
         <source>Checking proxy…</source>
         <translation>Vérification du proxy…</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="530" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="533" />
         <source>Kill switch: the proxy exits from your real IP (%1). Connection blocked.</source>
         <translation>Kill switch : le proxy sort par votre IP réelle (%1). Connexion bloquée.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="534" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="537" />
         <source>Kill switch: proxy check failed (%1). Connection blocked.</source>
         <translation>Kill switch : échec de la vérification du proxy (%1). Connexion bloquée.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="538" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="541" />
         <source>proxy check failed: %1</source>
         <translation>échec de la vérification du proxy : %1</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="1176" />
+        <location filename="../src/app/AppController.cpp" line="1177" />
         <source>Password saved to the vault.</source>
         <translation>Mot de passe enregistré dans le coffre.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="1192" />
+        <location filename="../src/app/AppController.cpp" line="1193" />
         <source>Key passphrase saved to the vault.</source>
         <translation>Phrase secrète de la clé enregistrée dans le coffre.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="1367" />
+        <location filename="../src/app/AppController.cpp" line="1368" />
         <source>Kill switch enabled</source>
         <translation>Kill switch activé</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="1367" />
+        <location filename="../src/app/AppController.cpp" line="1368" />
         <source>Kill switch disabled</source>
         <translation>Kill switch désactivé</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="1374" />
+        <location filename="../src/app/AppController.cpp" line="1375" />
         <source>Kill switch enabled: direct session closed.</source>
         <translation>Kill switch activé : session directe fermée.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="1379" />
+        <location filename="../src/app/AppController.cpp" line="1380" />
         <source>Kill switch closed %1 direct session(s).</source>
         <translation>Le kill switch a fermé %1 session(s) directe(s).</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="1482" />
+        <location filename="../src/app/AppController.cpp" line="1483" />
         <source>Tor: new identity</source>
         <translation>Tor : nouvelle identité</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="1485" />
+        <location filename="../src/app/AppController.cpp" line="1486" />
         <source>New Tor identity: new connections use a different exit. Open sessions keep their route until reconnect.</source>
         <translation>Nouvelle identité Tor : les nouvelles connexions utilisent une autre sortie. Les sessions ouvertes gardent leur route jusqu'à la reconnexion.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerBatch.cpp" line="69" />
-        <location filename="../src/app/AppControllerBatch.cpp" line="171" />
+        <location filename="../src/app/AppControllerBatch.cpp" line="70" />
+        <location filename="../src/app/AppControllerBatch.cpp" line="172" />
         <source>Choose at least one host.</source>
         <translation>Choisissez au moins un hôte.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerBatch.cpp" line="77" />
+        <location filename="../src/app/AppControllerBatch.cpp" line="78" />
         <source>Protected hosts unlocked with the master password for a batch run</source>
         <translation>Hôtes protégés déverrouillés par le mot de passe maître pour une exécution groupée</translation>
     </message>
     <message numerus="yes">
-        <location filename="../src/app/AppControllerBatch.cpp" line="91" />
+        <location filename="../src/app/AppControllerBatch.cpp" line="92" />
         <source>Command run on %n host(s)</source>
         <translation><numerusform>Commande exécutée sur %n hôte</numerusform><numerusform>Commande exécutée sur %n hôtes</numerusform></translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerBatch.cpp" line="110" />
+        <location filename="../src/app/AppControllerBatch.cpp" line="111" />
         <source>Serial connection: not supported here.</source>
         <translation>Connexion série : non prise en charge ici.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerBatch.cpp" line="112" />
+        <location filename="../src/app/AppControllerBatch.cpp" line="113" />
         <source>Telnet host: commands can only be run over SSH.</source>
         <translation>Hôte Telnet : les commandes ne passent que par SSH.</translation>
     </message>
@@ -954,77 +1036,77 @@
         <translation>Protégé par 2FA / mot de passe maître : saisissez le mot de passe maître pour l'inclure.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerBatch.cpp" line="193" />
+        <location filename="../src/app/AppControllerBatch.cpp" line="194" />
         <source>Choose a key.</source>
         <translation>Choisissez une clé.</translation>
     </message>
     <message numerus="yes">
-        <location filename="../src/app/AppControllerBatch.cpp" line="213" />
+        <location filename="../src/app/AppControllerBatch.cpp" line="214" />
         <source>Public keys sent to %n server(s)</source>
         <translation><numerusform>Clés publiques envoyées à %n serveur</numerusform><numerusform>Clés publiques envoyées à %n serveurs</numerusform></translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerBatch.cpp" line="222" />
+        <location filename="../src/app/AppControllerBatch.cpp" line="223" />
         <source>Another run is still going.</source>
         <translation>Une autre exécution est en cours.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerBatch.cpp" line="225" />
+        <location filename="../src/app/AppControllerBatch.cpp" line="226" />
         <source>Choose the old and the new key.</source>
         <translation>Choisissez l'ancienne et la nouvelle clé.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerBatch.cpp" line="229" />
+        <location filename="../src/app/AppControllerBatch.cpp" line="230" />
         <source>The new key must be a different key.</source>
         <translation>La nouvelle clé doit être une autre clé.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerBatch.cpp" line="231" />
+        <location filename="../src/app/AppControllerBatch.cpp" line="232" />
         <source>Only the public part of the new key is in the keychain, so ShellWarden cannot log in with it. Choose a key with its private part.</source>
         <translation>Seule la partie publique de la nouvelle clé est dans le trousseau : ShellWarden ne peut pas se connecter avec. Choisissez une clé avec sa partie privée.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerBatch.cpp" line="236" />
+        <location filename="../src/app/AppControllerBatch.cpp" line="237" />
         <source>The new key is protected by the master password: enter it.</source>
         <translation>La nouvelle clé est protégée par le mot de passe maître : saisissez-le.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerBatch.cpp" line="259" />
+        <location filename="../src/app/AppControllerBatch.cpp" line="260" />
         <source>Enter the passphrase of the new key: it is needed to check that the new key works.</source>
         <translation>Saisissez la phrase secrète de la nouvelle clé : elle sert à vérifier que la nouvelle clé fonctionne.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerBatch.cpp" line="275" />
+        <location filename="../src/app/AppControllerBatch.cpp" line="276" />
         <source>Key replacement started</source>
         <translation>Remplacement de clé lancé</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerBatch.cpp" line="322" />
+        <location filename="../src/app/AppControllerBatch.cpp" line="324" />
         <source>The new key could not be added, nothing changed: %1</source>
         <translation>Impossible d'ajouter la nouvelle clé, rien n'a changé : %1</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerBatch.cpp" line="335" />
+        <location filename="../src/app/AppControllerBatch.cpp" line="337" />
         <source>The new key did not work here, so the old key was kept: %1</source>
         <translation>La nouvelle clé n'a pas fonctionné ici, l'ancienne est donc conservée : %1</translation>
     </message>
     <message numerus="yes">
-        <location filename="../src/app/AppControllerBatch.cpp" line="362" />
+        <location filename="../src/app/AppControllerBatch.cpp" line="364" />
         <source>Key replaced on %n server(s)</source>
         <translation><numerusform>Clé remplacée sur %n serveur</numerusform><numerusform>Clé remplacée sur %n serveurs</numerusform></translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerBatch.cpp" line="363" />
+        <location filename="../src/app/AppControllerBatch.cpp" line="365" />
         <source>%1 of %2 servers</source>
         <translation>%1 sur %2 serveurs</translation>
     </message>
     <message numerus="yes">
-        <location filename="../src/app/AppControllerBatch.cpp" line="408" />
+        <location filename="../src/app/AppControllerBatch.cpp" line="410" />
         <source>The key is now used to log in on %n server(s).</source>
         <translation><numerusform>La clé sert maintenant à se connecter sur %n serveur.</numerusform><numerusform>La clé sert maintenant à se connecter sur %n serveurs.</numerusform></translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerBatch.cpp" line="483" />
+        <location filename="../src/app/AppControllerBatch.cpp" line="486" />
         <source>Wrong passphrase for the key "%1".</source>
         <translation>Phrase secrète incorrecte pour la clé « %1 ».</translation>
     </message>
@@ -1037,47 +1119,47 @@
         <translation>La clé est protégée par OpenPGP : ouvrez-le dans un onglet.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerBatch.cpp" line="116" />
+        <location filename="../src/app/AppControllerBatch.cpp" line="117" />
         <source>Kill switch: this host has no proxy.</source>
         <translation>Kill switch : cet hôte n'a pas de proxy.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerBatch.cpp" line="131" />
+        <location filename="../src/app/AppControllerBatch.cpp" line="132" />
         <source>Cloudflare Tunnel is not started: open this host in a tab once.</source>
         <translation>Cloudflare Tunnel n'est pas démarré : ouvrez une fois cet hôte dans un onglet.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerBatch.cpp" line="146" />
+        <location filename="../src/app/AppControllerBatch.cpp" line="147" />
         <source>Enter the file path.</source>
         <translation>Saisissez le chemin du fichier.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerBatch.cpp" line="150" />
+        <location filename="../src/app/AppControllerBatch.cpp" line="151" />
         <source>Choose two hosts.</source>
         <translation>Choisissez deux hôtes.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="1504" />
+        <location filename="../src/app/AppController.cpp" line="1505" />
         <source>Command Prompt (cmd)</source>
         <translation>Invite de commandes (cmd)</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="1513" />
+        <location filename="../src/app/AppController.cpp" line="1514" />
         <source>Default shell (%1)</source>
         <translation>Shell par défaut (%1)</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="1527" />
+        <location filename="../src/app/AppController.cpp" line="1528" />
         <source>No shell found on this computer.</source>
         <translation>Aucun shell trouvé sur cet ordinateur.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="1539" />
+        <location filename="../src/app/AppController.cpp" line="1540" />
         <source>this computer</source>
         <translation>cet ordinateur</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="1542" />
+        <location filename="../src/app/AppController.cpp" line="1543" />
         <source>Local terminal opened</source>
         <translation>Terminal local ouvert</translation>
     </message>
@@ -1094,7 +1176,7 @@
         <translation>Clé SSH déverrouillée avec OpenPGP</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="1556" />
+        <location filename="../src/app/AppController.cpp" line="1557" />
         <source>The agent did not answer.</source>
         <translation>L'agent n'a pas répondu.</translation>
     </message>
@@ -1373,7 +1455,7 @@
         <translation>Déconnecté.</translation>
     </message>
     <message>
-        <location filename="../src/app/BatchRunner.cpp" line="125" />
+        <location filename="../src/app/BatchRunner.cpp" line="127" />
         <source>Cancelled</source>
         <translation>Annulé</translation>
     </message>
@@ -1607,7 +1689,7 @@
     </message>
     <message>
         <location filename="../qml/pages/HostEditor.qml" line="205" />
-        <location filename="../qml/pages/HostEditor.qml" line="750" />
+        <location filename="../qml/pages/HostEditor.qml" line="751" />
         <source>New host</source>
         <translation>Nouvel hôte</translation>
     </message>
@@ -1763,107 +1845,112 @@
         <translation>&lt;a href="rm"&gt;Supprimer le mot de passe enregistré&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="427" />
+        <location filename="../qml/pages/HostEditor.qml" line="403" />
+        <source>Also encrypted with PGP: GnuPG asks for the PGP passphrase / YubiKey PIN on connect.</source>
+        <translation>Aussi chiffrée avec PGP : à la connexion, GnuPG demande la phrase de passe PGP / le PIN de la YubiKey.</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/HostEditor.qml" line="428" />
         <source>turned off</source>
         <translation>désactivé</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="440" />
+        <location filename="../qml/pages/HostEditor.qml" line="441" />
         <source>Through Cloudflare Tunnel: the address above must be the hostname published in Cloudflare (e.g. ssh.example.com); cloudflared is started automatically. The port is not used.</source>
         <translation>Via Cloudflare Tunnel : l'adresse ci-dessus doit être le nom publié dans Cloudflare (ex. ssh.example.com) ; cloudflared est démarré automatiquement. Le port n'est pas utilisé.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="443" />
+        <location filename="../qml/pages/HostEditor.qml" line="444" />
         <source>This proxy is turned off (Proxies page). While it is off the host uses the default proxy; with no default proxy it is blocked by the kill switch.</source>
         <translation>Ce proxy est désactivé (page Proxys). Tant qu'il l'est, l'hôte passe par le proxy par défaut ; sans proxy par défaut, le kill switch le bloque.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="444" />
+        <location filename="../qml/pages/HostEditor.qml" line="445" />
         <source>This proxy is turned off (Proxies page). While it is off the host connects directly, from your real IP.</source>
         <translation>Ce proxy est désactivé (page Proxys). Tant qu'il l'est, l'hôte se connecte en direct, depuis votre vraie IP.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="479" />
+        <location filename="../qml/pages/HostEditor.qml" line="480" />
         <source>TUNNELS</source>
         <translation>TUNNELS</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="521" />
+        <location filename="../qml/pages/HostEditor.qml" line="522" />
         <source>auto</source>
         <translation>auto</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="521" />
+        <location filename="../qml/pages/HostEditor.qml" line="522" />
         <source>manual</source>
         <translation>manuel</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="524" />
+        <location filename="../qml/pages/HostEditor.qml" line="525" />
         <source>Opens by itself on connect. Click: start it by hand from the Tunnels panel instead.</source>
         <translation>S'ouvre tout seul à la connexion. Cliquez pour le démarrer à la main depuis le panneau Tunnels.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="525" />
+        <location filename="../qml/pages/HostEditor.qml" line="526" />
         <source>Started by hand: in the tab press the Tunnels button → Start. Click: open it by itself on connect.</source>
         <translation>Démarré à la main : dans l'onglet, bouton Tunnels → Démarrer. Cliquez pour l'ouvrir tout seul à la connexion.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="550" />
+        <location filename="../qml/pages/HostEditor.qml" line="551" />
         <source>L — open a server port on this PC</source>
         <translation>L — ouvrir un port du serveur sur ce PC</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="550" />
+        <location filename="../qml/pages/HostEditor.qml" line="551" />
         <source>R — open a port of this PC on the server</source>
         <translation>R — ouvrir un port de ce PC sur le serveur</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="550" />
+        <location filename="../qml/pages/HostEditor.qml" line="551" />
         <source>D — SOCKS5 proxy through the server</source>
         <translation>D — proxy SOCKS5 via le serveur</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="557" />
+        <location filename="../qml/pages/HostEditor.qml" line="558" />
         <source>Port on the server</source>
         <translation>Port sur le serveur</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="557" />
+        <location filename="../qml/pages/HostEditor.qml" line="558" />
         <source>Port on this PC</source>
         <translation>Port sur ce PC</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="568" />
+        <location filename="../qml/pages/HostEditor.qml" line="569" />
         <source>Goes to (address:port on this PC's side)</source>
         <translation>Vers (adresse:port côté ce PC)</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="568" />
+        <location filename="../qml/pages/HostEditor.qml" line="569" />
         <source>Goes to (address:port as the server sees it)</source>
         <translation>Vers (adresse:port vue par le serveur)</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="576" />
+        <location filename="../qml/pages/HostEditor.qml" line="577" />
         <source>Open by itself on connect</source>
         <translation>Ouvrir tout seul à la connexion</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="582" />
+        <location filename="../qml/pages/HostEditor.qml" line="583" />
         <source>Add tunnel</source>
         <translation>Ajouter le tunnel</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="594" />
+        <location filename="../qml/pages/HostEditor.qml" line="595" />
         <source>Example: port 8080, goes to 127.0.0.1:80 — then http://127.0.0.1:8080 in your browser opens the web site that runs on the server itself. Or port 18090 → 127.0.0.1:22 and then "ssh -p 18090 user@127.0.0.1" reaches the server's SSH through the tunnel.</source>
         <translation>Exemple : port 8080 vers 127.0.0.1:80 — alors http://127.0.0.1:8080 dans le navigateur ouvre le site qui tourne sur le serveur. Ou port 18090 → 127.0.0.1:22, puis « ssh -p 18090 utilisateur@127.0.0.1 » atteint le SSH du serveur par le tunnel.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="596" />
+        <location filename="../qml/pages/HostEditor.qml" line="597" />
         <source>Example: port 9000 on the server, goes to 127.0.0.1:3000 — programs on the server can then reach a service running on your PC at 127.0.0.1:9000.</source>
         <translation>Exemple : port 9000 sur le serveur vers 127.0.0.1:3000 — les programmes du serveur atteignent alors un service de votre PC à 127.0.0.1:9000.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="597" />
+        <location filename="../qml/pages/HostEditor.qml" line="598" />
         <source>Example: port 1080 — set SOCKS5 proxy 127.0.0.1:1080 in the browser and it browses from the server's IP.</source>
         <translation>Exemple : port 1080 — indiquez le proxy SOCKS5 127.0.0.1:1080 dans le navigateur : il navigue avec l'IP du serveur.</translation>
     </message>
@@ -1902,72 +1989,72 @@
         <translation>Importer une clé (OpenSSH, PEM, PuTTY .ppk)</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="403" />
+        <location filename="../qml/pages/HostEditor.qml" line="404" />
         <source>Key has no passphrase.</source>
         <translation>La clé n'a pas de phrase secrète.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="404" />
+        <location filename="../qml/pages/HostEditor.qml" line="405" />
         <source>Passphrase saved in the vault — no prompt.</source>
         <translation>Phrase secrète enregistrée dans le coffre : aucune demande.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="405" />
+        <location filename="../qml/pages/HostEditor.qml" line="406" />
         <source>Passphrase will be asked on connect (you can save it then).</source>
         <translation>La phrase secrète sera demandée à la connexion (vous pourrez l'enregistrer).</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="413" />
+        <location filename="../qml/pages/HostEditor.qml" line="414" />
         <source>ROUTE</source>
         <translation>ITINÉRAIRE</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="418" />
+        <location filename="../qml/pages/HostEditor.qml" line="419" />
         <source>Proxy</source>
         <translation>Proxy</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="423" />
+        <location filename="../qml/pages/HostEditor.qml" line="424" />
         <source>Default proxy (kill switch)</source>
         <translation>Proxy par défaut (kill switch)</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="423" />
+        <location filename="../qml/pages/HostEditor.qml" line="424" />
         <source>Direct connection</source>
         <translation>Connexion directe</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="446" />
+        <location filename="../qml/pages/HostEditor.qml" line="447" />
         <source>All traffic to this host goes through the proxy. If the proxy fails the connection fails — it never falls back to direct.</source>
         <translation>Tout le trafic vers cet hôte passe par le proxy. Si le proxy échoue, la connexion échoue : jamais de repli en direct.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="448" />
+        <location filename="../qml/pages/HostEditor.qml" line="449" />
         <source>Kill switch is on: the default proxy will be used.</source>
         <translation>Kill switch actif : le proxy par défaut sera utilisé.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="449" />
+        <location filename="../qml/pages/HostEditor.qml" line="450" />
         <source>Kill switch is on and no default proxy is set: connecting will be blocked.</source>
         <translation>Kill switch actif sans proxy par défaut : la connexion sera bloquée.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="450" />
+        <location filename="../qml/pages/HostEditor.qml" line="451" />
         <source>Connects directly from your IP.</source>
         <translation>Connexion directe depuis votre IP.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="457" />
+        <location filename="../qml/pages/HostEditor.qml" line="458" />
         <source>Jump host (ProxyJump)</source>
         <translation>Hôte de rebond (ProxyJump)</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="462" />
+        <location filename="../qml/pages/HostEditor.qml" line="463" />
         <source>None — connect to the host itself</source>
         <translation>Aucun — connexion directe à l'hôte</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="474" />
+        <location filename="../qml/pages/HostEditor.qml" line="475" />
         <source>Route: proxy (if any) → jump host → this host. The jump host uses its own saved password/key; connect to it directly once to trust its key.</source>
         <translation>Itinéraire : proxy (le cas échéant) → hôte de rebond → cet hôte. L'hôte de rebond utilise ses propres mot de passe/clé enregistrés ; connectez-vous-y une fois directement pour approuver sa clé.</translation>
     </message>
@@ -1984,7 +2071,7 @@
         <translation>L : un port de ce PC atteint hôte:port via le serveur. R : un port du serveur atteint hôte:port depuis ce PC. D : proxy SOCKS5 sur ce PC qui sort par le serveur.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="622" />
+        <location filename="../qml/pages/HostEditor.qml" line="623" />
         <source>ADVANCED SECURITY</source>
         <translation>SÉCURITÉ AVANCÉE</translation>
     </message>
@@ -2023,7 +2110,7 @@
         <translation>Code incorrect. Vérifiez l'heure du téléphone.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="634" />
+        <location filename="../qml/pages/HostEditor.qml" line="635" />
         <source>Ask for the master password to connect</source>
         <translation>Demander le mot de passe maître pour se connecter</translation>
     </message>
@@ -2032,72 +2119,72 @@
         <translation>Même quand le coffre est déverrouillé. Idéal pour les serveurs de production.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="647" />
+        <location filename="../qml/pages/HostEditor.qml" line="648" />
         <source>Always ask the key passphrase</source>
         <translation>Toujours demander la phrase secrète de la clé</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="649" />
+        <location filename="../qml/pages/HostEditor.qml" line="650" />
         <source>Ignore a passphrase saved in the vault for this host.</source>
         <translation>Ignorer la phrase secrète enregistrée dans le coffre pour cet hôte.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="660" />
+        <location filename="../qml/pages/HostEditor.qml" line="661" />
         <source>Use keys from the SSH agent</source>
         <translation>Utiliser les clés de l'agent SSH</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="662" />
+        <location filename="../qml/pages/HostEditor.qml" line="663" />
         <source>Found: %1.</source>
         <translation>Trouvé : %1.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="663" />
+        <location filename="../qml/pages/HostEditor.qml" line="664" />
         <source>No agent is running right now.</source>
         <translation>Aucun agent ne tourne pour l'instant.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="664" />
+        <location filename="../qml/pages/HostEditor.qml" line="665" />
         <source>Pageant, the Windows OpenSSH agent, ssh-agent, KeePassXC, a YubiKey… are tried before the key above.</source>
         <translation>Pageant, l'agent OpenSSH de Windows, ssh-agent, KeePassXC, une YubiKey… sont essayés avant la clé ci-dessus.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="675" />
+        <location filename="../qml/pages/HostEditor.qml" line="676" />
         <source>Agent forwarding (ssh -A)</source>
         <translation>Transfert d'agent (ssh -A)</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="677" />
+        <location filename="../qml/pages/HostEditor.qml" line="678" />
         <source>From this server you can go further (git pull, ssh to the next server) with your keys, which never leave this computer. Only for servers you trust: while you are connected, root there can use your agent.</source>
         <translation>Depuis ce serveur vous pouvez aller plus loin (git pull, ssh vers le serveur suivant) avec vos clés, qui ne quittent jamais cet ordinateur. Seulement pour des serveurs de confiance : pendant la connexion, root peut y utiliser votre agent.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="687" />
+        <location filename="../qml/pages/HostEditor.qml" line="688" />
         <source>Remember commands for this host</source>
         <translation>Retenir les commandes pour cet hôte</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="689" />
+        <location filename="../qml/pages/HostEditor.qml" line="690" />
         <source>Command history (Ctrl+Shift+H), kept encrypted in the vault. Commands typed in database shells (mysql&gt;, psql) and commands that look like they contain a password or token are never remembered. Turn off for servers where you type secrets.</source>
         <translation>Historique des commandes (Ctrl+Maj+H), chiffré dans le coffre. Les commandes tapées dans les shells de bases de données (mysql&gt;, psql) et celles qui semblent contenir un mot de passe ou un jeton ne sont jamais retenues. Désactivez-le pour les serveurs où vous tapez des secrets.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="697" />
+        <location filename="../qml/pages/HostEditor.qml" line="698" />
         <source>NOTES</source>
         <translation>NOTES</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="718" />
+        <location filename="../qml/pages/HostEditor.qml" line="719" />
         <source>e.g. what runs here, who to call, where the backups are, links to docs…</source>
         <translation>ex. ce qui tourne ici, qui appeler, où sont les sauvegardes, liens vers la doc…</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="728" />
+        <location filename="../qml/pages/HostEditor.qml" line="729" />
         <source>Stored encrypted in the vault, like passwords. In an open tab: the notes button in the toolbar.</source>
         <translation>Stockées chiffrées dans le coffre, comme les mots de passe. Dans un onglet ouvert : le bouton notes de la barre d'outils.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="733" />
+        <location filename="../qml/pages/HostEditor.qml" line="734" />
         <source>APPEARANCE</source>
         <translation>APPARENCE</translation>
     </message>
@@ -2106,17 +2193,17 @@
         <translation>Couleur (soulignement de l'onglet et avatar ; A = automatique selon le nom)</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="824" />
+        <location filename="../qml/pages/HostEditor.qml" line="825" />
         <source>Any colour…</source>
         <translation>Autre couleur…</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="830" />
+        <location filename="../qml/pages/HostEditor.qml" line="831" />
         <source>Host colour</source>
         <translation>Couleur de l'hôte</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="777" />
+        <location filename="../qml/pages/HostEditor.qml" line="778" />
         <source>Colour</source>
         <translation>Couleur</translation>
     </message>
@@ -2136,7 +2223,7 @@
         <translation>Désactiver</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="834" />
+        <location filename="../qml/pages/HostEditor.qml" line="835" />
         <source>Terminal theme</source>
         <translation>Thème du terminal</translation>
     </message>
@@ -2146,52 +2233,52 @@
     </message>
     <message>
         <location filename="../qml/pages/HostEditor.qml" line="216" />
-        <location filename="../qml/pages/HostEditor.qml" line="916" />
+        <location filename="../qml/pages/HostEditor.qml" line="917" />
         <source>Delete</source>
         <translation>Supprimer</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="608" />
+        <location filename="../qml/pages/HostEditor.qml" line="609" />
         <source>Press "Add tunnel" (or Save — it is added for you).</source>
         <translation>Appuyez sur « Ajouter un tunnel » (ou Enregistrer — il est ajouté pour vous).</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="617" />
+        <location filename="../qml/pages/HostEditor.qml" line="618" />
         <source>"auto" — opens together with the connection. "manual" — stays closed; during the session press the Tunnels button in the tab and Start / Stop it whenever you need.</source>
         <translation>« auto » — s'ouvre avec la connexion. « manuel » — reste fermé ; pendant la session, bouton Tunnels de l'onglet puis Démarrer / Arrêter quand vous voulez.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="636" />
+        <location filename="../qml/pages/HostEditor.qml" line="637" />
         <source>Even when the vault is unlocked. The password and the key of this host stay encrypted with your master password and are decrypted only for the moment of connecting. A key used by such a host is protected for every host that uses it. Good for production servers.</source>
         <translation>Même quand le coffre est déverrouillé. Le mot de passe et la clé de cet hôte restent chiffrés avec votre mot de passe maître et ne sont déchiffrés qu'au moment de la connexion. Une clé utilisée par un tel hôte est protégée pour tous les hôtes qui l'utilisent. Idéal pour les serveurs de production.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="773" />
+        <location filename="../qml/pages/HostEditor.qml" line="774" />
         <source>preview</source>
         <translation>aperçu</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="824" />
+        <location filename="../qml/pages/HostEditor.qml" line="825" />
         <source>Automatic: picked from the name</source>
         <translation>Automatique : d'après le nom</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="850" />
+        <location filename="../qml/pages/HostEditor.qml" line="851" />
         <source>Default</source>
         <translation>Par défaut</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="913" />
+        <location filename="../qml/pages/HostEditor.qml" line="914" />
         <source>Cancel</source>
         <translation>Annuler</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="912" />
+        <location filename="../qml/pages/HostEditor.qml" line="913" />
         <source>Save</source>
         <translation>Enregistrer</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="909" />
+        <location filename="../qml/pages/HostEditor.qml" line="910" />
         <source>Save &amp; connect</source>
         <translation>Enregistrer et se connecter</translation>
     </message>
@@ -2845,13 +2932,13 @@
     </message>
     <message>
         <location filename="../qml/pages/KeychainPage.qml" line="39" />
-        <location filename="../qml/pages/KeychainPage.qml" line="225" />
+        <location filename="../qml/pages/KeychainPage.qml" line="244" />
         <source>Import</source>
         <translation>Importer</translation>
     </message>
     <message>
         <location filename="../qml/pages/KeychainPage.qml" line="40" />
-        <location filename="../qml/pages/KeychainPage.qml" line="226" />
+        <location filename="../qml/pages/KeychainPage.qml" line="245" />
         <source>Generate key</source>
         <translation>Générer une clé</translation>
     </message>
@@ -2904,27 +2991,27 @@
         <translation>Verrouillée par votre clé OpenPGP %1 : chaque connexion demande d'abord son PIN (Kleopatra / GnuPG).</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="167" />
+        <location filename="../qml/pages/KeychainPage.qml" line="185" />
         <source>Copy public key</source>
         <translation>Copier la clé publique</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="168" />
+        <location filename="../qml/pages/KeychainPage.qml" line="186" />
         <source>Public key copied</source>
         <translation>Clé publique copiée</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="171" />
+        <location filename="../qml/pages/KeychainPage.qml" line="189" />
         <source>Save .pub</source>
         <translation>Enregistrer .pub</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="221" />
+        <location filename="../qml/pages/KeychainPage.qml" line="240" />
         <source>No keys yet</source>
         <translation>Aucune clé pour l'instant</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="222" />
+        <location filename="../qml/pages/KeychainPage.qml" line="241" />
         <source>Generate an Ed25519 key protected by a passphrase, or import an existing one.</source>
         <translation>Générez une clé Ed25519 protégée par une phrase secrète ou importez-en une existante.</translation>
     </message>
@@ -2946,7 +3033,9 @@
     </message>
     <message>
         <location filename="../qml/pages/KeychainPage.qml" line="147" />
-        <location filename="../qml/pages/KeychainPage.qml" line="363" />
+        <location filename="../qml/pages/KeychainPage.qml" line="393" />
+        <location filename="../qml/pages/KeychainPage.qml" line="576" />
+        <location filename="../qml/pages/KeychainPage.qml" line="624" />
         <source>Master password</source>
         <translation>Mot de passe maître</translation>
     </message>
@@ -2956,232 +3045,363 @@
         <translation>Utilisée par un hôte qui demande le mot de passe maître : la clé reste chiffrée avec celui-ci et n'est ouverte que pour se connecter. Tout hôte qui utilise cette clé demande le mot de passe maître.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="241" />
+        <location filename="../qml/pages/KeychainPage.qml" line="164" />
+        <source>PGP</source>
+        <translation>PGP</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/KeychainPage.qml" line="169" />
+        <source>Also encrypted with the PGP key %1 (%2). On connect GnuPG asks for that key's passphrase or the YubiKey PIN in its own window.</source>
+        <translation>Aussi chiffrée avec la clé PGP %1 (%2). À la connexion, GnuPG demande dans sa propre fenêtre la phrase de passe de cette clé ou le PIN de la YubiKey.</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/KeychainPage.qml" line="261" />
         <source>Save public key (SSH2 format)…</source>
         <translation>Enregistrer la clé publique (SSH2)…</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="250" />
+        <location filename="../qml/pages/KeychainPage.qml" line="270" />
         <source>Install on servers…</source>
         <translation>Sur les serveurs…</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="256" />
+        <location filename="../qml/pages/KeychainPage.qml" line="276" />
         <source>Save private key…</source>
         <translation>Enregistrer la clé privée…</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="266" />
+        <location filename="../qml/pages/KeychainPage.qml" line="286" />
         <source>Change or remove the key passphrase…</source>
         <translation>Modifier ou supprimer la phrase de passe…</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="266" />
+        <location filename="../qml/pages/KeychainPage.qml" line="286" />
         <source>Add a passphrase to the key…</source>
         <translation>Ajouter une phrase de passe à la clé…</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="271" />
+        <location filename="../qml/pages/KeychainPage.qml" line="292" />
+        <source>Remove the PGP layer…</source>
+        <translation>Retirer la couche PGP…</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/KeychainPage.qml" line="292" />
+        <source>Encrypt with PGP (GnuPG / YubiKey)…</source>
+        <translation>Chiffrer avec PGP (GnuPG / YubiKey)…</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/KeychainPage.qml" line="298" />
         <source>Change saved passphrase…</source>
         <translation>Modifier la phrase secrète enregistrée…</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="271" />
+        <location filename="../qml/pages/KeychainPage.qml" line="298" />
         <source>Save passphrase in vault…</source>
         <translation>Enregistrer la phrase secrète dans le coffre…</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="276" />
+        <location filename="../qml/pages/KeychainPage.qml" line="303" />
         <source>Forget saved passphrase</source>
         <translation>Oublier la phrase secrète enregistrée</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="279" />
+        <location filename="../qml/pages/KeychainPage.qml" line="306" />
         <source>Rename…</source>
         <translation>Renommer…</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="281" />
-        <location filename="../qml/pages/KeychainPage.qml" line="415" />
+        <location filename="../qml/pages/KeychainPage.qml" line="308" />
+        <location filename="../qml/pages/KeychainPage.qml" line="669" />
         <source>Delete</source>
         <translation>Supprimer</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="289" />
+        <location filename="../qml/pages/KeychainPage.qml" line="316" />
         <source>Save private key</source>
         <translation>Enregistrer la clé privée</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="289" />
+        <location filename="../qml/pages/KeychainPage.qml" line="316" />
         <source>Save public key</source>
         <translation>Enregistrer la clé publique</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="290" />
+        <location filename="../qml/pages/KeychainPage.qml" line="317" />
         <source>Private key (*)</source>
         <translation>Clé privée (*)</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="290" />
+        <location filename="../qml/pages/KeychainPage.qml" line="317" />
         <source>Public key (*.pub)</source>
         <translation>Clé publique (*.pub)</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="290" />
+        <location filename="../qml/pages/KeychainPage.qml" line="317" />
         <source>All files (*)</source>
         <translation>Tous les fichiers (*)</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="297" />
+        <location filename="../qml/pages/KeychainPage.qml" line="324" />
         <source>Export a protected key</source>
         <translation>Exporter une clé protégée</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="298" />
+        <location filename="../qml/pages/KeychainPage.qml" line="325" />
         <source>This key belongs to a host that asks for the master password, so it is kept encrypted with it. Enter the master password to export it.</source>
         <translation>Cette clé appartient à un hôte qui demande le mot de passe maître ; elle est donc chiffrée avec celui-ci. Saisissez-le pour l'exporter.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="299" />
+        <location filename="../qml/pages/KeychainPage.qml" line="326" />
         <source>Export</source>
         <translation>Exporter</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="300" />
-        <location filename="../qml/pages/KeychainPage.qml" line="303" />
+        <location filename="../qml/pages/KeychainPage.qml" line="328" />
+        <location filename="../qml/pages/KeychainPage.qml" line="333" />
+        <location filename="../qml/pages/KeychainPage.qml" line="434" />
         <source>Saved</source>
         <translation>Enregistré</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="315" />
+        <location filename="../qml/pages/KeychainPage.qml" line="345" />
         <source>Save key passphrase</source>
         <translation>Enregistrer la phrase secrète</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="316" />
+        <location filename="../qml/pages/KeychainPage.qml" line="346" />
         <source>Stored encrypted in the vault so you are not asked on every connection.</source>
         <translation>Stockée chiffrée dans le coffre pour ne pas être demandée à chaque connexion.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="318" />
+        <location filename="../qml/pages/KeychainPage.qml" line="348" />
         <source>Passphrase</source>
         <translation>Phrase secrète</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="323" />
-        <location filename="../qml/pages/KeychainPage.qml" line="371" />
-        <location filename="../qml/pages/KeychainPage.qml" line="400" />
-        <location filename="../qml/pages/KeychainPage.qml" line="414" />
+        <location filename="../qml/pages/KeychainPage.qml" line="353" />
+        <location filename="../qml/pages/KeychainPage.qml" line="401" />
+        <location filename="../qml/pages/KeychainPage.qml" line="454" />
+        <location filename="../qml/pages/KeychainPage.qml" line="588" />
+        <location filename="../qml/pages/KeychainPage.qml" line="630" />
+        <location filename="../qml/pages/KeychainPage.qml" line="654" />
+        <location filename="../qml/pages/KeychainPage.qml" line="668" />
         <source>Cancel</source>
         <translation>Annuler</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="326" />
+        <location filename="../qml/pages/KeychainPage.qml" line="356" />
         <source>Verify &amp; save</source>
         <translation>Vérifier et enregistrer</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="343" />
+        <location filename="../qml/pages/KeychainPage.qml" line="373" />
         <source>Key passphrase</source>
         <translation>Phrase secrète de la clé</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="343" />
+        <location filename="../qml/pages/KeychainPage.qml" line="373" />
         <source>Add a passphrase to the key</source>
         <translation>Ajouter une phrase de passe à la clé</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="344" />
+        <location filename="../qml/pages/KeychainPage.qml" line="374" />
         <source>Change the passphrase of "%1", or leave the new one empty to remove it.</source>
         <translation>Modifiez la phrase de passe de « %1 », ou laissez la nouvelle vide pour la supprimer.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="345" />
+        <location filename="../qml/pages/KeychainPage.qml" line="375" />
         <source>"%1" has no passphrase. With one, a copy of the key file is useless without it.</source>
         <translation>« %1 » n'a pas de phrase de passe. Avec une, une copie du fichier de clé est inutile sans elle.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="355" />
+        <location filename="../qml/pages/KeychainPage.qml" line="385" />
         <source>Current passphrase</source>
         <translation>Phrase de passe actuelle</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="356" />
+        <location filename="../qml/pages/KeychainPage.qml" line="386" />
         <source>New passphrase</source>
         <translation>Nouvelle phrase de passe</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="357" />
+        <location filename="../qml/pages/KeychainPage.qml" line="387" />
         <source>Empty = no passphrase</source>
         <translation>Vide = sans phrase de passe</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="359" />
+        <location filename="../qml/pages/KeychainPage.qml" line="389" />
         <source>Repeat the new passphrase</source>
         <translation>Répétez la nouvelle phrase de passe</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="361" />
+        <location filename="../qml/pages/KeychainPage.qml" line="391" />
         <source>Save it in the vault (not asked on every connection)</source>
         <translation>L'enregistrer dans le coffre (pas demandée à chaque connexion)</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="363" />
+        <location filename="../qml/pages/KeychainPage.qml" line="393" />
+        <location filename="../qml/pages/KeychainPage.qml" line="576" />
+        <location filename="../qml/pages/KeychainPage.qml" line="624" />
         <source>This key is protected by the master password.</source>
         <translation>Cette clé est protégée par le mot de passe maître.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="366" />
+        <location filename="../qml/pages/KeychainPage.qml" line="396" />
         <source>The key itself stays the same, so nothing changes on the servers. Copies saved earlier (exported files) keep their old passphrase.</source>
         <translation>La clé elle-même ne change pas : rien à modifier sur les serveurs. Les copies enregistrées avant (fichiers exportés) gardent l'ancienne phrase de passe.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="374" />
+        <location filename="../qml/pages/KeychainPage.qml" line="404" />
         <source>Remove passphrase</source>
         <translation>Supprimer la phrase de passe</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="374" />
+        <location filename="../qml/pages/KeychainPage.qml" line="404" />
         <source>Save</source>
         <translation>Enregistrer</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="382" />
+        <location filename="../qml/pages/KeychainPage.qml" line="412" />
         <source>Passphrase removed</source>
         <translation>Phrase de passe supprimée</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="382" />
+        <location filename="../qml/pages/KeychainPage.qml" line="412" />
         <source>Passphrase changed</source>
         <translation>Phrase de passe modifiée</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="382" />
+        <location filename="../qml/pages/KeychainPage.qml" line="412" />
         <source>Passphrase added</source>
         <translation>Phrase de passe ajoutée</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="395" />
+        <location filename="../qml/pages/KeychainPage.qml" line="432" />
+        <source>Key encrypted with PGP</source>
+        <translation>Clé chiffrée avec PGP</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/KeychainPage.qml" line="433" />
+        <source>PGP layer removed</source>
+        <translation>Couche PGP retirée</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/KeychainPage.qml" line="434" />
+        <source>Done</source>
+        <translation>Terminé</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/KeychainPage.qml" line="448" />
+        <source>Waiting for GnuPG</source>
+        <translation>En attente de GnuPG</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/KeychainPage.qml" line="449" />
+        <source>Enter the passphrase of your PGP key, or the PIN of your YubiKey / smart card, in the GnuPG window (it may open behind this one). Touch the YubiKey if it blinks.</source>
+        <translation>Saisissez la phrase de passe de votre clé PGP, ou le PIN de votre YubiKey / carte à puce, dans la fenêtre de GnuPG (elle peut s'ouvrir derrière celle-ci). Touchez la YubiKey si elle clignote.</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/KeychainPage.qml" line="459" />
+        <source>Did not work</source>
+        <translation>Cela n'a pas fonctionné</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/KeychainPage.qml" line="465" />
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/KeychainPage.qml" line="479" />
+        <source>Encrypt "%1" with PGP</source>
+        <translation>Chiffrer « %1 » avec PGP</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/KeychainPage.qml" line="480" />
+        <source>An extra lock that does not live in ShellWarden: the key is encrypted to your PGP key in GnuPG (Gpg4win / Kleopatra on Windows). To connect, GnuPG asks for that PGP key's passphrase, or for the PIN and a touch of the YubiKey that holds it. Even with the vault and the master password, nobody can use this SSH key without it.</source>
+        <translation>Un verrou de plus qui ne vit pas dans ShellWarden : la clé est chiffrée pour votre clé PGP dans GnuPG (Gpg4win / Kleopatra sous Windows). Pour se connecter, GnuPG demande la phrase de passe de cette clé PGP, ou le PIN et une touche de la YubiKey qui la porte. Même avec le coffre et le mot de passe maître, personne ne peut utiliser cette clé SSH sans elle.</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/KeychainPage.qml" line="503" />
+        <source>Windows: install Gpg4win (gpg4win.org), create or import your PGP key in Kleopatra (or move it to a YubiKey), then come back here.</source>
+        <translation>Windows : installez Gpg4win (gpg4win.org), créez ou importez votre clé PGP dans Kleopatra (ou déplacez-la sur une YubiKey), puis revenez ici.</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/KeychainPage.qml" line="516" />
+        <source>GnuPG has no PGP key that can encrypt. Create one in Kleopatra (File → New OpenPGP Key Pair) or with gpg --full-generate-key, or set up your YubiKey, then press Refresh.</source>
+        <translation>GnuPG n'a aucune clé PGP capable de chiffrer. Créez-en une dans Kleopatra (Fichier → Nouvelle paire de clés OpenPGP) ou avec gpg --full-generate-key, ou configurez votre YubiKey, puis cliquez sur Actualiser.</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/KeychainPage.qml" line="554" />
+        <source>YubiKey / card</source>
+        <translation>YubiKey / carte</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/KeychainPage.qml" line="559" />
+        <source>only the public key here</source>
+        <translation>seulement la clé publique ici</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/KeychainPage.qml" line="569" />
+        <source>until %1</source>
+        <translation>jusqu'au %1</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/KeychainPage.qml" line="581" />
+        <source>GnuPG asks for the PGP passphrase / PIN once now: the key is changed only after this test works. Keep a backup of the PGP key (or a second YubiKey): without it this SSH key cannot be used any more. The key's own passphrase stays as it is. Vault backups made before today still hold the key without the PGP layer.</source>
+        <translation>GnuPG demande maintenant une fois la phrase de passe PGP / le PIN : la clé n'est modifiée que si ce test réussit. Gardez une sauvegarde de la clé PGP (ou une deuxième YubiKey) : sans elle, cette clé SSH n'est plus utilisable. La phrase de passe propre de la clé reste la même. Les sauvegardes du coffre faites avant aujourd'hui contiennent encore la clé sans la couche PGP.</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/KeychainPage.qml" line="586" />
+        <source>Refresh</source>
+        <translation>Actualiser</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/KeychainPage.qml" line="591" />
+        <source>Encrypt and test</source>
+        <translation>Chiffrer et tester</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/KeychainPage.qml" line="610" />
+        <source>Remove the PGP layer of "%1"?</source>
+        <translation>Retirer la couche PGP de « %1 » ?</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/KeychainPage.qml" line="611" />
+        <source>GnuPG opens the key once more (PGP passphrase / YubiKey PIN); afterwards the key is kept only in the vault, as before (with its own passphrase, if it has one).</source>
+        <translation>GnuPG ouvre la clé une dernière fois (phrase de passe PGP / PIN de la YubiKey) ; ensuite la clé n'est plus gardée que dans le coffre, comme avant (avec sa propre phrase de passe, si elle en a une).</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/KeychainPage.qml" line="621" />
+        <source>PGP key: %1</source>
+        <translation>Clé PGP : %1</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/KeychainPage.qml" line="633" />
+        <source>Remove PGP layer</source>
+        <translation>Retirer la couche PGP</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/KeychainPage.qml" line="649" />
         <source>Rename key</source>
         <translation>Renommer la clé</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="396" />
+        <location filename="../qml/pages/KeychainPage.qml" line="650" />
         <source>Name</source>
         <translation>Nom</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="401" />
+        <location filename="../qml/pages/KeychainPage.qml" line="655" />
         <source>Rename</source>
         <translation>Renommer</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="409" />
+        <location filename="../qml/pages/KeychainPage.qml" line="663" />
         <source>Delete "%1"?</source>
         <translation>Supprimer « %1 » ?</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="410" />
+        <location filename="../qml/pages/KeychainPage.qml" line="664" />
         <source>The private key is removed from the vault. Export it first if you still need it. Hosts using it will fall back to password login.</source>
         <translation>La clé privée sera supprimée du coffre. Exportez-la d'abord si vous en avez encore besoin. Les hôtes qui l'utilisent passeront à la connexion par mot de passe.</translation>
     </message>
@@ -3222,6 +3442,7 @@
         <translation>Aucune clé secrète OpenPGP. Créez-en une dans Kleopatra (Fichier → Nouvelle paire de clés OpenPGP) ou insérez votre carte, puis rouvrez cette fenêtre.</translation>
     </message>
     <message>
+        <location filename="../qml/pages/KeychainPage.qml" line="549" />
         <source>(no name)</source>
         <translation>(sans nom)</translation>
     </message>
@@ -6077,7 +6298,7 @@ Raccourcis : Ctrl+Maj+T coffre, Ctrl+Tab onglet suivant, Ctrl+Maj+W fermer l'ong
         <translation>Télécharger vers…</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="172" />
+        <location filename="../qml/pages/SftpPanel.qml" line="214" />
         <source>Files</source>
         <translation>Fichiers</translation>
     </message>
@@ -6086,18 +6307,18 @@ Raccourcis : Ctrl+Maj+T coffre, Ctrl+Tab onglet suivant, Ctrl+Maj+W fermer l'ong
         <translation>Envoyer</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="197" />
-        <location filename="../qml/pages/SftpPanel.qml" line="507" />
+        <location filename="../qml/pages/SftpPanel.qml" line="239" />
+        <location filename="../qml/pages/SftpPanel.qml" line="567" />
         <source>New folder</source>
         <translation>Nouveau dossier</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="227" />
+        <location filename="../qml/pages/SftpPanel.qml" line="269" />
         <source>Type a path; Tab completes folder and file names, Enter opens.</source>
         <translation>Tapez un chemin ; Tab complète les noms de dossiers et fichiers, Entrée ouvre.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="345" />
+        <location filename="../qml/pages/SftpPanel.qml" line="405" />
         <source>Empty folder</source>
         <translation>Dossier vide</translation>
     </message>
@@ -6106,17 +6327,17 @@ Raccourcis : Ctrl+Maj+T coffre, Ctrl+Tab onglet suivant, Ctrl+Maj+W fermer l'ong
         <translation>Déposez pour envoyer vers %1</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="144" />
+        <location filename="../qml/pages/SftpPanel.qml" line="186" />
         <source>Send to the server — choose files</source>
         <translation>Envoyer au serveur — choisissez des fichiers</translation>
     </message>
     <message numerus="yes">
-        <location filename="../qml/pages/SftpPanel.qml" line="154" />
+        <location filename="../qml/pages/SftpPanel.qml" line="196" />
         <source>Save %n files to this PC — choose a folder</source>
         <translation><numerusform>Enregistrer %n fichier sur ce PC — choisissez un dossier</numerusform><numerusform>Enregistrer %n fichiers sur ce PC — choisissez un dossier</numerusform></translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="155" />
+        <location filename="../qml/pages/SftpPanel.qml" line="197" />
         <source>Save to this PC — choose a folder</source>
         <translation>Enregistrer sur ce PC — choisissez un dossier</translation>
     </message>
@@ -6149,7 +6370,7 @@ Raccourcis : Ctrl+Maj+T coffre, Ctrl+Tab onglet suivant, Ctrl+Maj+W fermer l'ong
         <translation>Choisir des fichiers sur cet ordinateur et les envoyer au serveur, dans %1</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="175" />
+        <location filename="../qml/pages/SftpPanel.qml" line="217" />
         <source>Transfer ▾</source>
         <translation>Transférer ▾</translation>
     </message>
@@ -6158,12 +6379,12 @@ Raccourcis : Ctrl+Maj+T coffre, Ctrl+Tab onglet suivant, Ctrl+Maj+W fermer l'ong
         <translation>Envoyer des fichiers au serveur ou enregistrer un fichier du serveur sur ce PC</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="184" />
+        <location filename="../qml/pages/SftpPanel.qml" line="226" />
         <source>To the server: choose files on this PC…</source>
         <translation>Vers le serveur : choisir des fichiers sur ce PC…</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="190" />
+        <location filename="../qml/pages/SftpPanel.qml" line="232" />
         <source>To this PC: save "%1"…</source>
         <translation>Vers ce PC : enregistrer « %1 »…</translation>
     </message>
@@ -6184,82 +6405,92 @@ Raccourcis : Ctrl+Maj+T coffre, Ctrl+Tab onglet suivant, Ctrl+Maj+W fermer l'ong
         <translation>Serveur</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="178" />
+        <location filename="../qml/pages/SftpPanel.qml" line="220" />
         <source>Send files to the server or save files from the server to this PC</source>
         <translation>Envoyer des fichiers au serveur ou enregistrer des fichiers du serveur sur ce PC</translation>
     </message>
     <message numerus="yes">
-        <location filename="../qml/pages/SftpPanel.qml" line="191" />
+        <location filename="../qml/pages/SftpPanel.qml" line="233" />
         <source>To this PC: save %n selected files…</source>
         <translation><numerusform>Vers ce PC : enregistrer %n fichier sélectionné…</numerusform><numerusform>Vers ce PC : enregistrer %n fichiers sélectionnés…</numerusform></translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="192" />
+        <location filename="../qml/pages/SftpPanel.qml" line="234" />
         <source>To this PC: select files on the server first</source>
         <translation>Vers ce PC : sélectionnez d'abord des fichiers sur le serveur</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="371" />
+        <location filename="../qml/pages/SftpPanel.qml" line="281" />
+        <source>Following the terminal: this panel goes to the folder the shell is in (cd). Click to stop.</source>
+        <translation>Suit le terminal : ce panneau va dans le dossier où se trouve le shell (cd). Cliquez pour arrêter.</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/SftpPanel.qml" line="282" />
+        <source>Not following the terminal. Click to go to the shell's folder and follow it.</source>
+        <translation>Ne suit pas le terminal. Cliquez pour aller dans le dossier du shell et le suivre.</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/SftpPanel.qml" line="431" />
         <source>Drop to send to the server, into %1</source>
         <translation>Déposez pour envoyer au serveur, dans %1</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="402" />
+        <location filename="../qml/pages/SftpPanel.qml" line="462" />
         <source>Folder</source>
         <translation>Dossier</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="402" />
+        <location filename="../qml/pages/SftpPanel.qml" line="462" />
         <source>%1 (%2 bytes)</source>
         <translation>%1 (%2 octets)</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="404" />
+        <location filename="../qml/pages/SftpPanel.qml" line="464" />
         <source>owner %1</source>
         <translation>propriétaire %1</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="406" />
+        <location filename="../qml/pages/SftpPanel.qml" line="466" />
         <source>symbolic link</source>
         <translation>lien symbolique</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="429" />
+        <location filename="../qml/pages/SftpPanel.qml" line="489" />
         <source>Transfers</source>
         <translation>Transferts</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="430" />
+        <location filename="../qml/pages/SftpPanel.qml" line="490" />
         <source>Clear finished</source>
         <translation>Effacer les terminés</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="446" />
+        <location filename="../qml/pages/SftpPanel.qml" line="506" />
         <source>done</source>
         <translation>terminé</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="446" />
+        <location filename="../qml/pages/SftpPanel.qml" line="506" />
         <source>cancelled</source>
         <translation>annulé</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="446" />
+        <location filename="../qml/pages/SftpPanel.qml" line="506" />
         <source>failed</source>
         <translation>échec</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="485" />
+        <location filename="../qml/pages/SftpPanel.qml" line="545" />
         <source>Edit here</source>
         <translation>Modifier ici</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="489" />
+        <location filename="../qml/pages/SftpPanel.qml" line="549" />
         <source>Open</source>
         <translation>Ouvrir</translation>
     </message>
     <message numerus="yes">
-        <location filename="../qml/pages/SftpPanel.qml" line="490" />
+        <location filename="../qml/pages/SftpPanel.qml" line="550" />
         <source>Save %n selected files to this PC…</source>
         <translation><numerusform>Enregistrer %n fichier sélectionné sur ce PC…</numerusform><numerusform>Enregistrer %n fichiers sélectionnés sur ce PC…</numerusform></translation>
     </message>
@@ -6268,7 +6499,7 @@ Raccourcis : Ctrl+Maj+T coffre, Ctrl+Tab onglet suivant, Ctrl+Maj+W fermer l'ong
         <translation>Enregistrer sur ce PC</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="491" />
+        <location filename="../qml/pages/SftpPanel.qml" line="551" />
         <source>Save to this PC…</source>
         <translation>Enregistrer sur ce PC…</translation>
     </message>
@@ -6277,54 +6508,54 @@ Raccourcis : Ctrl+Maj+T coffre, Ctrl+Tab onglet suivant, Ctrl+Maj+W fermer l'ong
         <translation>Télécharger…</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="498" />
+        <location filename="../qml/pages/SftpPanel.qml" line="558" />
         <source>Copy path</source>
         <translation>Copier le chemin</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="499" />
+        <location filename="../qml/pages/SftpPanel.qml" line="559" />
         <source>Rename…</source>
         <translation>Renommer…</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="501" />
-        <location filename="../qml/pages/SftpPanel.qml" line="536" />
+        <location filename="../qml/pages/SftpPanel.qml" line="561" />
+        <location filename="../qml/pages/SftpPanel.qml" line="596" />
         <source>Delete</source>
         <translation>Supprimer</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="507" />
+        <location filename="../qml/pages/SftpPanel.qml" line="567" />
         <source>Rename</source>
         <translation>Renommer</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="509" />
+        <location filename="../qml/pages/SftpPanel.qml" line="569" />
         <source>Name</source>
         <translation>Nom</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="513" />
-        <location filename="../qml/pages/SftpPanel.qml" line="534" />
+        <location filename="../qml/pages/SftpPanel.qml" line="573" />
+        <location filename="../qml/pages/SftpPanel.qml" line="594" />
         <source>Cancel</source>
         <translation>Annuler</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="516" />
+        <location filename="../qml/pages/SftpPanel.qml" line="576" />
         <source>OK</source>
         <translation>OK</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="529" />
+        <location filename="../qml/pages/SftpPanel.qml" line="589" />
         <source>Delete "%1" on the server?</source>
         <translation>Supprimer « %1 » sur le serveur ?</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="530" />
+        <location filename="../qml/pages/SftpPanel.qml" line="590" />
         <source>Only empty folders can be deleted.</source>
         <translation>Seuls les dossiers vides peuvent être supprimés.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="530" />
+        <location filename="../qml/pages/SftpPanel.qml" line="590" />
         <source>This cannot be undone.</source>
         <translation>Action irréversible.</translation>
     </message>
@@ -6461,264 +6692,300 @@ Raccourcis : Ctrl+Maj+T coffre, Ctrl+Tab onglet suivant, Ctrl+Maj+W fermer l'ong
 <context>
     <name>SshWorker</name>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="48" />
+        <location filename="../src/core/SshWorker.cpp" line="90" />
         <source>Kill switch is on and this host has no proxy. Direct connection blocked.</source>
         <translation>Kill switch actif et cet hôte n'a pas de proxy. Connexion directe bloquée.</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="54" />
+        <location filename="../src/core/SshWorker.cpp" line="100" />
         <source>Out of memory.</source>
         <translation>Mémoire insuffisante.</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="85" />
+        <location filename="../src/core/SshWorker.cpp" line="131" />
         <source>Connecting to jump host %1…</source>
         <translation>Connexion à l'hôte de rebond %1…</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="91" />
+        <location filename="../src/core/SshWorker.cpp" line="137" />
         <source>Jump host failed: %1</source>
         <translation>Échec de l'hôte de rebond : %1</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="96" />
+        <location filename="../src/core/SshWorker.cpp" line="142" />
         <source>Jump host connected, negotiating SSH with %1…</source>
         <translation>Hôte de rebond connecté, négociation SSH avec %1…</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="98" />
+        <location filename="../src/core/SshWorker.cpp" line="144" />
         <source>Connecting to proxy %1:%2…</source>
         <translation>Connexion au proxy %1:%2…</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="106" />
+        <location filename="../src/core/SshWorker.cpp" line="152" />
         <source>Proxy failed: %1. Direct connection was NOT attempted.</source>
         <translation>Échec du proxy : %1. Aucune connexion directe n'a été tentée.</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="111" />
+        <location filename="../src/core/SshWorker.cpp" line="157" />
         <source>Proxy tunnel up, negotiating SSH…</source>
         <translation>Tunnel proxy établi, négociation SSH…</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="113" />
+        <location filename="../src/core/SshWorker.cpp" line="159" />
         <source>Connecting to %1:%2…</source>
         <translation>Connexion à %1:%2…</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="117" />
+        <location filename="../src/core/SshWorker.cpp" line="163" />
         <source>Connection failed: %1</source>
         <translation>Échec de la connexion : %1</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="127" />
+        <location filename="../src/core/SshWorker.cpp" line="173" />
         <source>Cannot read the server host key.</source>
         <translation>Impossible de lire la clé d'hôte du serveur.</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="157" />
+        <location filename="../src/core/SshWorker.cpp" line="203" />
         <source>Host key check failed: %1</source>
         <translation>Échec de la vérification de la clé d'hôte : %1</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="167" />
+        <location filename="../src/core/SshWorker.cpp" line="213" />
         <source>Host key not accepted. Connection closed.</source>
         <translation>Clé d'hôte refusée. Connexion fermée.</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="174" />
+        <location filename="../src/core/SshWorker.cpp" line="220" />
         <source>Warning: could not save the host key.</source>
         <translation>Attention : impossible d'enregistrer la clé d'hôte.</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="191" />
+        <location filename="../src/core/SshWorker.cpp" line="237" />
         <source>Authenticating as %1…</source>
         <translation>Authentification en tant que %1…</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="194" />
+        <location filename="../src/core/SshWorker.cpp" line="240" />
         <source>no authentication (the server let us in)</source>
         <translation>sans authentification (le serveur a laissé entrer)</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="220" />
+        <location filename="../src/core/SshWorker.cpp" line="266" />
         <source>Access denied. Password for %1@%2</source>
         <translation>Accès refusé. Mot de passe pour %1@%2</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="222" />
+        <location filename="../src/core/SshWorker.cpp" line="268" />
         <source>Password for %1@%2</source>
         <translation>Mot de passe pour %1@%2</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="241" />
+        <location filename="../src/core/SshWorker.cpp" line="287" />
         <source>No usable authentication method. Server offers: %1</source>
         <translation>Aucune méthode d'authentification utilisable. Le serveur propose : %1</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="248" />
+        <location filename="../src/core/SshWorker.cpp" line="294" />
         <source>No SSH agent is running on this computer; skipping it.</source>
         <translation>Aucun agent SSH sur cet ordinateur ; ignoré.</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="255" />
+        <location filename="../src/core/SshWorker.cpp" line="301" />
         <source>This libssh build cannot use an SSH agent.</source>
         <translation>Cette version de libssh ne sait pas utiliser un agent SSH.</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="259" />
+        <location filename="../src/core/SshWorker.cpp" line="305" />
         <source>Trying the keys from the SSH agent…</source>
         <translation>Essai des clés de l'agent SSH…</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="263" />
-        <location filename="../src/core/SshWorker.cpp" line="272" />
+        <location filename="../src/core/SshWorker.cpp" line="309" />
+        <location filename="../src/core/SshWorker.cpp" line="318" />
         <source>a key from the SSH agent</source>
         <translation>une clé de l'agent SSH</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="274" />
+        <location filename="../src/core/SshWorker.cpp" line="320" />
         <source>Agent key accepted, the server requires another factor.</source>
         <translation>Clé de l'agent acceptée, le serveur demande un autre facteur.</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="277" />
+        <location filename="../src/core/SshWorker.cpp" line="323" />
         <source>The server accepted none of the agent's keys.</source>
         <translation>Le serveur n'a accepté aucune clé de l'agent.</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="328" />
+        <location filename="../src/core/SshWorker.cpp" line="374" />
         <source>Passphrase for the private key</source>
         <translation>Phrase secrète de la clé privée</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="340" />
+        <location filename="../src/core/SshWorker.cpp" line="386" />
         <source>Wrong passphrase. Passphrase for the private key</source>
         <translation>Phrase secrète incorrecte. Phrase secrète de la clé privée</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="343" />
+        <location filename="../src/core/SshWorker.cpp" line="389" />
         <source>The stored private key could not be read; skipping it.</source>
         <translation>La clé privée enregistrée est illisible ; elle est ignorée.</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="367" />
+        <location filename="../src/core/SshWorker.cpp" line="413" />
         <source>key %1</source>
         <translation>clé %1</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="368" />
+        <location filename="../src/core/SshWorker.cpp" line="414" />
         <source>key "%1" (%2)</source>
         <translation>clé « %1 » (%2)</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="382" />
+        <location filename="../src/core/SshWorker.cpp" line="416" />
+        <source>, opened with PGP</source>
+        <translation>, ouverte avec PGP</translation>
+    </message>
+    <message>
+        <location filename="../src/core/SshWorker.cpp" line="430" />
         <source>Key accepted, the server requires another factor.</source>
         <translation>Clé acceptée, le serveur exige un autre facteur.</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="385" />
+        <location filename="../src/core/SshWorker.cpp" line="433" />
         <source>The server rejected the key.</source>
         <translation>Le serveur a refusé la clé.</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="423" />
+        <location filename="../src/core/SshWorker.cpp" line="471" />
         <source>password</source>
         <translation>mot de passe</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="424" />
+        <location filename="../src/core/SshWorker.cpp" line="472" />
         <source>keyboard-interactive (password or one-time code)</source>
         <translation>keyboard-interactive (mot de passe ou code à usage unique)</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="433" />
+        <location filename="../src/core/SshWorker.cpp" line="481" />
         <source>Partial success, the server requires another factor.</source>
         <translation>Succès partiel, le serveur exige un autre facteur.</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="438" />
+        <location filename="../src/core/SshWorker.cpp" line="486" />
         <source>Access denied.</source>
         <translation>Accès refusé.</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="462" />
+        <location filename="../src/core/SshWorker.cpp" line="510" />
         <source>Authentication cancelled.</source>
         <translation>Authentification annulée.</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="580" />
-        <location filename="../src/core/SshWorker.cpp" line="679" />
+        <location filename="../src/core/SshWorker.cpp" line="628" />
+        <location filename="../src/core/SshWorker.cpp" line="727" />
         <source>Cannot open a session channel: %1</source>
         <translation>Impossible d'ouvrir un canal de session : %1</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="684" />
+        <location filename="../src/core/SshWorker.cpp" line="732" />
         <source>The server refused a terminal: %1</source>
         <translation>Le serveur a refusé un terminal : %1</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="696" />
+        <location filename="../src/core/SshWorker.cpp" line="744" />
         <source>Agent forwarding is on, but no SSH agent is running on this computer.</source>
         <translation>Le transfert d'agent est activé, mais aucun agent SSH ne tourne sur cet ordinateur.</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="698" />
+        <location filename="../src/core/SshWorker.cpp" line="746" />
         <source>The server refused agent forwarding.</source>
         <translation>Le serveur a refusé le transfert d'agent.</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="701" />
+        <location filename="../src/core/SshWorker.cpp" line="749" />
         <source>The server refused a shell: %1</source>
         <translation>Le serveur a refusé un shell : %1</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="720" />
+        <location filename="../src/core/SshWorker.cpp" line="768" />
         <source>Connection lost (keepalive failed).</source>
         <translation>Connexion perdue (échec du keepalive).</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="727" />
+        <location filename="../src/core/SshWorker.cpp" line="775" />
         <source>Connected</source>
         <translation>Connecté</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="752" />
+        <location filename="../src/core/SshWorker.cpp" line="800" />
         <source>Connection lost: %1</source>
         <translation>Connexion perdue : %1</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="775" />
+        <location filename="../src/core/SshWorker.cpp" line="824" />
         <source>Session ended (exit code %1).</source>
         <translation>Session terminée (code de sortie %1).</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="775" />
+        <location filename="../src/core/SshWorker.cpp" line="824" />
         <source>Session ended.</source>
         <translation>Session terminée.</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="787" />
+        <location filename="../src/core/SshWorker.cpp" line="836" />
         <source>Write failed: %1</source>
         <translation>Échec de l'écriture : %1</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="808" />
+        <location filename="../src/core/SshWorker.cpp" line="68" />
+        <location filename="../src/core/SshWorker.cpp" line="857" />
         <source>Disconnected.</source>
         <translation>Déconnecté.</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="972" />
+        <location filename="../src/core/SshWorker.cpp" line="50" />
+        <source>the jump host's key</source>
+        <translation>la clé de l'hôte de rebond</translation>
+    </message>
+    <message>
+        <location filename="../src/core/SshWorker.cpp" line="51" />
+        <source>the key</source>
+        <translation>la clé</translation>
+    </message>
+    <message>
+        <location filename="../src/core/SshWorker.cpp" line="51" />
+        <source>key "%1"</source>
+        <translation>la clé « %1 »</translation>
+    </message>
+    <message>
+        <location filename="../src/core/SshWorker.cpp" line="58" />
+        <source>Decrypting %1 with PGP: enter the PGP passphrase or the card PIN (and touch the YubiKey) in the GnuPG window…</source>
+        <translation>Déchiffrement de %1 avec PGP : saisissez la phrase de passe PGP ou le PIN de la carte (et touchez la YubiKey) dans la fenêtre de GnuPG…</translation>
+    </message>
+    <message>
+        <location filename="../src/core/SshWorker.cpp" line="66" />
+        <source>PGP: %1</source>
+        <translation>PGP : %1</translation>
+    </message>
+    <message>
+        <location filename="../src/core/SshWorker.cpp" line="73" />
+        <source>PGP: the decrypted text is not a private key.</source>
+        <translation>PGP : le texte déchiffré n'est pas une clé privée.</translation>
+    </message>
+    <message>
+        <location filename="../src/core/SshWorker.cpp" line="1114" />
         <source>The monitor stopped on the server.</source>
         <translation>Le moniteur s'est arrêté sur le serveur.</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="982" />
+        <location filename="../src/core/SshWorker.cpp" line="1124" />
         <source>Cannot open a channel.</source>
         <translation>Impossible d'ouvrir un canal.</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="1004" />
+        <location filename="../src/core/SshWorker.cpp" line="1146" />
         <source>No answer in %1 s.</source>
         <translation>Pas de réponse en %1 s.</translation>
     </message>
@@ -6758,7 +7025,7 @@ Raccourcis : Ctrl+Maj+T coffre, Ctrl+Tab onglet suivant, Ctrl+Maj+W fermer l'ong
         <translation>Le fichier dépasse 5 Mo : téléchargez-le.</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="904" />
+        <location filename="../src/core/SshWorker.cpp" line="954" />
         <location filename="../src/core/SshSftp.cpp" line="38" />
         <source>Not connected.</source>
         <translation>Non connecté.</translation>
@@ -7262,271 +7529,271 @@ Raccourcis : Ctrl+Maj+T coffre, Ctrl+Tab onglet suivant, Ctrl+Maj+W fermer l'ong
 <context>
     <name>TerminalSession</name>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="184" />
+        <location filename="../src/app/TerminalSession.cpp" line="188" />
         <source>Server host key CHANGED</source>
         <translation>La clé d'hôte du serveur a CHANGÉ</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="186" />
+        <location filename="../src/app/TerminalSession.cpp" line="190" />
         <source>Verify the server's host key</source>
         <translation>Vérifiez la clé d'hôte du serveur</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="194" />
+        <location filename="../src/app/TerminalSession.cpp" line="198" />
         <source>Authentication rejected, asking again</source>
         <translation>Authentification refusée, nouvelle demande</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="205" />
-        <location filename="../src/app/TerminalSession.cpp" line="210" />
-        <location filename="../src/app/TerminalSession.cpp" line="393" />
-        <location filename="../src/app/TerminalSession.cpp" line="1029" />
-        <location filename="../src/app/TerminalSession.cpp" line="1218" />
+        <location filename="../src/app/TerminalSession.cpp" line="209" />
+        <location filename="../src/app/TerminalSession.cpp" line="216" />
+        <location filename="../src/app/TerminalSession.cpp" line="406" />
+        <location filename="../src/app/TerminalSession.cpp" line="1095" />
+        <location filename="../src/app/TerminalSession.cpp" line="1284" />
         <source>Connected</source>
         <translation>Connecté</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="211" />
+        <location filename="../src/app/TerminalSession.cpp" line="217" />
         <source>%1 · signed in with %2</source>
         <translation>%1 · connexion par %2</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="235" />
+        <location filename="../src/app/TerminalSession.cpp" line="241" />
         <source>Server sees the client as %1</source>
         <translation>Le serveur voit le client comme %1</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="236" />
+        <location filename="../src/app/TerminalSession.cpp" line="242" />
         <source>port %1 → server %2</source>
         <translation>port %1 → serveur %2</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="255" />
-        <location filename="../src/app/TerminalSession.cpp" line="1044" />
+        <location filename="../src/app/TerminalSession.cpp" line="268" />
+        <location filename="../src/app/TerminalSession.cpp" line="1110" />
         <source>Connection failed / lost</source>
         <translation>Connexion échouée / perdue</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="255" />
-        <location filename="../src/app/TerminalSession.cpp" line="1044" />
+        <location filename="../src/app/TerminalSession.cpp" line="268" />
+        <location filename="../src/app/TerminalSession.cpp" line="1110" />
         <source>Disconnected</source>
         <translation>Déconnecté</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="276" />
+        <location filename="../src/app/TerminalSession.cpp" line="289" />
         <source>Reconnecting (attempt %1 of %2)</source>
         <translation>Reconnexion (tentative %1 sur %2)</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="317" />
+        <location filename="../src/app/TerminalSession.cpp" line="330" />
         <source>Uploaded %1</source>
         <translation>Envoyé : %1</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="317" />
+        <location filename="../src/app/TerminalSession.cpp" line="330" />
         <source>Downloaded %1</source>
         <translation>Téléchargé : %1</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="321" />
+        <location filename="../src/app/TerminalSession.cpp" line="334" />
         <source>Transfer failed: %1</source>
         <translation>Échec du transfert : %1</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="337" />
+        <location filename="../src/app/TerminalSession.cpp" line="350" />
         <source>Tunnel opened</source>
         <translation>Tunnel ouvert</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="337" />
+        <location filename="../src/app/TerminalSession.cpp" line="350" />
         <source>Tunnel error</source>
         <translation>Erreur de tunnel</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="341" />
+        <location filename="../src/app/TerminalSession.cpp" line="354" />
         <source>Connecting…</source>
         <translation>Connexion…</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="342" />
+        <location filename="../src/app/TerminalSession.cpp" line="355" />
         <source>Connecting to %1</source>
         <translation>Connexion à %1</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="370" />
+        <location filename="../src/app/TerminalSession.cpp" line="383" />
         <source>Serial · %1 · %2 baud</source>
         <translation>Série · %1 · %2 bauds</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="375" />
+        <location filename="../src/app/TerminalSession.cpp" line="388" />
         <source>Cannot open %1: %2</source>
         <translation>Impossible d'ouvrir %1 : %2</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="376" />
+        <location filename="../src/app/TerminalSession.cpp" line="389" />
         <source>Serial port error</source>
         <translation>Erreur du port série</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="390" />
+        <location filename="../src/app/TerminalSession.cpp" line="403" />
         <source>Serial port closed: %1</source>
         <translation>Port série fermé : %1</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="394" />
+        <location filename="../src/app/TerminalSession.cpp" line="407" />
         <source>Serial port opened</source>
         <translation>Port série ouvert</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="398" />
+        <location filename="../src/app/TerminalSession.cpp" line="411" />
         <source>This build has no serial port support.</source>
         <translation>Cette version ne prend pas en charge les ports série.</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="456" />
+        <location filename="../src/app/TerminalSession.cpp" line="470" />
         <source>Connection blocked</source>
         <translation>Connexion bloquée</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="470" />
+        <location filename="../src/app/TerminalSession.cpp" line="484" />
         <source>Session closed by the kill switch</source>
         <translation>Session fermée par le kill switch</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="550" />
+        <location filename="../src/app/TerminalSession.cpp" line="566" />
         <source>Host key accepted</source>
         <translation>Clé d'hôte acceptée</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="550" />
-        <location filename="../src/app/TerminalSession.cpp" line="553" />
+        <location filename="../src/app/TerminalSession.cpp" line="566" />
+        <location filename="../src/app/TerminalSession.cpp" line="569" />
         <source>Host key rejected</source>
         <translation>Clé d'hôte refusée</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="552" />
+        <location filename="../src/app/TerminalSession.cpp" line="568" />
         <source>New host key trusted</source>
         <translation>Nouvelle clé d'hôte approuvée</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="552" />
+        <location filename="../src/app/TerminalSession.cpp" line="568" />
         <source>Changed host key accepted</source>
         <translation>Clé d'hôte modifiée acceptée</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="564" />
+        <location filename="../src/app/TerminalSession.cpp" line="580" />
         <source>Authenticating…</source>
         <translation>Authentification…</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="629" />
+        <location filename="../src/app/TerminalSession.cpp" line="645" />
         <source>Disconnected.</source>
         <translation>Déconnecté.</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="632" />
+        <location filename="../src/app/TerminalSession.cpp" line="648" />
         <source>Disconnected by user</source>
         <translation>Déconnecté par l'utilisateur</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="648" />
-        <location filename="../src/app/TerminalSession.cpp" line="659" />
-        <location filename="../src/app/TerminalSession.cpp" line="671" />
+        <location filename="../src/app/TerminalSession.cpp" line="664" />
+        <location filename="../src/app/TerminalSession.cpp" line="675" />
+        <location filename="../src/app/TerminalSession.cpp" line="687" />
         <source>Not connected.</source>
         <translation>Non connecté.</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="682" />
+        <location filename="../src/app/TerminalSession.cpp" line="698" />
         <source>Created folder</source>
         <translation>Dossier créé</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="690" />
+        <location filename="../src/app/TerminalSession.cpp" line="706" />
         <source>Deleted on server</source>
         <translation>Supprimé sur le serveur</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="698" />
+        <location filename="../src/app/TerminalSession.cpp" line="714" />
         <source>Renamed</source>
         <translation>Renommé</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="717" />
+        <location filename="../src/app/TerminalSession.cpp" line="733" />
         <source>Download refused: unsafe file name</source>
         <translation>Téléchargement refusé : nom de fichier dangereux</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="848" />
+        <location filename="../src/app/TerminalSession.cpp" line="914" />
         <source>Cannot write %1: %2</source>
         <translation>Impossible d'écrire %1 : %2</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="855" />
+        <location filename="../src/app/TerminalSession.cpp" line="921" />
         <source>Session log started</source>
         <translation>Journal de session démarré</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="868" />
+        <location filename="../src/app/TerminalSession.cpp" line="934" />
         <source>Session log saved</source>
         <translation>Journal de session enregistré</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="889" />
+        <location filename="../src/app/TerminalSession.cpp" line="955" />
         <source>Tunnel closed</source>
         <translation>Tunnel fermé</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="990" />
+        <location filename="../src/app/TerminalSession.cpp" line="1056" />
         <source>This server does not report its load (Linux /proc is needed).</source>
         <translation>Ce serveur ne donne pas sa charge (Linux /proc requis).</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="1026" />
+        <location filename="../src/app/TerminalSession.cpp" line="1092" />
         <source>Connecting to %1:%2…</source>
         <translation>Connexion à %1:%2…</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="1030" />
+        <location filename="../src/app/TerminalSession.cpp" line="1096" />
         <source>Telnet connected (not encrypted)</source>
         <translation>Telnet connecté (non chiffré)</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="1041" />
+        <location filename="../src/app/TerminalSession.cpp" line="1107" />
         <source>Session ended.</source>
         <translation>Session terminée.</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="1042" />
+        <location filename="../src/app/TerminalSession.cpp" line="1108" />
         <source>Connection lost: %1</source>
         <translation>Connexion perdue : %1</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="1042" />
+        <location filename="../src/app/TerminalSession.cpp" line="1108" />
         <source>Cannot connect: %1</source>
         <translation>Connexion impossible : %1</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="1178" />
+        <location filename="../src/app/TerminalSession.cpp" line="1244" />
         <source>SSHFP: the host key matches DNS</source>
         <translation>SSHFP : la clé correspond au DNS</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="1178" />
+        <location filename="../src/app/TerminalSession.cpp" line="1244" />
         <source>SSHFP: the host key does NOT match DNS</source>
         <translation>SSHFP : la clé ne correspond PAS au DNS</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="1178" />
+        <location filename="../src/app/TerminalSession.cpp" line="1244" />
         <source>SSHFP: no records in DNS</source>
         <translation>SSHFP : aucun enregistrement dans le DNS</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="1198" />
+        <location filename="../src/app/TerminalSession.cpp" line="1264" />
         <source>This computer · %1</source>
         <translation>Cet ordinateur · %1</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="1215" />
+        <location filename="../src/app/TerminalSession.cpp" line="1281" />
         <source>The shell ended (exit code %1).</source>
         <translation>Le shell s'est terminé (code %1).</translation>
     </message>
@@ -8176,6 +8443,104 @@ Raccourcis : Ctrl+Maj+T coffre, Ctrl+Tab onglet suivant, Ctrl+Maj+W fermer l'ong
         <location filename="../src/core/Minisign.cpp" line="67" />
         <source>Wrong signature of the trusted comment.</source>
         <translation>Signature invalide du commentaire de confiance.</translation>
+    </message>
+</context>
+<context>
+    <name>pgp</name>
+    <message>
+        <location filename="../src/core/Pgp.cpp" line="116" />
+        <source>GnuPG (gpg) was not found. Install Gpg4win (Windows) or gnupg (Linux) and restart ShellWarden.</source>
+        <translation>GnuPG (gpg) est introuvable. Installez Gpg4win (Windows) ou gnupg (Linux) et redémarrez ShellWarden.</translation>
+    </message>
+    <message>
+        <location filename="../src/core/Pgp.cpp" line="160" />
+        <source>GnuPG does not run: %1</source>
+        <translation>GnuPG ne démarre pas : %1</translation>
+    </message>
+    <message>
+        <location filename="../src/core/Pgp.cpp" line="177" />
+        <source>GnuPG could not list its keys: %1</source>
+        <translation>GnuPG n'a pas pu lister ses clés : %1</translation>
+    </message>
+    <message>
+        <location filename="../src/core/Pgp.cpp" line="253" />
+        <source>Not a PGP key fingerprint.</source>
+        <translation>Ce n'est pas une empreinte de clé PGP.</translation>
+    </message>
+    <message>
+        <location filename="../src/core/Pgp.cpp" line="274" />
+        <source>GnuPG did not answer.</source>
+        <translation>GnuPG n'a pas répondu.</translation>
+    </message>
+    <message>
+        <location filename="../src/core/Pgp.cpp" line="276" />
+        <source>This PGP key cannot encrypt (expired, revoked or without an encryption subkey).</source>
+        <translation>Cette clé PGP ne peut pas chiffrer (expirée, révoquée ou sans sous-clé de chiffrement).</translation>
+    </message>
+    <message>
+        <location filename="../src/core/Pgp.cpp" line="290" />
+        <source>This is not a PGP message.</source>
+        <translation>Ce n'est pas un message PGP.</translation>
+    </message>
+    <message>
+        <location filename="../src/core/Pgp.cpp" line="305" />
+        <source>Cancelled.</source>
+        <translation>Annulé.</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/core/Pgp.cpp" line="309" />
+        <source>No answer from GnuPG in %n minute(s): the PGP passphrase / PIN window was not answered.</source>
+        <translation><numerusform>Pas de réponse de GnuPG en %n minute : la fenêtre de phrase de passe PGP / PIN est restée sans réponse.</numerusform><numerusform>Pas de réponse de GnuPG en %n minutes : la fenêtre de phrase de passe PGP / PIN est restée sans réponse.</numerusform></translation>
+    </message>
+    <message>
+        <location filename="../src/core/Pgp.cpp" line="355" />
+        <source>The PGP passphrase / PIN window was cancelled.</source>
+        <translation>La fenêtre de phrase de passe PGP / PIN a été annulée.</translation>
+    </message>
+    <message>
+        <location filename="../src/core/Pgp.cpp" line="357" />
+        <source>The PIN of the card is blocked (too many wrong tries). Unblock it with the admin PIN / PUK (Kleopatra or gpg --card-edit).</source>
+        <translation>Le PIN de la carte est bloqué (trop d'essais erronés). Débloquez-le avec le PIN administrateur / PUK (Kleopatra ou gpg --card-edit).</translation>
+    </message>
+    <message>
+        <location filename="../src/core/Pgp.cpp" line="359" />
+        <source>Wrong PGP passphrase or card PIN.</source>
+        <translation>Phrase de passe PGP ou PIN de carte incorrect.</translation>
+    </message>
+    <message>
+        <location filename="../src/core/Pgp.cpp" line="361" />
+        <source>Plug in the YubiKey / smart card that holds the PGP key and try again.</source>
+        <translation>Branchez la YubiKey / carte à puce qui porte la clé PGP et réessayez.</translation>
+    </message>
+    <message>
+        <location filename="../src/core/Pgp.cpp" line="363" />
+        <source>GnuPG cannot show its passphrase window (pinentry). Install Gpg4win (Windows) or pinentry-qt / pinentry-gnome3 (Linux).</source>
+        <translation>GnuPG ne peut pas afficher sa fenêtre de phrase de passe (pinentry). Installez Gpg4win (Windows) ou pinentry-qt / pinentry-gnome3 (Linux).</translation>
+    </message>
+    <message>
+        <location filename="../src/core/Pgp.cpp" line="365" />
+        <source>gpg-agent does not run.</source>
+        <translation>gpg-agent n'est pas lancé.</translation>
+    </message>
+    <message>
+        <location filename="../src/core/Pgp.cpp" line="367" />
+        <source>The PGP passphrase / PIN window timed out.</source>
+        <translation>La fenêtre de phrase de passe PGP / PIN a expiré.</translation>
+    </message>
+    <message>
+        <location filename="../src/core/Pgp.cpp" line="369" />
+        <source>The PGP secret key for this is not on this computer (or its YubiKey / smart card is not plugged in).</source>
+        <translation>La clé secrète PGP pour cela n'est pas sur cet ordinateur (ou sa YubiKey / carte à puce n'est pas branchée).</translation>
+    </message>
+    <message>
+        <location filename="../src/core/Pgp.cpp" line="374" />
+        <source>GnuPG failed.</source>
+        <translation>Échec de GnuPG.</translation>
+    </message>
+    <message>
+        <location filename="../src/core/Pgp.cpp" line="374" />
+        <source>GnuPG: %1</source>
+        <translation>GnuPG : %1</translation>
     </message>
 </context>
 </TS>

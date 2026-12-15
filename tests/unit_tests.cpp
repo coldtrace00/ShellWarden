@@ -13,6 +13,7 @@
 #include "core/KeyTools.h"
 #include "core/BackgroundThreads.h"
 #include "core/ProxyTunnel.h"
+#include "core/Pgp.h"
 #include "terminal/PasteGuard.h"
 
 #include "blake3.h"
@@ -26,6 +27,7 @@
 #include <QJsonObject>
 #include <QTemporaryDir>
 #include <QElapsedTimer>
+#include <QProcess>
 #include <atomic>
 #include <thread>
 
@@ -466,6 +468,171 @@ static void testKeyPassphrase()
     CHECK(changePassphrase("not a key", QString(), "x", &out, &err) == PassphraseChange::Invalid, "garbage is refused");
 }
 
+
+// The extra PGP layer (GnuPG). Runs in its own GnuPG home with a scripted
+// pinentry, so it touches no real keyring. Skipped when gpg is not installed.
+static QByteArray gpgRun(const QStringList &args, const QByteArray &in = {}, int *code = nullptr)
+{
+    QProcess p;
+    p.start(pgp::gpgProgram(), QStringList{"--batch", "--no-tty"} + args);
+    p.waitForStarted(10000);
+    p.write(in);
+    p.closeWriteChannel();
+    p.waitForFinished(120000);
+    if (code) *code = p.exitCode();
+    return p.readAllStandardOutput();
+}
+
+static void testPgp()
+{
+    std::printf("[pgp]\n");
+    // status lines -> messages (no gpg needed)
+    CHECK(pgp::describeFailure("[GNUPG:] ERROR pkdecrypt_failed 83886179\n", {}).contains("cancelled"), "pgp: cancelled pinentry");
+    CHECK(pgp::describeFailure("[GNUPG:] BAD_PASSPHRASE 1234\n[GNUPG:] DECRYPTION_FAILED\n", {}).contains("Wrong"), "pgp: wrong passphrase");
+    CHECK(pgp::describeFailure("[GNUPG:] SC_OP_FAILURE 2\n", {}).contains("Wrong"), "pgp: wrong card PIN");
+    CHECK(pgp::describeFailure("[GNUPG:] ERROR pkdecrypt_failed 100663426\n", {}).contains("blocked"), "pgp: PIN blocked");
+    CHECK(pgp::describeFailure("[GNUPG:] CARDCTRL 4\n[GNUPG:] DECRYPTION_FAILED\n", {}).contains("Plug in"), "pgp: card not plugged in");
+    CHECK(pgp::describeFailure("[GNUPG:] NO_SECKEY ABCDEF0123456789\n[GNUPG:] DECRYPTION_FAILED\n", {}).contains("not on this computer"),
+          "pgp: no secret key");
+    CHECK(pgp::describeFailure({}, "gpg: something odd\n").contains("something odd"), "pgp: unknown failure shows gpg's line");
+    CHECK(pgp::isMessage("\n-----BEGIN PGP MESSAGE-----\nxx") && !pgp::isMessage("-----BEGIN OPENSSH PRIVATE KEY-----"), "pgp: message detection");
+    {
+        QByteArray out; QString err;
+        CHECK(!pgp::decrypt("-----BEGIN OPENSSH PRIVATE KEY-----\n", &out, &err) && !err.isEmpty(), "pgp: refuses to decrypt a non-message");
+        CHECK(!pgp::encrypt("x", "not-a-fingerprint", &out, &err), "pgp: refuses a bad fingerprint");
+    }
+
+    if (pgp::gpgProgram().isEmpty()) {
+        std::printf("  skip gpg not installed\n");
+        return;
+    }
+#ifdef _WIN32
+    std::printf("  skip GnuPG runs only on Linux here\n");   // the scripted pinentry is a shell script
+    return;
+#else
+    QTemporaryDir home;
+    QFile::setPermissions(home.path(), QFile::ReadOwner | QFile::WriteOwner | QFile::ExeOwner);
+    const QByteArray oldHome = qgetenv("GNUPGHOME");
+    qputenv("GNUPGHOME", home.path().toUtf8());
+    const QString answer = home.path() + "/pin-answer";
+    {
+        QFile f(home.path() + "/pinentry.sh");
+        f.open(QIODevice::WriteOnly);
+        f.write("#!/bin/sh\n"
+                "echo 'OK ready'\n"
+                "while IFS= read -r line; do\n"
+                "  ans=$(cat '" + answer.toUtf8() + "' 2>/dev/null)\n"
+                "  case \"$line\" in\n"
+                "    GETPIN*) case \"$ans\" in\n"
+                "        CANCEL) echo 'ERR 83886179 Operation cancelled <Pinentry>' ;;\n"
+                "        SLEEP) sleep 20; echo 'ERR 83886179 Operation cancelled <Pinentry>' ;;\n"
+                "        *) echo \"D $ans\"; echo OK ;;\n"
+                "      esac ;;\n"
+                "    BYE*) echo OK; exit 0 ;;\n"
+                "    *) echo OK ;;\n"
+                "  esac\n"
+                "done\n");
+        f.close();
+        f.setPermissions(QFile::ReadOwner | QFile::WriteOwner | QFile::ExeOwner);
+        QFile c(home.path() + "/gpg-agent.conf");
+        c.open(QIODevice::WriteOnly);
+        c.write("pinentry-program " + home.path().toUtf8() + "/pinentry.sh\ndefault-cache-ttl 0\nmax-cache-ttl 0\n");
+        c.close();
+    }
+    auto setAnswer = [&](const QByteArray &a) { QFile f(answer); f.open(QIODevice::WriteOnly); f.write(a); };
+    int code = -1;
+    gpgRun({"--passphrase", "", "--quick-gen-key", "Plain Key <plain@example.org>", "future-default", "default", "never"}, {}, &code);
+    CHECK(code == 0, "pgp: test key without passphrase");
+    gpgRun({"--pinentry-mode", "loopback", "--passphrase", "pgp-pass-1",
+            "--quick-gen-key", "Pass Key <pass@example.org>", "future-default", "default", "never"}, {}, &code);
+    CHECK(code == 0, "pgp: test key with passphrase");
+    // a public key whose secret is elsewhere
+    {
+        QTemporaryDir other;
+        QFile::setPermissions(other.path(), QFile::ReadOwner | QFile::WriteOwner | QFile::ExeOwner);
+        qputenv("GNUPGHOME", other.path().toUtf8());
+        gpgRun({"--passphrase", "", "--quick-gen-key", "Elsewhere <else@example.org>", "future-default", "default", "never"});
+        const QByteArray pub = gpgRun({"--armor", "--export", "else@example.org"});
+        QProcess::execute(QStringLiteral("gpgconf"), {"--kill", "all"});
+        qputenv("GNUPGHOME", home.path().toUtf8());
+        gpgRun({"--import"}, pub);
+    }
+    QString err;
+    const QList<pgp::KeyInfo> keys = pgp::listKeys(&err);
+    QString plainFpr, passFpr, elseFpr;
+    bool elseSecret = true;
+    for (const pgp::KeyInfo &k : keys) {
+        if (k.userId.startsWith("Plain Key")) plainFpr = k.fingerprint;
+        if (k.userId.startsWith("Pass Key")) passFpr = k.fingerprint;
+        if (k.userId.startsWith("Elsewhere")) { elseFpr = k.fingerprint; elseSecret = k.hasSecret; }
+    }
+    CHECK(keys.size() == 3 && plainFpr.size() >= 40 && passFpr.size() >= 40 && !elseFpr.isEmpty(),
+          qPrintable(QStringLiteral("pgp: three keys listed (%1) %2").arg(keys.size()).arg(err)));
+    CHECK(!elseSecret, "pgp: a key with only its public part is marked so");
+
+    const QByteArray secret = "-----BEGIN OPENSSH PRIVATE KEY-----\nAAAA test ключ\n-----END OPENSSH PRIVATE KEY-----\n";
+    QByteArray armored, back;
+    CHECK(pgp::encrypt(secret, plainFpr, &armored, &err) && pgp::isMessage(armored) && !armored.contains("AAAA"),
+          qPrintable("pgp: encrypt " + err));
+    CHECK(pgp::decrypt(armored, &back, &err) && back == secret, qPrintable("pgp: decrypt gives the same bytes " + err));
+
+    QByteArray armored2;
+    CHECK(pgp::encrypt(secret, passFpr, &armored2, &err), "pgp: encrypt to the key with a passphrase");
+    setAnswer("wrong-one");
+    back.clear();
+    CHECK(!pgp::decrypt(armored2, &back, &err) && err.contains("Wrong") && back.isEmpty(),
+          qPrintable("pgp: wrong PGP passphrase is reported: " + err));
+    setAnswer("CANCEL");
+    CHECK(!pgp::decrypt(armored2, &back, &err) && err.contains("cancelled"), qPrintable("pgp: cancelled window is reported: " + err));
+    setAnswer("SLEEP");
+    {
+        QElapsedTimer t; t.start();
+        std::atomic<bool> stop{false};
+        std::thread th([&] { std::this_thread::sleep_for(std::chrono::milliseconds(700)); stop = true; });
+        const bool ok = pgp::decrypt(armored2, &back, &err, [&] { return stop.load(); });
+        th.join();
+        CHECK(!ok && err == "Cancelled." && t.elapsed() < 8000,
+              qPrintable(QStringLiteral("pgp: closing the tab stops the wait (%1 ms) %2").arg(t.elapsed()).arg(err)));
+    }
+    QProcess::execute(QStringLiteral("gpgconf"), {"--kill", "gpg-agent"});   // the sleeping pinentry goes too
+    setAnswer("pgp-pass-1");
+    err.clear();
+    CHECK(pgp::decrypt(armored2, &back, &err) && back == secret, qPrintable("pgp: right PGP passphrase opens it " + err));
+
+    QByteArray armored3;
+    CHECK(pgp::encrypt(secret, elseFpr, &armored3, &err), "pgp: can encrypt to a public-only key");
+    CHECK(!pgp::decrypt(armored3, &back, &err) && err.contains("not on this computer"),
+          qPrintable("pgp: no secret key is reported: " + err));
+
+    // a damaged message is refused by the integrity check (not just the armor's CRC):
+    // flip bits in the encrypted body and drop the CRC line
+    {
+        QList<QByteArray> lines = armored.split('\n');
+        QByteArray body;
+        int first = -1, last = -1;
+        for (int i = 0; i < lines.size(); ++i) {
+            if (lines[i].startsWith("-----BEGIN")) continue;
+            if (lines[i].startsWith("-----END") || lines[i].startsWith("=")) { if (last < 0) last = i; continue; }
+            if (first < 0 && !lines[i].isEmpty() && !lines[i].contains(':')) first = i;
+            if (first >= 0 && last < 0) body += lines[i];
+        }
+        QByteArray bin = QByteArray::fromBase64(body);
+        bin[bin.size() - 10] = char(bin[bin.size() - 10] ^ 0x55);
+        const QByteArray bad = "-----BEGIN PGP MESSAGE-----\n\n" + bin.toBase64() + "\n-----END PGP MESSAGE-----\n";
+        back.clear();
+        CHECK(!pgp::decrypt(bad, &back, &err) && back.isEmpty(), qPrintable("pgp: a changed message is refused: " + err));
+    }
+
+    const QString saved = pgp::gpgProgram();
+    pgp::setGpgProgram("/nonexistent/gpg");
+    CHECK(!pgp::encrypt(secret, plainFpr, &armored, &err) && err.contains("not found"), "pgp: missing gpg is explained");
+    pgp::setGpgProgram(saved);
+
+    QProcess::execute(QStringLiteral("gpgconf"), {"--kill", "all"});
+    if (oldHome.isEmpty()) qunsetenv("GNUPGHOME"); else qputenv("GNUPGHOME", oldHome);
+#endif
+}
+
 int main(int argc, char **argv)
 {
     QCoreApplication app(argc, argv);
@@ -486,6 +653,7 @@ int main(int argc, char **argv)
     testMinisign();
     testUpdates();
     testShadowsocks();
+    testPgp();
     testBackgroundThreads();
     std::printf("\n%s (%d failures)\n", g_fail ? "FAILED" : "ALL PASSED", g_fail);
     return g_fail ? 1 : 0;

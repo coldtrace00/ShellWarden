@@ -69,7 +69,8 @@ AppController::AppController(QObject *parent)
               {QStringLiteral("password"), QStringLiteral("notes")}),
       m_keys({QStringLiteral("id"), QStringLiteral("name"), QStringLiteral("type"),
               QStringLiteral("fingerprint"), QStringLiteral("publicKey"), QStringLiteral("encrypted"),
-              QStringLiteral("created"), QStringLiteral("protected")},
+              QStringLiteral("created"), QStringLiteral("protected"),
+              QStringLiteral("pgpUser"), QStringLiteral("pgpFingerprint")},   // extra PGP layer (GnuPG)
              {QStringLiteral("passphrase"), QStringLiteral("privateKey")}),   // hasPrivateKey: not only a public key
       m_proxies({QStringLiteral("id"), QStringLiteral("name"), QStringLiteral("type"),
                  QStringLiteral("host"), QStringLiteral("port"), QStringLiteral("username"),

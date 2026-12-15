@@ -5,6 +5,39 @@ While the major version is 0, a new MINOR may change behaviour; PATCH releases
 only fix things. Pre-releases are marked as such on GitHub and are not offered
 by the in-app updater.
 
+## 0.6.0 — 2026-12-16
+
+### Added
+- **The file panel follows the terminal.** It opens in the folder the shell is
+  in and goes along with every `cd`, so *Transfer → To the server* puts files
+  where you work; after a command in that folder (`wget`, `tar`, `rm`…) the
+  listing is refreshed. A button in the path bar turns it off (remembered).
+  How: one extra channel of the same SSH connection (no new login, nothing in
+  your shell's startup files) finds the shell of this terminal in `/proc` by the
+  connection's `$SSH_CONNECTION` and `$SSH_TTY`, and reads its folder; a nested
+  shell counts, another connection of the same user does not. Servers without
+  `/proc` (BSD, macOS, Windows) open in the home folder as before.
+- **Extra PGP layer for chosen keys** (Keys → ⋯ → *Encrypt with PGP (GnuPG /
+  YubiKey)*). The private key, with its own passphrase, is encrypted to one of
+  your PGP keys in GnuPG (Gpg4win / Kleopatra on Windows). The PGP secret key
+  stays outside ShellWarden — in GnuPG under its own passphrase, or on a
+  YubiKey / OpenPGP card (PIN and touch) — and GnuPG asks for it in its own
+  window on every connect, so the vault plus the master password are not
+  enough any more. Before the key is replaced it is decrypted once as a test;
+  the layer can be removed again. Works with keys protected by the master
+  password, with jump hosts, with *run on servers* and key replacement, with
+  changing the key's passphrase and with exporting the key. The journal says
+  `key "…" (SHA256:…), opened with PGP`. (The old OpenPGP option removed in 0.3.0
+  kept the PGP key in the vault itself, so it added nothing; this one does not.)
+
+### Notes
+- Everything goes to gpg through stdin/stdout: no temporary files, no network
+  (`--auto-key-locate local`), the message is integrity-checked by GnuPG and
+  only a complete OpenSSH / PEM key is accepted. Closing a tab or pressing
+  *Cancel* while GnuPG waits for the PIN stops the wait at once.
+- Vault backups made before a key got the PGP layer still hold that key without
+  it (they are protected by the master password, as before).
+
 ## 0.5.0 — 2026-11-08
 
 New features are why this is 0.5 and not 0.4.2 (see the versioning note above).

@@ -8,6 +8,7 @@
 #include "core/FirewallLock.h"
 #include "core/HostImport.h"
 #include "core/KeyTools.h"
+#include "core/Pgp.h"
 #include "core/KnownHosts.h"
 #include "core/Protected.h"
 #include "core/PasswordTools.h"
@@ -205,31 +206,41 @@ QString AppController::exportPublicKeyRfc4716(const QString &id, const QUrl &url
 
 QString AppController::exportPrivateKey(const QString &id, const QUrl &url, const QString &masterPassword)
 {
+    if (m_keyJobRunning)
+        return tr("Another key operation is still running.");
     const QJsonObject k = findIn(kKeys, id);
     if (k.isEmpty())
         return tr("Key not found.");
-    QString plain = k.value(QStringLiteral("privateKey")).toString();
-    if (isSealed(k, QStringLiteral("privateKey"))) {   // protected: the master password opens it for this export
-        auto *sk = static_cast<unsigned char *>(sodium_malloc(protect::kSecretLen));
-        QByteArray opened;
-        const bool ok = sk && deriveProtectSecret(masterPassword, sk)
-                        && protect::open(k.value(QStringLiteral("sealed")).toObject().value(QStringLiteral("privateKey")).toString().toLatin1(),
-                                         protectPublicKey(), sk, &opened);
-        if (sk)
-            sodium_free(sk);
-        if (!ok)
-            return tr("Wrong master password.");
-        plain = QString::fromUtf8(opened);
-        secure::wipe(opened);
-    }
-    QByteArray text = plain.toUtf8();
-    secure::wipe(plain);
-    secure::ByteGuard g(text);
-    QString err;
-    if (!keytools::writeTextFile(url.toLocalFile(), text, true, &err))
+    QByteArray text;   // protected: the master password opens it for this export
+    const QString err = openKeyFields(k, masterPassword, &text, nullptr);
+    if (!err.isEmpty())
         return err;
-    logEvent(ActivityLog::Security, QStringLiteral("key"), tr("Private key exported"), url.toLocalFile(),
-             k.value(QStringLiteral("name")).toString());
+    secure::ByteGuard g(text);
+    const QString path = url.toLocalFile();
+    const QString name = k.value(QStringLiteral("name")).toString();
+    if (pgp::isMessage(text)) {
+        // the file gets the key itself (as without PGP): GnuPG opens it first
+        runKeyJob(QStringLiteral("export"), id, text,
+            [path](QByteArray &io, const std::function<bool()> &cancelled) -> QString {
+                QByteArray plain;
+                QString e;
+                if (!pgp::decrypt(io, &plain, &e, cancelled))
+                    return e;
+                secure::ByteGuard pg(plain);
+                if (!keytools::writeTextFile(path, plain, true, &e))
+                    return e;
+                return {};
+            },
+            [this, path, name](QByteArray &) -> QString {
+                logEvent(ActivityLog::Security, QStringLiteral("key"), tr("Private key exported"), path, name);
+                return {};
+            });
+        return {};
+    }
+    QString werr;
+    if (!keytools::writeTextFile(path, text, true, &werr))
+        return werr;
+    logEvent(ActivityLog::Security, QStringLiteral("key"), tr("Private key exported"), path, name);
     return {};
 }
 
@@ -243,7 +254,9 @@ QString AppController::setKeyPassphrase(const QString &id, const QString &passph
         if (isSealed(o))
             return tr("This key is protected by the master password (a host that uses it asks for it). "
                       "Its saved passphrase is protected the same way.");
-        if (!keytools::checkPassphrase(o.value(QStringLiteral("privateKey")).toString().toUtf8(), passphrase))
+        const QByteArray stored = o.value(QStringLiteral("privateKey")).toString().toUtf8();
+        // a key under PGP is checked at the next login (GnuPG would have to open it now)
+        if (!pgp::isMessage(stored) && !keytools::checkPassphrase(stored, passphrase))
             return tr("Wrong passphrase.");
         o.insert(QStringLiteral("passphrase"), save ? passphrase : QString());
         keys.replace(i, o);
@@ -261,6 +274,9 @@ QVariantMap AppController::keyPassphraseState(const QString &id) const
         {QStringLiteral("encrypted"), k.value(QStringLiteral("encrypted")).toBool()},
         {QStringLiteral("saved"), sealedPass || !k.value(QStringLiteral("passphrase")).toString().isEmpty()},
         {QStringLiteral("protected"), isSealed(k, QStringLiteral("privateKey"))},
+        {QStringLiteral("pgp"), !k.value(QStringLiteral("pgpFingerprint")).toString().isEmpty()},
+        {QStringLiteral("pgpUser"), k.value(QStringLiteral("pgpUser")).toString()},
+        {QStringLiteral("pgpFingerprint"), k.value(QStringLiteral("pgpFingerprint")).toString()},
     };
 }
 
@@ -269,85 +285,49 @@ QString AppController::changeKeyPassphrase(const QString &id, const QString &cur
 {
     if (newPassphrase != confirm)
         return tr("The new passphrases do not match.");
-    QJsonArray keys = section(kKeys);
-    int index = -1;
-    for (int i = 0; i < keys.size(); ++i)
-        if (keys.at(i).toObject().value(QStringLiteral("id")).toString() == id)
-            index = i;
-    if (index < 0)
+    if (m_keyJobRunning)
+        return tr("Another key operation is still running.");
+    const QJsonObject o = findIn(kKeys, id);
+    if (o.isEmpty())
         return tr("Key not found.");
-    QJsonObject o = keys.at(index).toObject();
     if (o.value(QStringLiteral("privateKey")).toString().isEmpty() && !isSealed(o, QStringLiteral("privateKey")))
         return tr("Only the public key of \"%1\" is stored, so there is no private key to protect.")
             .arg(o.value(QStringLiteral("name")).toString());
     const bool wasEncrypted = o.value(QStringLiteral("encrypted")).toBool();
-    const bool isProtected = isSealed(o, QStringLiteral("privateKey"));
 
     // the key text and its saved passphrase, opened with the master password if protected
-    QString keyText = o.value(QStringLiteral("privateKey")).toString();
-    QString savedPass = o.value(QStringLiteral("passphrase")).toString();
-    if (isSealed(o)) {
-        auto *sk = static_cast<unsigned char *>(sodium_malloc(protect::kSecretLen));
-        if (!sk)
-            return tr("Not enough secure memory.");
-        bool ok = deriveProtectSecret(masterPassword, sk);
-        const QJsonObject sealed = o.value(QStringLiteral("sealed")).toObject();
-        for (const QString &f : {QStringLiteral("privateKey"), QStringLiteral("passphrase")}) {
-            if (!ok || !sealed.contains(f))
-                continue;
-            QByteArray plain;
-            ok = protect::open(sealed.value(f).toString().toLatin1(), protectPublicKey(), sk, &plain);
-            (f == QLatin1String("privateKey") ? keyText : savedPass) = QString::fromUtf8(plain);
-            secure::wipe(plain);
-        }
-        sodium_free(sk);
-        if (!ok) {
-            secure::wipe(keyText);
-            secure::wipe(savedPass);
-            return tr("Wrong master password.");
-        }
-    }
-    QByteArray text = keyText.toUtf8();
-    secure::wipe(keyText);
+    QByteArray text;
+    QString savedPass;
+    const QString err = openKeyFields(o, masterPassword, &text, &savedPass);
+    if (!err.isEmpty())
+        return err;
     secure::ByteGuard textGuard(text);
     QString oldPass = (current.isEmpty() && wasEncrypted) ? savedPass : current;
     secure::wipe(savedPass);
+    const QString snap = keySnapshot(o);
+    const QString pgpFpr = o.value(QStringLiteral("pgpFingerprint")).toString();
 
-    QByteArray newText;
-    QString err;
-    const auto rc = keytools::changePassphrase(text, oldPass, newPassphrase, &newText, &err);
-    secure::wipe(oldPass);
-    if (rc != keytools::PassphraseChange::Ok)
-        return (rc == keytools::PassphraseChange::WrongPassphrase && current.isEmpty())
-                   ? tr("Enter the current passphrase of the key.") : err;
-    secure::ByteGuard newGuard(newText);
-
-    const bool nowEncrypted = !newPassphrase.isEmpty();
-    o.insert(QStringLiteral("privateKey"), QString::fromUtf8(newText));
-    o.insert(QStringLiteral("encrypted"), nowEncrypted);
-    o.insert(QStringLiteral("passphrase"), (nowEncrypted && saveNew) ? newPassphrase : QString());
-    QJsonObject sealed = o.value(QStringLiteral("sealed")).toObject();
-    sealed.remove(QStringLiteral("privateKey"));
-    sealed.remove(QStringLiteral("passphrase"));
-    if (sealed.isEmpty())
-        o.remove(QStringLiteral("sealed"));
-    else
-        o.insert(QStringLiteral("sealed"), sealed);
-    if (isProtected && !sealObject(o, {QStringLiteral("privateKey"), QStringLiteral("passphrase")}))
-        return tr("Could not protect the key with the master password; nothing was changed.");
-
-    const QJsonArray before = keys;
-    keys.replace(index, o);
-    setSection(kKeys, keys);
-    if (!persist()) {
-        setSection(kKeys, before);
-        return tr("Could not save the vault.");
+    if (pgp::isMessage(text)) {
+        // the PGP layer first: GnuPG asks for its passphrase / PIN, so in the background
+        runKeyJob(QStringLiteral("passphrase"), id, text,
+            [](QByteArray &io, const std::function<bool()> &cancelled) -> QString {
+                QByteArray plain;
+                QString e;
+                if (!pgp::decrypt(io, &plain, &e, cancelled))
+                    return e;
+                secure::wipe(io);
+                io = plain;
+                secure::wipe(plain);
+                return {};
+            },
+            [this, id, snap, oldPass, newPassphrase, saveNew, wasEncrypted, pgpFpr](QByteArray &plain) -> QString {
+                return finishPassphraseChange(id, snap, plain, oldPass, newPassphrase, saveNew, wasEncrypted,
+                                              pgpFpr.isEmpty() ? QStringLiteral("?") : pgpFpr);
+            });
+        secure::wipe(oldPass);
+        return {};
     }
-    const QString what = !nowEncrypted ? tr("Key passphrase removed")
-                         : wasEncrypted ? tr("Key passphrase changed") : tr("Key passphrase added");
-    logEvent(ActivityLog::Security, QStringLiteral("key"), what, o.value(QStringLiteral("fingerprint")).toString(),
-             o.value(QStringLiteral("name")).toString());
-    return {};
+    return finishPassphraseChange(id, snap, text, oldPass, newPassphrase, saveNew, wasEncrypted, QString());
 }
 
 void AppController::forgetKeyPassphrase(const QString &id)

@@ -151,6 +151,10 @@ void TerminalSession::begin(const ConnectParams &params)
     m_started = true;
     m_forwards.clear();
     emit forwardsChanged();
+    if (!m_remoteCwd.isEmpty()) {   // a new shell starts in the home folder
+        m_remoteCwd.clear();
+        emit cwdChanged();
+    }
 
     ConnectParams p = params;
     m_dnsHost = params.host;
@@ -206,6 +210,8 @@ void TerminalSession::begin(const ConnectParams &params)
         m_wasConnected = true;
         if (m_monOn)
             QTimer::singleShot(1500, this, [this] { setMonitorConfig(m_monOn, m_monInterval); });
+        if (m_followCwd)   // the file panel stayed open over a reconnect
+            QTimer::singleShot(1200, this, [this] { if (m_followCwd) refreshCwd(); });
         if (m_retry) { m_retry = 0; emit reconnectChanged(); }
         emit logEvent(ActivityLog::Success, QStringLiteral("session"), tr("Connected"),
                       m_authWith.isEmpty() ? m_route : tr("%1 · signed in with %2").arg(m_route, m_authWith));
@@ -238,6 +244,13 @@ void TerminalSession::begin(const ConnectParams &params)
     connect(worker, &SshWorker::dataReceived, this, [this](const QByteArray &d) {
         incoming(d);
         markActivity();
+    });
+    connect(worker, &SshWorker::cwdSeen, this, [this](const QString &path) {
+        if (!path.isEmpty() && path != m_remoteCwd) {
+            m_remoteCwd = path;
+            emit cwdChanged();
+        }
+        emit cwdReported(path);
     });
     connect(worker, &SshWorker::execDone, this, [this](int reqId, int code, const QByteArray &out, const QString &err) {
         if (reqId != 1) return;
@@ -420,6 +433,7 @@ void TerminalSession::stopWorker()
     if (m_worker) {
         SshWorker *w = m_worker;
         disconnect(w, nullptr, this, nullptr);
+        w->abortWaits();   // a GnuPG window it waits for is closed now, not when answered
         // stop() then quit, in that order, on the worker's own thread.
         QMetaObject::invokeMethod(w, [w] {
             w->stop();
@@ -500,6 +514,9 @@ void TerminalSession::write(const QByteArray &data)
         m_cmdTyped = m_emu.cursorLineText();   // what was there at the Enter: the fallback
         m_cmdSince.start();
     }
+    // a command may change the folder (cd, pushd, …); not inside vim, mc, htop…
+    if (m_followCwd && !m_pty && !m_serial && !m_emu.altScreen() && data.contains('\r'))
+        armCwdProbe();
     if (m_pty) {
         m_pty->write(data);
         return;
@@ -779,9 +796,59 @@ QVariantList TerminalSession::transfers() const
 // Tunnels
 // ---------------------------------------------------------------------------
 
+void TerminalSession::setFollowCwd(bool on)
+{
+    if (on == m_followCwd)
+        return;
+    m_followCwd = on;
+    emit cwdChanged();
+    if (on)
+        refreshCwd();
+}
+
+void TerminalSession::refreshCwd()
+{
+    if (m_state != Connected || !m_worker) {
+        emit cwdReported(QString());
+        return;
+    }
+    onWorker([](SshWorker *w) { w->requestCwd(); });
+}
+
+// After an Enter, ask where the shell is once its output has settled (the
+// prompt came back), or after 3 s for a command that keeps printing.
+void TerminalSession::armCwdProbe()
+{
+    if (!m_cwdQuiet) {
+        m_cwdQuiet = new QTimer(this);
+        m_cwdQuiet->setSingleShot(true);
+        m_cwdQuiet->setInterval(200);
+        m_cwdMax = new QTimer(this);
+        m_cwdMax->setSingleShot(true);
+        m_cwdMax->setInterval(3000);
+        const auto fire = [this] {
+            if (!m_cwdArmed)
+                return;
+            m_cwdArmed = false;
+            m_cwdQuiet->stop();
+            m_cwdMax->stop();
+            if (m_followCwd)
+                refreshCwd();
+        };
+        connect(m_cwdQuiet, &QTimer::timeout, this, fire);
+        connect(m_cwdMax, &QTimer::timeout, this, fire);
+    }
+    m_cwdArmed = true;
+    m_cwdQuiet->start();
+    if (!m_cwdMax->isActive())
+        m_cwdMax->start();
+}
+
 void TerminalSession::incoming(const QByteArray &data)
 {
     m_emu.feed(data);
+    if (m_cwdArmed)
+        m_cwdQuiet->start();   // still printing: wait until it is quiet
     if (m_cmdRow >= 0) {
         // lines scrolled away since the Enter move our line up by the same amount
         const int shift = int(m_emu.linesPushed() - m_cmdPushed);

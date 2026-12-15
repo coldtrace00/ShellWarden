@@ -20,6 +20,7 @@ An open-source SSH client built with Qt 6 / QML: PuTTY's features, a Termius-sty
 - **Jump host (ProxyJump)**: proxy → jump → host.
 - **Tunnels** L / R / D (SOCKS5): defined in the host or opened on the fly. A panel with an animated flow diagram and traffic counters.
 - **SFTP panel** (works during the SSH session, over the same connection):
+  - **follows the terminal**: it opens in the folder the shell is in and goes along with every `cd`, so *Transfer → To the server* puts files right where you work; after a command (`wget`, `tar`, `rm`…) the listing is refreshed. One button turns it off. The folder is read from `/proc` on the server over one extra channel of the same connection (no new login, nothing added to your shell); servers without `/proc` open in the home folder as before;
   - navigation; address bar with **Tab** completion;
   - permissions, owner, exact size of the selected file;
   - one **Transfer ▾** button: *To the server* (choose files on this PC) or *To this PC* (save the files selected on the server; select several with Ctrl / Shift + click); Explorer drag & drop also uploads;
@@ -48,6 +49,7 @@ An open-source SSH client built with Qt 6 / QML: PuTTY's features, a Termius-sty
 - Private keys are exported in OpenSSH format with permissions for the current user only.
 - **Deploy to servers**: public keys are added to `~/.ssh/authorized_keys` on many servers at once — one key for all or one per server; afterwards the host logs in with the key.
 - **Replace a key on servers** (Keychain → On servers → *Replace an old key*): three safe steps per server — log in as now and add the new key; log in with **only** the new key and remove the old one; log in with only the new key once more and check that the old key is really gone. Where the new key does not work, the old one stays, so you cannot lock yourself out. Only servers that passed all three steps are switched to the new key.
+- **Extra PGP layer for chosen keys** (Keys → ⋯ → *Encrypt with PGP*): the private key (with its own passphrase) is encrypted to one of your PGP keys in **GnuPG** (Gpg4win / Kleopatra on Windows). The PGP secret key never enters ShellWarden: it stays in GnuPG under its own passphrase, or on a **YubiKey / OpenPGP smart card** (PIN + touch). On every connect GnuPG asks in its own window. So the vault plus the master password are not enough to use such a key. Before the key is replaced, it is decrypted once as a test; the layer can be removed again. Keep a backup of the PGP key (or a second YubiKey).
 - **SSH agent**: Pageant, the Windows "OpenSSH Authentication Agent" service, ssh-agent, KeePassXC, YubiKey. Agent key login and **agent forwarding** (`ssh -A`) are enabled per host. On Windows libssh reaches the agent through a private socket pair made for each login — no port that other programs or other Windows users could use.
 
 **Security**
@@ -93,6 +95,7 @@ What ShellWarden protects against, and what it does not.
 - **A hostile or compromised server, or the owner of an HTTP proxy** (and anyone between you and that proxy — its connection is not encrypted): it cannot write outside the folder you download into, cannot make the program load anything from the network or a Windows share by sending text, and a changed host key is shown in red.
 - **Pasted text** from web pages: control characters are removed and multi-line text is shown first.
 - **A forged update**: only releases signed with the project key, with a matching and newer version, are installed.
+- **Someone who has the vault and the master password** (seen over your shoulder, a keylogger that is gone again): keys with the PGP layer still need the PGP key — its own passphrase in GnuPG, or the YubiKey with its PIN. Vault backups made before the layer was added still hold the key without it.
 
 **Does not protect**
 - **Malware on your own computer, or someone with administrator rights on it**: they can read the memory of the running program (while the vault is open, its contents are decrypted there) or record your keystrokes. No local program can defend against that.
@@ -104,9 +107,9 @@ What ShellWarden protects against, and what it does not.
 ## Tests
 
 `cmake -DSHELLWARDEN_BUILD_TESTS=ON`, then:
-- `tests/unit_tests` — no network: vault (wrong password, damaged file, forged KDF settings, a failed password change), protected secrets, the encrypted journal, file names from servers, pasting, command history filters, hashed known_hosts, minisign and the update checks (incl. downgrade), Shadowsocks key derivation, BLAKE3 and ss:// links, text from proxies and servers, stopping background threads on exit;
+- `tests/unit_tests` — no network: vault (wrong password, damaged file, forged KDF settings, a failed password change), protected secrets, the encrypted journal, file names from servers, pasting, command history filters, hashed known_hosts, minisign and the update checks (incl. downgrade), Shadowsocks key derivation, BLAKE3 and ss:// links, text from proxies and servers, stopping background threads on exit, the PGP layer through a real GnuPG with a scripted pinentry (wrong passphrase, cancelled window, closing the tab while it waits, a key whose secret is elsewhere, a damaged message);
 - `tests/qml_safety_tests` — offscreen: images, `http` in rich text and tooltips load nothing from the network or a Windows share, and the known limit (images inside rich text from `file://server/…`) is still where the docs say; `tests/check_qml_text.py` checks that every text in `qml/` is plain text;
-- `tests/integration_tests` — against real OpenSSH, ssh-keygen, puttygen, ssh-agent, SOCKS5 / HTTP proxies, shadowsocks-libev and shadowsocks-rust (`sudo tests/integration/setup.sh` starts them): keys, SSH, agent, proxies, host key change, .ppk import, SFTP, tunnels, jump host, all six Shadowsocks ciphers;
+- `tests/integration_tests` — against real OpenSSH, ssh-keygen, puttygen, ssh-agent, SOCKS5 / HTTP proxies, shadowsocks-libev and shadowsocks-rust (`sudo tests/integration/setup.sh` starts them): keys, SSH, agent, a key under PGP (and the refusal, without contacting the server, when its PGP key is missing), proxies, host key change, .ppk import, SFTP, the folder of the terminal's shell (also a nested shell, and not confused with another connection), tunnels, jump host, all six Shadowsocks ciphers;
 - `tests/fuzz/` — libFuzzer targets for everything that reads outside input (`.ppk`/OpenSSH keys, `ss://`, `~/.ssh/config`, vault file, signatures, known_hosts, journal lines, the Shadowsocks stream).
 
 GitHub Actions (`.github/workflows/ci.yml`) runs all of them on every push — the Linux build, ASan + UBSan, fuzzing, and a Windows (MSYS2) build with the unit tests. Releases are still built and signed on the maintainer's computer.

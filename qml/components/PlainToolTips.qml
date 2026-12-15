@@ -10,8 +10,12 @@ Item {
     visible: false
     function apply() {
         const tip = ToolTip.toolTip
-        if (tip && tip.contentItem && tip.contentItem.textFormat !== undefined)
+        if (tip && tip.contentItem && tip.contentItem.textFormat !== undefined) {
             tip.contentItem.textFormat = Text.PlainText
+            // long explanations wrap at a readable width instead of crossing the window
+            tip.contentItem.wrapMode = Text.Wrap
+            tip.contentWidth = Qt.binding(function() { return Math.min(tip.contentItem.implicitWidth, 460) })
+        }
         return tip && tip.contentItem ? tip.contentItem.textFormat === Text.PlainText : false
     }
     Component.onCompleted: apply()

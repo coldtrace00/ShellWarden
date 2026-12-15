@@ -6,6 +6,7 @@
 // a web server with big.bin on 8766. ssh-keygen, ssh-agent and puttygen are
 // used for the key checks. Run:  sudo tests/integration/setup.sh && ./integration_tests
 #include "core/KeyTools.h"
+#include "core/Pgp.h"
 #include "core/KnownHosts.h"
 #include "core/ProxyTunnel.h"
 #include "core/HttpsOverSocket.h"
@@ -118,6 +119,8 @@ struct Live
     QString listedPath, lastError;
     QVariantList forwards;
     QHash<int, int> transferState;
+    QStringList cwds;          // every cwdSeen()
+    QByteArray output;         // what the shell printed
     bool connected = false;
     QString finishReason;
 };
@@ -153,6 +156,8 @@ static void runLive(const ConnectParams &p, std::function<void(Live &)> script, 
         L.transferState[id] = st; if (!err.isEmpty()) L.lastError = err;
     });
     QObject::connect(w, &SshWorker::forwardsUpdated, &ctx, [&](const QVariantList &f) { L.forwards = f; });
+    QObject::connect(w, &SshWorker::cwdSeen, &ctx, [&](const QString &c) { L.cwds << c; });
+    QObject::connect(w, &SshWorker::dataReceived, &ctx, [&](const QByteArray &d) { L.output += d; });
     QObject::connect(w, &SshWorker::finished, &ctx, [&](const QString &r, bool) { L.finishReason = r; loop.quit(); });
     QTimer::singleShot(timeoutMs, &loop, [&] { L.finishReason = "TIMEOUT"; loop.quit(); });
     th.start();
@@ -327,6 +332,38 @@ int main(int argc, char **argv)
         ConnectParams p3 = base; p3.privateKey = rekeyed; p3.keyPassphrase = "новий пароль 2";
         Outcome o3 = connectOnce(p3, cmd);
         CHECK(o3.connected && o3.output.contains("MARK42"), "the same server takes the key with its new passphrase");
+
+        // the extra PGP layer: the worker asks GnuPG before connecting
+        if (!pgp::gpgProgram().isEmpty()) {
+            std::printf("[pgp layer]\n");
+            QTemporaryDir gh;
+            QFile::setPermissions(gh.path(), QFile::ReadOwner | QFile::WriteOwner | QFile::ExeOwner);
+            qputenv("GNUPGHOME", gh.path().toUtf8());
+            run("gpg", {"--batch", "--passphrase", "", "--quick-gen-key", "SW Test <sw@example.org>", "future-default", "default", "never"});
+            const QList<pgp::KeyInfo> pk = pgp::listKeys(nullptr);
+            QByteArray armored;
+            QString perr2;
+            CHECK(pk.size() == 1 && pgp::encrypt(edKey.privateKey, pk.first().fingerprint, &armored, &perr2),
+                  qPrintable("the SSH key encrypted with PGP " + perr2));
+            ConnectParams p4 = base; p4.privateKey = armored; p4.privateKeyPgp = true;
+            p4.keyPassphrase = "pa ss-фраза"; p4.keyName = "PGP key";
+            Outcome o4 = connectOnce(p4, cmd);
+            CHECK(o4.connected && o4.output.contains("MARK42") && o4.authWith.contains("PGP key") && o4.authWith.contains("opened with PGP"),
+                  qPrintable("logs in with a key under PGP (" + o4.authWith + o4.finishReason + ")"));
+            // without its PGP secret key nothing happens, not even a connection attempt
+            QTemporaryDir other;
+            QFile::setPermissions(other.path(), QFile::ReadOwner | QFile::WriteOwner | QFile::ExeOwner);
+            run("gpgconf", {"--kill", "all"});
+            qputenv("GNUPGHOME", other.path().toUtf8());
+            const QString logBefore = QString::number(QFileInfo("/tmp/sw-test/sshd.log").size());
+            Outcome o5 = connectOnce(p4, cmd);
+            CHECK(!o5.connected && o5.finishReason.startsWith("PGP:"),
+                  qPrintable("no PGP secret key: clear error (" + o5.finishReason + ")"));
+            CHECK(QString::number(QFileInfo("/tmp/sw-test/sshd.log").size()) == logBefore,
+                  "and the server was not contacted");
+            run("gpgconf", {"--kill", "all"});
+            qunsetenv("GNUPGHOME");
+        }
     }
     {
         std::printf("[agent]\n");
@@ -549,6 +586,70 @@ int main(int argc, char **argv)
             onW(w, [](SshWorker *w) { w->stop(); });
         });
         CHECK(ok, "sftp script ran");
+    }
+    {
+        std::printf("[terminal folder]\n");
+        ConnectParams p = base; p.password = "Secret-Pass-123";
+        bool ran = false;
+        runLive(p, [&](Live &L) {
+            SshWorker *w = L.w;
+            ran = true;
+            auto ask = [&](const char *what) {
+                const int before = L.cwds.size();
+                onW(w, [](SshWorker *w) { w->requestCwd(); });
+                waitUntil([&] { return L.cwds.size() > before; }, 8000);
+                const QString got = L.cwds.size() > before ? L.cwds.last() : QStringLiteral("(no answer)");
+                std::printf("       %s -> %s\n", what, qPrintable(got));
+                return got;
+            };
+            // wait for the prompt, then ask
+            waitUntil([&] { return L.output.contains("$ "); }, 8000);
+            CHECK(ask("at login") == "/home/tester", "the shell starts in the home folder");
+            auto type = [&](const QByteArray &line) {
+                L.output.clear();
+                onW(w, [line](SshWorker *w) { w->write(line + "\r"); });
+                waitUntil([&] { return L.output.contains("$ "); }, 8000);
+            };
+            // another connection of the same user, open at the same time, sits in /etc:
+            // it must not be mistaken for this one
+            QThread th2;
+            auto *w2 = new SshWorker;
+            w2->moveToThread(&th2);
+            QObject::connect(&th2, &QThread::finished, w2, &QObject::deleteLater);
+            QObject ctx2;
+            bool up2 = false;
+            QByteArray out2;
+            QObject::connect(w2, &SshWorker::hostKeyCheck, &ctx2, [w2](int, const QString &, const QString &) {
+                QMetaObject::invokeMethod(w2, [w2] { w2->answerHostKey(true); }, Qt::QueuedConnection);
+            });
+            QObject::connect(w2, &SshWorker::connected, &ctx2, [&] { up2 = true; });
+            QObject::connect(w2, &SshWorker::dataReceived, &ctx2, [&](const QByteArray &d) { out2 += d; });
+            th2.start();
+            QMetaObject::invokeMethod(w2, [w2, p] { w2->start(p); }, Qt::QueuedConnection);
+            waitUntil([&] { return up2 && out2.contains("$ "); }, 10000);
+            out2.clear();
+            onW(w2, [](SshWorker *w) { w->write("cd /etc\r"); });
+            waitUntil([&] { return out2.contains("$ "); }, 8000);
+            CHECK(up2, "a second connection is open");
+
+            type("mkdir -p '/tmp/sw cwd test' && cd '/tmp/sw cwd test'");
+            CHECK(ask("after cd") == "/tmp/sw cwd test", "follows cd (a folder with a space), not the other connection's /etc");
+            QMetaObject::invokeMethod(w2, [w2] { w2->stop(); }, Qt::QueuedConnection);
+            th2.quit();
+            th2.wait();
+            type("bash --norc");     // a nested shell: the one in the foreground counts
+            type("cd /var");
+            CHECK(ask("nested shell") == "/var", "a nested shell's folder");
+            type("exit");
+            CHECK(ask("back") == "/tmp/sw cwd test", "back in the first shell");
+            // a second request right away is answered as well (one channel, no new login)
+            onW(w, [](SshWorker *w) { w->requestCwd(); w->requestCwd(); });
+            const int before = L.cwds.size();
+            waitUntil([&] { return L.cwds.size() >= before + 2; }, 8000);
+            CHECK(L.cwds.size() >= before + 2, "two quick requests get two answers");
+            onW(w, [](SshWorker *w) { w->stop(); });
+        });
+        CHECK(ran, "terminal folder script ran");
     }
     {
         std::printf("[tunnels]\n");

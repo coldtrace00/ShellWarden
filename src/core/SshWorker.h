@@ -1,4 +1,5 @@
 #pragma once
+#include <atomic>
 
 #include "ProxyTunnel.h"
 
@@ -45,6 +46,7 @@ struct JumpParams
     QString username;
     QString password;
     QByteArray privateKey;
+    bool privateKeyPgp = false;   // privateKey is a PGP message: gpg decrypts it first
     QString keyPassphrase;
 };
 
@@ -55,6 +57,8 @@ struct ConnectParams
     QString username;
     QString password;          // may be empty → asked interactively
     QByteArray privateKey;     // OpenSSH/PEM text, may be empty
+    bool privateKeyPgp = false;  // privateKey is a PGP message (extra layer): gpg decrypts it
+                                 // in this worker's thread before use (pinentry / YubiKey)
     QString keyName;           // its name in the keychain (for the journal)
     QString keyPassphrase;     // may be empty → asked if the key is encrypted
     QString knownHostsPath;
@@ -95,6 +99,9 @@ public:
 
 public slots:
     void start(const ConnectParams &params);
+    // Thread-safe, called directly (not queued): stops a wait that blocks this
+    // worker's thread, e.g. for the PGP passphrase / YubiKey, so stop() runs soon.
+    void abortWaits() { m_abortWaits.store(true); }
     void answerHostKey(bool accept);
     void answerSecret(const QString &secret, bool cancelled);
     void write(const QByteArray &data);
@@ -120,6 +127,10 @@ public slots:
     // each sample arrives as execDone(1, …). Never blocks the terminal after the start.
     void startMonitor(const QString &command, int intervalSec);
     void stopMonitor();
+    // Which folder the shell in the terminal is in: answered by cwdSeen(). The
+    // first call opens one small channel that stays open (no extra logins);
+    // later calls only send a line on it, so they never block the terminal.
+    void requestCwd();
 
     // Port forwarding at runtime
     void addForward(const ForwardSpec &spec);
@@ -150,6 +161,9 @@ signals:
     void forwardsUpdated(const QVariantList &forwards);
     void forwardEvent(const QString &id, bool ok, const QString &message);
     void execDone(int reqId, int exitCode, const QByteArray &out, const QString &error);
+    // The terminal shell's current folder, or empty when the server cannot tell
+    // (no /proc, the shell belongs to another user after su/sudo, …).
+    void cwdSeen(const QString &path);
 
 private:
     // connection & auth
@@ -191,6 +205,9 @@ private:
     int forwardIndex(const QString &id) const;
 
     ConnectParams m_p;
+    std::atomic<bool> m_abortWaits{false};
+    bool m_keyWasPgp = false;
+    bool openPgpKeys();   // removes the PGP layer of the key(s) in m_p
     ssh_session m_session = nullptr;
     ssh_channel m_channel = nullptr;
     QSocketNotifier *m_notifier = nullptr;
@@ -219,6 +236,11 @@ private:
     bool m_addrSequential = false;    // the address was read on its own channel before the shell
     QByteArray m_monBuf;
     void pumpMonitor();
+    ssh_channel m_cwdCh = nullptr;    // requestCwd(): one line in, the folder (or nothing) out
+    QByteArray m_cwdBuf;
+    bool m_cwdUnsupported = false;
+    void pumpCwd();
+    void closeCwd();
 
     // agent forwarding: channels the server opened to reach our agent
     struct AgentChan { ssh_channel ch = nullptr; QByteArray in; };

@@ -95,10 +95,52 @@ Item {
         load(p)
     }
 
-    Component.onCompleted: if (session) load("")
+    // Follow the terminal: the panel opens where the shell is and goes along
+    // with every cd. Sending files ("Transfer") puts them into the shown folder.
+    property bool follow: App.settings.sftpFollowTerminal !== false
+    property bool waitingCwd: false
+    onFollowChanged: if (session) session.followCwd = follow
+    Timer {   // a server that cannot tell (no /proc): show the home folder
+        id: cwdFallback
+        interval: 2500
+        onTriggered: if (root.waitingCwd) { root.waitingCwd = false; root.load("") }
+    }
+    function goToTerminalFolder() {
+        if (!session) return
+        if (session.remoteCwd !== "" && session.remoteCwd !== root.path) root.open(session.remoteCwd)
+        session.refreshCwd()
+    }
+
+    Component.onCompleted: {
+        if (!session) return
+        session.followCwd = follow
+        if (session.remoteCwd !== "") { load(session.remoteCwd); return }
+        waitingCwd = true
+        cwdFallback.start()
+        session.refreshCwd()
+    }
+    Component.onDestruction: if (session) session.followCwd = false
 
     Connections {
         target: root.session
+        function onCwdReported(path) {
+            if (root.waitingCwd) {
+                root.waitingCwd = false
+                cwdFallback.stop()
+                root.load(path)          // "" = home
+                return
+            }
+            // a command ran in the folder shown here (wget, tar, rm…): show what changed,
+            // unless files are selected (a refresh would drop the selection)
+            if (root.follow && path !== "" && path === root.path && !root.loading
+                    && Object.keys(root.picked).length === 0)
+                root.refresh()
+        }
+        function onCwdChanged() {
+            const p = root.session.remoteCwd
+            if (root.follow && !root.waitingCwd && p !== "" && p !== root.path && p !== root.requested)
+                root.open(p)
+        }
         function onSftpListed(reqId, path, entries, error) {
             if (reqId === root.compReq) { root.compReq = -1; if (error === "") root.completeFrom(entries); return }
             if (reqId !== root.listReq) return
@@ -225,6 +267,24 @@ Item {
                 ToolTip.visible: hovered && root.compMatches.length === 0
                 ToolTip.delay: 800
                 ToolTip.text: qsTr("Type a path; Tab completes folder and file names, Enter opens.")
+            }
+            AppButton {
+                glyph: Theme.iconTerminal; compact: true
+                variant: root.follow ? "secondary" : "ghost"
+                onClicked: {
+                    const on = !root.follow
+                    App.setSetting("sftpFollowTerminal", on)
+                    if (on) root.goToTerminalFolder()   // just switched on: go there now
+                }
+                ToolTip.visible: hovered
+                ToolTip.text: root.follow
+                    ? qsTr("Following the terminal: this panel goes to the folder the shell is in (cd). Click to stop.")
+                    : qsTr("Not following the terminal. Click to go to the shell's folder and follow it.")
+                Rectangle {   // "on" marker
+                    visible: root.follow
+                    width: 6; height: 6; radius: 3; color: Theme.accent
+                    anchors.right: parent.right; anchors.top: parent.top; anchors.margins: 3
+                }
             }
             AppButton { glyph: Theme.iconRefresh; compact: true; variant: "ghost"; onClicked: root.refresh() }
         }

@@ -1,5 +1,6 @@
 // Part of AppController: commands and keys on many servers at once, key rotation, host notes.
 #include "AppController.h"
+#include "core/Pgp.h"
 #include "core/Shadowsocks.h"
 #include "TerminalSession.h"
 #include "core/AgentClient.h"
@@ -295,6 +296,7 @@ void AppController::rotateNewKeyStep(const QString &phase, const QString &script
             j.skipReason = failedBefore.arg(m.value(QStringLiteral("error")).toString());
         } else if (j.skipReason.isEmpty()) {
             j.params.privateKey = m_rotateNewKey;
+            j.params.privateKeyPgp = pgp::isMessage(m_rotateNewKey);
             j.params.keyPassphrase = m_rotateNewPass;
             secure::wipe(j.params.password);
             j.params.useAgent = false;
@@ -479,6 +481,7 @@ QString AppController::setBatchPassphrases(const QVariantMap &map)
             continue;
         // a protected key cannot be checked before the master password opens it: it is checked at login
         if (!isSealed(k, QStringLiteral("privateKey"))
+            && !pgp::isMessage(k.value(QStringLiteral("privateKey")).toString().toUtf8())   // checked at login, after GnuPG
             && !keytools::checkPassphrase(k.value(QStringLiteral("privateKey")).toString().toUtf8(), pass))
             return tr("Wrong passphrase for the key \"%1\".").arg(k.value(QStringLiteral("name")).toString());
         m_batchPass.insert(it.key(), pass);

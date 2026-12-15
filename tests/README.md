@@ -13,7 +13,10 @@ sudo ./build/tests/integration_tests
 - `unit_tests.cpp` — vault, protected secrets, encrypted journal, file names
   from servers, paste guard, command history filters, known_hosts hashing,
   minisign, update checks (downgrade), Shadowsocks / BLAKE3 vectors, ss:// links,
-  master password change, text from the other side, background threads.
+  master password change, text from the other side, background threads, and the
+  PGP layer: a throw-away GnuPG home with a scripted pinentry (wrong passphrase,
+  cancelled window, cancel while waiting, public-only key, damaged message).
+  Skipped when gpg is not installed (and the GnuPG part on Windows).
 - `qml_safety_tests.cpp` — images, http in rich text and tooltips cannot load
   anything from the network or from file://server/… (a control run shows the test
   sees loads). It also checks the known limit: an image inside RichText/StyledText
@@ -25,7 +28,10 @@ sudo ./build/tests/integration_tests
   Button/MenuItem/CheckBox… (their labels show HTML; use the App* wrappers).
 - `integration_tests.cpp` — real OpenSSH (sshd on 2222, ssh-keygen, ssh-agent),
   puttygen, SOCKS5 (`integration/socks5.py`), tinyproxy, shadowsocks-libev and
-  shadowsocks-rust. All passwords and keys there are test-only.
+  shadowsocks-rust. All passwords and keys there are test-only. Also: logging in
+  with a key under PGP (a throw-away GnuPG home), and finding the terminal shell's
+  folder (`cd`, a folder with a space, a nested shell, a second connection of the
+  same user sitting elsewhere).
 - `fuzz/` — libFuzzer targets (clang):
   ```
   cmake -S . -B fuzz -G Ninja -DSHELLWARDEN_BUILD_TESTS=ON -DSHELLWARDEN_FUZZ=ON \

@@ -118,8 +118,10 @@ void BatchRunner::cancel()
         return;
     ++m_generation;
     for (Job &j : m_jobs) {
-        if (j.state == QLatin1String("running") && j.worker)
+        if (j.state == QLatin1String("running") && j.worker) {
+            j.worker->abortWaits();   // e.g. a GnuPG window for a PGP-protected key
             QMetaObject::invokeMethod(j.worker, "stop", Qt::QueuedConnection);
+        }
         if (j.state == QLatin1String("running") || j.state == QLatin1String("queued")) {
             j.state = QStringLiteral("fail");
             j.error = tr("Cancelled");

@@ -151,6 +151,24 @@ Item {
                                     ToolTip.delay: 300
                                     ToolTip.text: qsTr("Used by a host that asks for the master password: the key stays encrypted with it and is opened only to connect. Every host that uses this key asks for the master password.")
                                 }
+                                Rectangle {
+                                    visible: !!model.pgpFingerprint
+                                    radius: 4
+                                    color: Theme.accentDim
+                                    implicitWidth: pgpRow.implicitWidth + 12; implicitHeight: 20
+                                    RowLayout {
+                                        id: pgpRow
+                                        anchors.centerIn: parent
+                                        spacing: 4
+                                        IconLabel { glyph: Theme.iconLock; size: 11; color: Theme.accent }
+                                        Text { textFormat: Text.PlainText; text: qsTr("PGP"); color: Theme.accent; font.pixelSize: 11; font.weight: Font.DemiBold }
+                                    }
+                                    HoverHandler { id: pgpHover }
+                                    ToolTip.visible: pgpHover.hovered
+                                    ToolTip.delay: 300
+                                    ToolTip.text: qsTr("Also encrypted with the PGP key %1 (%2). On connect GnuPG asks for that key's passphrase or the YubiKey PIN in its own window.")
+                                                  .arg(model.pgpUser || "").arg((model.pgpFingerprint || "").slice(-16))
+                                }
                             }
                             Text {
                                 textFormat: Text.PlainText
@@ -180,6 +198,7 @@ Item {
                             onClicked: { keyMenu.keyId = model.id; keyMenu.keyType = model.type; keyMenu.keyName = model.name
                                          keyMenu.encrypted = model.encrypted; keyMenu.hasPassphrase = model.hasPassphrase
                                          keyMenu.hasPrivate = !!model.hasPrivateKey
+                                         keyMenu.pgp = !!model.pgpFingerprint
                                          keyMenu.popup() }
                         }
                     }
@@ -237,6 +256,7 @@ Item {
         property bool encrypted: false
         property bool hasPassphrase: false
         property bool hasPrivate: true
+        property bool pgp: false
         AppMenuItem {
             text: qsTr("Save public key (SSH2 format)…")
             onTriggered: {
@@ -265,6 +285,13 @@ Item {
             enabled: keyMenu.hasPrivate
             text: keyMenu.encrypted ? qsTr("Change or remove the key passphrase…") : qsTr("Add a passphrase to the key…")
             onTriggered: keyPassDlg.openFor(keyMenu.keyId, keyMenu.keyName)
+        }
+        AppMenuItem {
+            enabled: keyMenu.hasPrivate && !App.keyJobRunning
+            glyph: Theme.iconLock
+            text: keyMenu.pgp ? qsTr("Remove the PGP layer…") : qsTr("Encrypt with PGP (GnuPG / YubiKey)…")
+            onTriggered: keyMenu.pgp ? pgpRemoveDlg.openFor(keyMenu.keyId, keyMenu.keyName)
+                                     : pgpDlg.openFor(keyMenu.keyId, keyMenu.keyName)
         }
         AppMenuItem {
             enabled: keyMenu.encrypted
@@ -297,9 +324,12 @@ Item {
                 keyMaster.ask(qsTr("Export a protected key"),
                               qsTr("This key belongs to a host that asks for the master password, so it is kept encrypted with it. Enter the master password to export it."),
                               qsTr("Export"),
-                              pw => { const r = App.exportPrivateKey(kid, file, pw); if (r === "") toastLocal.show(qsTr("Saved")); return r })
+                              pw => { const r = App.exportPrivateKey(kid, file, pw)
+                                      if (r === "" && !App.keyJobRunning) toastLocal.show(qsTr("Saved"))
+                                      return r })
                 return
             } else e = App.exportPrivateKey(keyId, selectedFile)
+            if (e === "" && App.keyJobRunning) return   // a key under PGP: GnuPG opens it first (see keyJobDone)
             toastLocal.show(e === "" ? qsTr("Saved") : e)
         }
     }
@@ -382,11 +412,235 @@ Item {
                     const msg = kpNew.text === "" ? qsTr("Passphrase removed") : (keyPassDlg.enc ? qsTr("Passphrase changed") : qsTr("Passphrase added"))
                     kpNew.text = ""; kpConfirm.text = ""
                     keyPassDlg.close()
+                    if (App.keyJobRunning) { root.jobSuccess = msg; return }   // under PGP: GnuPG first
                     toastLocal.show(msg)
                 }
             }
         }
         onClosed: { kpCurrent.text = ""; kpNew.text = ""; kpConfirm.text = ""; kpMaster.text = "" }
+    }
+
+    // ── Extra PGP layer ───────────────────────────────────────────────────
+    property string jobSuccess: ""     // toast text when the running key job ends well
+    Connections {
+        target: App
+        function onKeyJobChanged() {
+            if (App.keyJobRunning) gpgWait.open(); else gpgWait.close()
+        }
+        function onKeyJobDone(op, id, error) {
+            const ok = root.jobSuccess !== "" ? root.jobSuccess
+                     : op === "pgp-add" ? qsTr("Key encrypted with PGP")
+                     : op === "pgp-remove" ? qsTr("PGP layer removed")
+                     : op === "export" ? qsTr("Saved") : qsTr("Done")
+            root.jobSuccess = ""
+            if (error === "") { toastLocal.show(ok); return }
+            if (op === "pgp-add") { pgpDlg.reopen(error); return }
+            if (op === "pgp-remove") { pgpRemoveDlg.reopen(error); return }
+            if (op === "passphrase") { keyPassDlg.openFor(id, keyPassDlg.keyName); kpErr.text = error; return }
+            jobError.show(error)
+        }
+    }
+
+    // While GnuPG asks for the PGP passphrase / PIN in its own window
+    Modal {
+        id: gpgWait
+        closePolicy: Popup.NoAutoClose
+        title: qsTr("Waiting for GnuPG")
+        subtitle: qsTr("Enter the passphrase of your PGP key, or the PIN of your YubiKey / smart card, in the GnuPG window (it may open behind this one). Touch the YubiKey if it blinks.")
+        BusyIndicator { Layout.alignment: Qt.AlignHCenter; running: gpgWait.visible; implicitWidth: 36; implicitHeight: 36 }
+        RowLayout {
+            Layout.fillWidth: true
+            Item { Layout.fillWidth: true }
+            AppButton { text: qsTr("Cancel"); variant: "ghost"; onClicked: App.cancelKeyJob() }
+        }
+    }
+    Modal {
+        id: jobError
+        title: qsTr("Did not work")
+        function show(text) { jobErrText.text = text; open() }
+        Text { textFormat: Text.PlainText; id: jobErrText; Layout.fillWidth: true; wrapMode: Text.WordWrap; color: Theme.danger; font.pixelSize: 13 }
+        RowLayout {
+            Layout.fillWidth: true
+            Item { Layout.fillWidth: true }
+            AppButton { text: qsTr("OK"); variant: "primary"; onClicked: jobError.close() }
+        }
+    }
+
+    Modal {
+        id: pgpDlg
+        property string keyId: ""
+        property string keyName: ""
+        property var info: ({})
+        property var keys: []
+        property string listError: ""
+        property string chosen: ""
+        property bool isProtected: false
+        width: Math.min(600, (parent ? parent.width : 600) - 40)
+        title: qsTr("Encrypt \"%1\" with PGP").arg(keyName)
+        subtitle: qsTr("An extra lock that does not live in ShellWarden: the key is encrypted to your PGP key in GnuPG (Gpg4win / Kleopatra on Windows). To connect, GnuPG asks for that PGP key's passphrase, or for the PIN and a touch of the YubiKey that holds it. Even with the vault and the master password, nobody can use this SSH key without it.")
+        function load() {
+            info = App.pgpInfo()
+            const r = info.available ? App.pgpKeys() : ({keys: [], error: ""})
+            keys = r.keys; listError = r.error
+            if (chosen === "" || !keys.some(k => k.fingerprint === chosen && k.hasSecret)) {
+                const usable = keys.filter(k => k.hasSecret)
+                chosen = usable.length === 1 ? usable[0].fingerprint : ""
+            }
+        }
+        function openFor(id, name) {
+            keyId = id; keyName = name; chosen = ""
+            isProtected = App.keyIsProtected(id)
+            pgpMaster.text = ""; pgpErr.text = ""
+            load()
+            open()
+        }
+        function reopen(error) { load(); pgpErr.text = error; open() }
+
+        Text {   // GnuPG missing
+            textFormat: Text.PlainText
+            visible: !pgpDlg.info.available
+            Layout.fillWidth: true; wrapMode: Text.WordWrap; color: Theme.warn; font.pixelSize: 12
+            text: (pgpDlg.info.error || "") + "\n" + qsTr("Windows: install Gpg4win (gpg4win.org), create or import your PGP key in Kleopatra (or move it to a YubiKey), then come back here.")
+        }
+        Text {
+            textFormat: Text.PlainText
+            visible: !!pgpDlg.info.available
+            Layout.fillWidth: true; elide: Text.ElideMiddle; color: Theme.textFaint; font.pixelSize: 11
+            text: (pgpDlg.info.version || "") + " · " + (pgpDlg.info.program || "")
+        }
+        Text {
+            textFormat: Text.PlainText
+            visible: !!pgpDlg.info.available && pgpDlg.keys.length === 0
+            Layout.fillWidth: true; wrapMode: Text.WordWrap; color: Theme.warn; font.pixelSize: 12
+            text: pgpDlg.listError !== "" ? pgpDlg.listError
+                  : qsTr("GnuPG has no PGP key that can encrypt. Create one in Kleopatra (File → New OpenPGP Key Pair) or with gpg --full-generate-key, or set up your YubiKey, then press Refresh.")
+        }
+        ListView {
+            id: pgpList
+            visible: pgpDlg.keys.length > 0
+            Layout.fillWidth: true
+            Layout.preferredHeight: Math.min(contentHeight, 220)
+            clip: true
+            spacing: 6
+            model: pgpDlg.keys
+            boundsBehavior: Flickable.StopAtBounds
+            ScrollBar.vertical: ScrollBar {}
+            delegate: Rectangle {
+                id: pgpItem
+                required property var modelData
+                readonly property bool usable: modelData.hasSecret
+                readonly property bool picked: pgpDlg.chosen === modelData.fingerprint
+                width: pgpList.width - 8
+                height: pgpCol.implicitHeight + 16
+                radius: 8
+                color: picked ? Theme.accentDim : (pgpHov.hovered && usable ? Theme.surfaceHover : Theme.surface2)
+                border.color: picked ? Theme.accent : Theme.border
+                opacity: usable ? 1 : 0.55
+                HoverHandler { id: pgpHov }
+                TapHandler { enabled: pgpItem.usable; onTapped: pgpDlg.chosen = pgpItem.modelData.fingerprint }
+                ColumnLayout {
+                    id: pgpCol
+                    anchors.left: parent.left; anchors.right: parent.right; anchors.verticalCenter: parent.verticalCenter
+                    anchors.margins: 10
+                    spacing: 2
+                    RowLayout {
+                        spacing: 6
+                        Layout.fillWidth: true
+                        Text { textFormat: Text.PlainText; text: pgpItem.modelData.userId || qsTr("(no name)"); color: Theme.text; font.pixelSize: 13
+                               font.weight: Font.DemiBold; elide: Text.ElideRight; Layout.fillWidth: true }
+                        Rectangle {
+                            visible: pgpItem.modelData.card !== ""
+                            radius: 4; color: Theme.okDim; implicitWidth: cardText.implicitWidth + 12; implicitHeight: 18
+                            Text { textFormat: Text.PlainText; id: cardText; anchors.centerIn: parent; text: qsTr("YubiKey / card"); color: Theme.ok; font.pixelSize: 10 }
+                        }
+                        Rectangle {
+                            visible: !pgpItem.usable
+                            radius: 4; color: Theme.surface; implicitWidth: noSecText.implicitWidth + 12; implicitHeight: 18
+                            Text { textFormat: Text.PlainText; id: noSecText; anchors.centerIn: parent; text: qsTr("only the public key here"); color: Theme.textDim; font.pixelSize: 10 }
+                        }
+                    }
+                    Text {
+                        textFormat: Text.PlainText
+                        Layout.fillWidth: true
+                        elide: Text.ElideMiddle
+                        color: Theme.textDim; font.pixelSize: 11; font.family: Theme.monoFont
+                        text: pgpItem.modelData.algorithm + " · " + pgpItem.modelData.fingerprint
+                              + (pgpItem.modelData.expires > 0
+                                 ? " · " + qsTr("until %1").arg(new Date(pgpItem.modelData.expires * 1000).toLocaleDateString(Qt.locale(), Locale.ShortFormat))
+                                 : "")
+                    }
+                }
+            }
+        }
+        AppField { id: pgpMaster; visible: pgpDlg.isProtected; Layout.fillWidth: true
+                   label: qsTr("Master password"); hint: qsTr("This key is protected by the master password.")
+                   secret: true; onAccepted: pgpGo.clicked() }
+        Text {
+            textFormat: Text.PlainText
+            Layout.fillWidth: true; wrapMode: Text.WordWrap; color: Theme.textFaint; font.pixelSize: 11
+            text: qsTr("GnuPG asks for the PGP passphrase / PIN once now: the key is changed only after this test works. Keep a backup of the PGP key (or a second YubiKey): without it this SSH key cannot be used any more. The key's own passphrase stays as it is. Vault backups made before today still hold the key without the PGP layer.")
+        }
+        Text { textFormat: Text.PlainText; id: pgpErr; visible: text !== ""; color: Theme.danger; font.pixelSize: 12; Layout.fillWidth: true; wrapMode: Text.WordWrap }
+        RowLayout {
+            Layout.fillWidth: true
+            AppButton { text: qsTr("Refresh"); glyph: Theme.iconRefresh; variant: "ghost"; onClicked: pgpDlg.load() }
+            Item { Layout.fillWidth: true }
+            AppButton { text: qsTr("Cancel"); variant: "ghost"; onClicked: pgpDlg.close() }
+            AppButton {
+                id: pgpGo
+                text: qsTr("Encrypt and test"); variant: "primary"; glyph: Theme.iconLock
+                enabled: pgpDlg.chosen !== "" && !App.keyJobRunning
+                onClicked: {
+                    pgpErr.text = ""
+                    const e = App.pgpProtectKey(pgpDlg.keyId, pgpDlg.chosen, pgpMaster.text)
+                    pgpMaster.text = ""
+                    if (e !== "") { pgpErr.text = e; return }
+                    pgpDlg.close()
+                }
+            }
+        }
+        onClosed: pgpMaster.text = ""
+    }
+
+    Modal {
+        id: pgpRemoveDlg
+        property string keyId: ""
+        property string keyName: ""
+        property var st: ({})
+        title: qsTr("Remove the PGP layer of \"%1\"?").arg(keyName)
+        subtitle: qsTr("GnuPG opens the key once more (PGP passphrase / YubiKey PIN); afterwards the key is kept only in the vault, as before (with its own passphrase, if it has one).")
+        function openFor(id, name) {
+            keyId = id; keyName = name; st = App.keyPassphraseState(id)
+            pgpRmMaster.text = ""; pgpRmErr.text = ""
+            open()
+        }
+        function reopen(error) { pgpRmErr.text = error; open() }
+        Text {
+            textFormat: Text.PlainText
+            Layout.fillWidth: true; wrapMode: Text.WordWrap; color: Theme.textDim; font.pixelSize: 12
+            text: qsTr("PGP key: %1").arg((pgpRemoveDlg.st.pgpUser || "") + "  " + (pgpRemoveDlg.st.pgpFingerprint || "").slice(-16))
+        }
+        AppField { id: pgpRmMaster; visible: !!pgpRemoveDlg.st.protected; Layout.fillWidth: true
+                   label: qsTr("Master password"); hint: qsTr("This key is protected by the master password.")
+                   secret: true; onAccepted: pgpRmGo.clicked() }
+        Text { textFormat: Text.PlainText; id: pgpRmErr; visible: text !== ""; color: Theme.danger; font.pixelSize: 12; Layout.fillWidth: true; wrapMode: Text.WordWrap }
+        RowLayout {
+            Layout.fillWidth: true
+            Item { Layout.fillWidth: true }
+            AppButton { text: qsTr("Cancel"); variant: "ghost"; onClicked: pgpRemoveDlg.close() }
+            AppButton {
+                id: pgpRmGo
+                text: qsTr("Remove PGP layer"); variant: "danger"
+                enabled: !App.keyJobRunning
+                onClicked: {
+                    const e = App.pgpUnprotectKey(pgpRemoveDlg.keyId, pgpRmMaster.text)
+                    pgpRmMaster.text = ""
+                    if (e !== "") { pgpRmErr.text = e; return }
+                    pgpRemoveDlg.close()
+                }
+            }
+        }
+        onClosed: pgpRmMaster.text = ""
     }
 
     Modal {

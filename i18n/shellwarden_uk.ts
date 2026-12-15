@@ -27,30 +27,30 @@
 <context>
     <name>AppController</name>
     <message>
-        <location filename="../src/app/AppController.cpp" line="150" />
+        <location filename="../src/app/AppController.cpp" line="151" />
         <source>Vault locked after inactivity.</source>
         <translation>Сховище заблоковано через бездіяльність.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="395" />
+        <location filename="../src/app/AppController.cpp" line="396" />
         <source>Passwords do not match.</source>
         <translation>Паролі не збігаються.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="493" />
+        <location filename="../src/app/AppController.cpp" line="494" />
         <source>New passwords do not match.</source>
         <translation>Нові паролі не збігаються.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="892" />
+        <location filename="../src/app/AppController.cpp" line="893" />
         <location filename="../src/app/AppControllerHosts.cpp" line="75" />
         <location filename="../src/app/AppControllerHosts.cpp" line="252" />
-        <location filename="../src/app/AppControllerKeys.cpp" line="66" />
-        <location filename="../src/app/AppControllerKeys.cpp" line="109" />
+        <location filename="../src/app/AppControllerKeys.cpp" line="67" />
+        <location filename="../src/app/AppControllerKeys.cpp" line="110" />
         <location filename="../src/app/AppControllerProxies.cpp" line="125" />
-        <location filename="../src/app/AppControllerBatch.cpp" line="65" />
-        <location filename="../src/app/AppControllerBatch.cpp" line="144" />
-        <location filename="../src/app/AppControllerBatch.cpp" line="169" />
+        <location filename="../src/app/AppControllerBatch.cpp" line="66" />
+        <location filename="../src/app/AppControllerBatch.cpp" line="145" />
+        <location filename="../src/app/AppControllerBatch.cpp" line="170" />
         <source>The vault is locked.</source>
         <translation>Сховище заблоковане.</translation>
     </message>
@@ -71,52 +71,52 @@
         <translation>Порт має бути від 1 до 65535.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="702" />
-        <location filename="../src/app/AppController.cpp" line="898" />
+        <location filename="../src/app/AppController.cpp" line="703" />
+        <location filename="../src/app/AppController.cpp" line="899" />
         <location filename="../src/app/AppControllerProtect.cpp" line="310" />
         <location filename="../src/app/AppControllerHosts.cpp" line="89" />
         <location filename="../src/app/AppControllerHosts.cpp" line="156" />
-        <location filename="../src/app/AppControllerKeys.cpp" line="97" />
-        <location filename="../src/app/AppControllerKeys.cpp" line="155" />
-        <location filename="../src/app/AppControllerKeys.cpp" line="251" />
-        <location filename="../src/app/AppControllerKeys.cpp" line="344" />
+        <location filename="../src/app/AppControllerKeys.cpp" line="98" />
+        <location filename="../src/app/AppControllerKeys.cpp" line="156" />
+        <location filename="../src/app/AppControllerKeys.cpp" line="264" />
+        <location filename="../src/app/AppControllerPgp.cpp" line="127" />
         <location filename="../src/app/AppControllerProxies.cpp" line="188" />
-        <location filename="../src/app/AppControllerBatch.cpp" line="429" />
+        <location filename="../src/app/AppControllerBatch.cpp" line="431" />
         <source>Could not save the vault.</source>
         <translation>Не вдалося зберегти сховище.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="162" />
+        <location filename="../src/app/AppController.cpp" line="163" />
         <source>Vault locked: the computer went to sleep</source>
         <translation>Сховище заблоковано: комп'ютер заснув</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="163" />
+        <location filename="../src/app/AppController.cpp" line="164" />
         <source>Vault locked: the computer was locked</source>
         <translation>Сховище заблоковано: комп'ютер заблоковано</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="177" />
+        <location filename="../src/app/AppController.cpp" line="178" />
         <source>%1 %2 started</source>
         <translation>%1 %2 запущено</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="178" />
+        <location filename="../src/app/AppController.cpp" line="179" />
         <source>portable mode · %1</source>
         <translation>портативний режим · %1</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="270" />
+        <location filename="../src/app/AppController.cpp" line="271" />
         <source>My theme</source>
         <translation>Моя тема</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="280" />
+        <location filename="../src/app/AppController.cpp" line="281" />
         <source>Image not found: %1</source>
         <translation>Зображення не знайдено: %1</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="282" />
+        <location filename="../src/app/AppController.cpp" line="283" />
         <source>The image is too large (max 25 MB).</source>
         <translation>Зображення завелике (максимум 25 МБ).</translation>
     </message>
@@ -125,170 +125,170 @@
         <translation>Цей файл не є зображенням.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="287" />
+        <location filename="../src/app/AppController.cpp" line="288" />
         <source>Cannot copy the image to %1</source>
         <translation>Не вдається скопіювати зображення в %1</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="410" />
+        <location filename="../src/app/AppController.cpp" line="411" />
         <source>Vault created</source>
         <translation>Сховище створено</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="425" />
+        <location filename="../src/app/AppController.cpp" line="426" />
         <source>Failed unlock attempt</source>
         <translation>Невдала спроба розблокування</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="430" />
+        <location filename="../src/app/AppController.cpp" line="431" />
         <source>Vault unlocked</source>
         <translation>Сховище розблоковано</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="478" />
+        <location filename="../src/app/AppController.cpp" line="479" />
         <source>Vault locked</source>
         <translation>Сховище заблоковано</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="495" />
+        <location filename="../src/app/AppController.cpp" line="496" />
         <source>The master password must be at least 8 characters.</source>
         <translation>Майстер-пароль має містити щонайменше 8 символів.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="509" />
+        <location filename="../src/app/AppController.cpp" line="510" />
         <location filename="../src/app/AppControllerProtect.cpp" line="213" />
-        <location filename="../src/app/AppControllerKeys.cpp" line="292" />
+        <location filename="../src/app/AppControllerPgp.cpp" line="68" />
         <source>Not enough secure memory.</source>
         <translation>Недостатньо захищеної пам'яті.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="513" />
-        <location filename="../src/app/AppController.cpp" line="554" />
+        <location filename="../src/app/AppController.cpp" line="514" />
+        <location filename="../src/app/AppController.cpp" line="555" />
         <source>Master password change failed</source>
         <translation>Не вдалося змінити майстер-пароль</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="549" />
+        <location filename="../src/app/AppController.cpp" line="550" />
         <source>A protected secret could not be decrypted; nothing was changed.</source>
         <translation>Захищений секрет не вдалося розшифрувати; нічого не змінено.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="560" />
+        <location filename="../src/app/AppController.cpp" line="561" />
         <source>Master password changed</source>
         <translation>Майстер-пароль змінено</translation>
     </message>
     <message numerus="yes">
-        <location filename="../src/app/AppController.cpp" line="561" />
+        <location filename="../src/app/AppController.cpp" line="562" />
         <source>%n backup(s) re-encrypted with the new password</source>
         <translation><numerusform>%n резервну копію перешифровано новим паролем</numerusform><numerusform>%n резервні копії перешифровано новим паролем</numerusform><numerusform>%n резервних копій перешифровано новим паролем</numerusform></translation>
     </message>
     <message numerus="yes">
-        <location filename="../src/app/AppController.cpp" line="564" />
+        <location filename="../src/app/AppController.cpp" line="565" />
         <source>%n older backup(s) not opened by the old password</source>
         <translation><numerusform>%n старішу копію старий пароль не відкрив</numerusform><numerusform>%n старіші копії старий пароль не відкрив</numerusform><numerusform>%n старіших копій старий пароль не відкрив</numerusform></translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="670" />
+        <location filename="../src/app/AppController.cpp" line="671" />
         <source>Old backups deleted</source>
         <translation>Старі резервні копії видалено</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="672" />
+        <location filename="../src/app/AppController.cpp" line="673" />
         <source>Could not delete: %1</source>
         <translation>Не вдалося видалити: %1</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="777" />
+        <location filename="../src/app/AppController.cpp" line="778" />
         <source>Choose a file.</source>
         <translation>Виберіть файл.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="780" />
+        <location filename="../src/app/AppController.cpp" line="781" />
         <source>Cannot write %1</source>
         <translation>Не вдається записати %1</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="781" />
+        <location filename="../src/app/AppController.cpp" line="782" />
         <source>Vault backup saved</source>
         <translation>Резервну копію сховища збережено</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="788" />
+        <location filename="../src/app/AppController.cpp" line="789" />
         <source>Lock the vault first.</source>
         <translation>Спершу заблокуйте сховище.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="795" />
+        <location filename="../src/app/AppController.cpp" line="796" />
         <source>Cannot move the old vault: %1</source>
         <translation>Не вдається перемістити старе сховище: %1</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="800" />
+        <location filename="../src/app/AppController.cpp" line="801" />
         <source>Started over with a new vault</source>
         <translation>Почато заново з новим сховищем</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="801" />
+        <location filename="../src/app/AppController.cpp" line="802" />
         <source>Old vault kept as %1</source>
         <translation>Старе сховище збережено як %1</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="823" />
+        <location filename="../src/app/AppController.cpp" line="824" />
         <source>Cannot replace the vault file.</source>
         <translation>Не вдається замінити файл сховища.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="831" />
+        <location filename="../src/app/AppController.cpp" line="832" />
         <source>Vault restored from backup</source>
         <translation>Сховище відновлено з резервної копії</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="850" />
+        <location filename="../src/app/AppController.cpp" line="851" />
         <source>shorter than 19 characters</source>
         <translation>коротший за 19 символів</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="851" />
+        <location filename="../src/app/AppController.cpp" line="852" />
         <source>contains a very common password</source>
         <translation>містить дуже поширений пароль</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="852" />
+        <location filename="../src/app/AppController.cpp" line="853" />
         <source>keyboard or alphabet sequence</source>
         <translation>послідовність клавіш або літер абетки</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="853" />
+        <location filename="../src/app/AppController.cpp" line="854" />
         <source>too many repeated characters</source>
         <translation>забагато повторюваних символів</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="854" />
+        <location filename="../src/app/AppController.cpp" line="855" />
         <source>mix upper/lower case, digits and symbols</source>
         <translation>поєднуйте великі й малі літери, цифри та символи</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="856" />
+        <location filename="../src/app/AppController.cpp" line="857" />
         <source>Very weak</source>
         <translation>Дуже слабкий</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="856" />
+        <location filename="../src/app/AppController.cpp" line="857" />
         <source>Weak</source>
         <translation>Слабкий</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="856" />
+        <location filename="../src/app/AppController.cpp" line="857" />
         <source>Fair</source>
         <translation>Середній</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="857" />
+        <location filename="../src/app/AppController.cpp" line="858" />
         <source>Good</source>
         <translation>Добрий</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="857" />
+        <location filename="../src/app/AppController.cpp" line="858" />
         <source>Strong</source>
         <translation>Надійний</translation>
     </message>
@@ -318,7 +318,7 @@
     </message>
     <message>
         <location filename="../src/app/AppControllerHosts.cpp" line="81" />
-        <location filename="../src/app/AppControllerSessions.cpp" line="239" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="240" />
         <source>Choose a serial port.</source>
         <translation>Виберіть послідовний порт.</translation>
     </message>
@@ -380,87 +380,87 @@
         <translation>хости, що його використовують, підключаються напряму (або через проксі за замовчуванням, коли kill switch увімкнено)</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="118" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="119" />
         <source>Connection check passed (master password)</source>
         <translation>Перевірку перед підключенням пройдено (майстер-пароль)</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="135" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="136" />
         <source>Connection cancelled: the master password was not entered.</source>
         <translation>Підключення скасовано: майстер-пароль не введено.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="159" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="160" />
         <source>This proxy no longer exists.</source>
         <translation>Цього проксі вже немає.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="165" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="166" />
         <source>direct</source>
         <translation>напряму</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="166" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="167" />
         <source>Route of the host changed: %1</source>
         <translation>Маршрут хоста змінено: %1</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="168" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="169" />
         <source>%1 now connects: %2</source>
         <translation>%1 тепер підключається: %2</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="347" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="350" />
         <source>Kill switch is on: proxy "%1" is turned off and no default proxy is set. Direct connection blocked.</source>
         <translation>Kill switch увімкнено: проксі «%1» вимкнено, а проксі за замовчуванням не вибрано. Пряме підключення заблоковано.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="363" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="366" />
         <source>The Shadowsocks route is for SSH hosts.</source>
         <translation>Маршрут Shadowsocks — лише для SSH-хостів.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="435" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="438" />
         <source>This host asks for the master password.</source>
         <translation>Цей хост питає майстер-пароль.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="464" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="467" />
         <source>Direct · proxy "%1" is off</source>
         <translation>Напряму · проксі «%1» вимкнено</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="1008" />
+        <location filename="../src/app/AppController.cpp" line="1009" />
         <source>Behind a jump host: checked only when you connect.</source>
         <translation>Через jump-хост: перевіряється лише під час підключення.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="1021" />
+        <location filename="../src/app/AppController.cpp" line="1022" />
         <source>Kill switch is on: not checked directly.</source>
         <translation>Kill switch увімкнено: напряму не перевіряється.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="1028" />
+        <location filename="../src/app/AppController.cpp" line="1029" />
         <source>Via Tor: not checked in the background.</source>
         <translation>Через Tor: у фоні не перевіряється.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="1029" />
+        <location filename="../src/app/AppController.cpp" line="1030" />
         <source>Via Cloudflare Tunnel: checked only when you connect.</source>
         <translation>Через Cloudflare Tunnel: перевіряється лише під час підключення.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="1034" />
+        <location filename="../src/app/AppController.cpp" line="1035" />
         <source>The proxy of this host is not complete.</source>
         <translation>Проксі цього хоста налаштовано не повністю.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="1059" />
+        <location filename="../src/app/AppController.cpp" line="1060" />
         <source>The port is open, but no SSH server answered.</source>
         <translation>Порт відкритий, але SSH-сервер не відповів.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerBatch.cpp" line="114" />
+        <location filename="../src/app/AppControllerBatch.cpp" line="115" />
         <source>Asks for the master password: enter it to include this host.</source>
         <translation>Питає майстер-пароль: введіть його, щоб додати цей хост.</translation>
     </message>
@@ -512,101 +512,184 @@
         <translation> (копія)</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerKeys.cpp" line="68" />
+        <location filename="../src/app/AppControllerKeys.cpp" line="69" />
         <source>Passphrases do not match.</source>
         <translation>Паролі ключа не збігаються.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerKeys.cpp" line="98" />
+        <location filename="../src/app/AppControllerKeys.cpp" line="99" />
         <source>Key generated</source>
         <translation>Ключ створено</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerKeys.cpp" line="99" />
+        <location filename="../src/app/AppControllerKeys.cpp" line="100" />
         <source> · no passphrase</source>
         <translation> · без пароля</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerKeys.cpp" line="118" />
+        <location filename="../src/app/AppControllerKeys.cpp" line="119" />
         <source>This key is protected. Enter its passphrase.</source>
         <translation>Ключ захищений. Введіть його пароль.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerKeys.cpp" line="122" />
-        <location filename="../src/app/AppControllerKeys.cpp" line="247" />
+        <location filename="../src/app/AppControllerKeys.cpp" line="123" />
+        <location filename="../src/app/AppControllerKeys.cpp" line="260" />
         <source>Wrong passphrase.</source>
         <translation>Неправильний пароль ключа.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerKeys.cpp" line="133" />
+        <location filename="../src/app/AppControllerKeys.cpp" line="134" />
         <source>This key is already in the keychain ("%1").</source>
         <translation>Цей ключ уже є у сховищі ключів («%1»).</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerKeys.cpp" line="159" />
+        <location filename="../src/app/AppControllerKeys.cpp" line="160" />
         <source>Key imported</source>
         <translation>Ключ імпортовано</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerKeys.cpp" line="187" />
-        <location filename="../src/app/AppControllerKeys.cpp" line="199" />
-        <location filename="../src/app/AppControllerKeys.cpp" line="210" />
-        <location filename="../src/app/AppControllerKeys.cpp" line="253" />
-        <location filename="../src/app/AppControllerKeys.cpp" line="278" />
+        <location filename="../src/app/AppControllerKeys.cpp" line="188" />
+        <location filename="../src/app/AppControllerKeys.cpp" line="200" />
+        <location filename="../src/app/AppControllerKeys.cpp" line="213" />
+        <location filename="../src/app/AppControllerKeys.cpp" line="266" />
+        <location filename="../src/app/AppControllerKeys.cpp" line="292" />
+        <location filename="../src/app/AppControllerPgp.cpp" line="131" />
+        <location filename="../src/app/AppControllerPgp.cpp" line="178" />
+        <location filename="../src/app/AppControllerPgp.cpp" line="247" />
         <source>Key not found.</source>
         <translation>Ключ не знайдено.</translation>
+    </message>
+    <message>
+        <location filename="../src/app/AppControllerKeys.cpp" line="210" />
+        <location filename="../src/app/AppControllerKeys.cpp" line="289" />
+        <location filename="../src/app/AppControllerPgp.cpp" line="175" />
+        <location filename="../src/app/AppControllerPgp.cpp" line="244" />
+        <source>Another key operation is still running.</source>
+        <translation>Ще триває інша операція з ключем.</translation>
     </message>
     <message>
         <source>This key is protected with OpenPGP. Remove the protection first (it asks for your PIN).</source>
         <translation>Цей ключ захищено OpenPGP. Спочатку зніміть захист (буде запит PIN).</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerKeys.cpp" line="231" />
+        <location filename="../src/app/AppControllerKeys.cpp" line="235" />
+        <location filename="../src/app/AppControllerKeys.cpp" line="243" />
         <source>Private key exported</source>
         <translation>Приватний ключ експортовано</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerKeys.cpp" line="244" />
+        <location filename="../src/app/AppControllerKeys.cpp" line="255" />
         <source>This key is protected by the master password (a host that uses it asks for it). Its saved passphrase is protected the same way.</source>
         <translation>Цей ключ захищено майстер-паролем (хост, що ним користується, питає його). Збережений пароль ключа захищено так само.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerKeys.cpp" line="271" />
+        <location filename="../src/app/AppControllerKeys.cpp" line="287" />
         <source>The new passphrases do not match.</source>
         <translation>Нові паролі ключа не збігаються.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerKeys.cpp" line="281" />
+        <location filename="../src/app/AppControllerKeys.cpp" line="294" />
+        <location filename="../src/app/AppControllerPgp.cpp" line="180" />
         <source>Only the public key of "%1" is stored, so there is no private key to protect.</source>
         <translation>Для «%1» збережено лише публічний ключ, тож захищати паролем нічого.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerKeys.cpp" line="322" />
+        <location filename="../src/app/AppControllerPgp.cpp" line="296" />
         <source>Enter the current passphrase of the key.</source>
         <translation>Введіть поточний пароль ключа.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerKeys.cpp" line="337" />
+        <location filename="../src/app/AppControllerPgp.cpp" line="121" />
         <source>Could not protect the key with the master password; nothing was changed.</source>
         <translation>Не вдалося захистити ключ майстер-паролем; нічого не змінено.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerKeys.cpp" line="346" />
+        <location filename="../src/app/AppControllerPgp.cpp" line="109" />
+        <source>The key was changed meanwhile; nothing was saved. Try again.</source>
+        <translation>Ключ тим часом змінився; нічого не збережено. Спробуйте ще раз.</translation>
+    </message>
+    <message>
+        <location filename="../src/app/AppControllerPgp.cpp" line="162" />
+        <source>The program is closing.</source>
+        <translation>Програма закривається.</translation>
+    </message>
+    <message>
+        <location filename="../src/app/AppControllerPgp.cpp" line="183" />
+        <source>This key is already encrypted with PGP. Remove that layer first to choose another PGP key.</source>
+        <translation>Цей ключ уже зашифровано через PGP. Щоб вибрати інший PGP-ключ, спершу приберіть цей шар.</translation>
+    </message>
+    <message>
+        <location filename="../src/app/AppControllerPgp.cpp" line="192" />
+        <source>Only the public part of this PGP key is on this computer: ShellWarden could encrypt to it, but you could not decrypt it here. Choose a key whose secret part is in GnuPG or on your YubiKey.</source>
+        <translation>На цьому комп'ютері є лише публічна частина цього PGP-ключа: ShellWarden міг би ним зашифрувати, але розшифрувати тут ви б не змогли. Виберіть ключ, секретна частина якого є в GnuPG або на вашому YubiKey.</translation>
+    </message>
+    <message>
+        <location filename="../src/app/AppControllerPgp.cpp" line="197" />
+        <source>This PGP key is not in GnuPG (or cannot encrypt).</source>
+        <translation>Цього PGP-ключа немає в GnuPG (або ним не можна шифрувати).</translation>
+    </message>
+    <message>
+        <location filename="../src/app/AppControllerPgp.cpp" line="205" />
+        <source>The stored private key is not in a format that can be encrypted.</source>
+        <translation>Збережений приватний ключ має формат, який не можна зашифрувати.</translation>
+    </message>
+    <message>
+        <location filename="../src/app/AppControllerPgp.cpp" line="219" />
+        <source>The test decryption did not work, so the key was left as it was: %1</source>
+        <translation>Пробне розшифрування не вдалося, тож ключ лишився як був: %1</translation>
+    </message>
+    <message>
+        <location filename="../src/app/AppControllerPgp.cpp" line="223" />
+        <source>The test decryption returned something else; the key was left as it was.</source>
+        <translation>Пробне розшифрування повернуло щось інше; ключ лишився як був.</translation>
+    </message>
+    <message>
+        <location filename="../src/app/AppControllerPgp.cpp" line="234" />
+        <source>Key encrypted with PGP</source>
+        <translation>Ключ зашифровано через PGP</translation>
+    </message>
+    <message>
+        <location filename="../src/app/AppControllerPgp.cpp" line="235" />
+        <source>PGP key %1 (%2)</source>
+        <translation>PGP-ключ %1 (%2)</translation>
+    </message>
+    <message>
+        <location filename="../src/app/AppControllerPgp.cpp" line="254" />
+        <source>This key is not encrypted with PGP.</source>
+        <translation>Цей ключ не зашифровано через PGP.</translation>
+    </message>
+    <message>
+        <location filename="../src/app/AppControllerPgp.cpp" line="266" />
+        <source>PGP: the decrypted text is not a private key.</source>
+        <translation>PGP: розшифрований текст — не приватний ключ.</translation>
+    </message>
+    <message>
+        <location filename="../src/app/AppControllerPgp.cpp" line="279" />
+        <source>PGP layer removed from the key</source>
+        <translation>З ключа прибрано шар PGP</translation>
+    </message>
+    <message>
+        <location filename="../src/app/AppControllerPgp.cpp" line="303" />
+        <source>PGP: %1 Nothing was changed.</source>
+        <translation>PGP: %1 Нічого не змінено.</translation>
+    </message>
+    <message>
+        <location filename="../src/app/AppControllerPgp.cpp" line="318" />
         <source>Key passphrase removed</source>
         <translation>Пароль ключа прибрано</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerKeys.cpp" line="347" />
+        <location filename="../src/app/AppControllerPgp.cpp" line="319" />
         <source>Key passphrase changed</source>
         <translation>Пароль ключа змінено</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerKeys.cpp" line="347" />
+        <location filename="../src/app/AppControllerPgp.cpp" line="319" />
         <source>Key passphrase added</source>
         <translation>Ключу додано пароль</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerKeys.cpp" line="392" />
+        <location filename="../src/app/AppControllerKeys.cpp" line="372" />
         <source>Key deleted</source>
         <translation>Ключ видалено</translation>
     </message>
@@ -687,13 +770,13 @@
         <translation>Блокування брандмауером знято</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="895" />
-        <location filename="../src/app/AppControllerBatch.cpp" line="67" />
+        <location filename="../src/app/AppController.cpp" line="896" />
+        <location filename="../src/app/AppControllerBatch.cpp" line="68" />
         <source>Enter a command.</source>
         <translation>Введіть команду.</translation>
     </message>
     <message numerus="yes">
-        <location filename="../src/app/AppController.cpp" line="957" />
+        <location filename="../src/app/AppController.cpp" line="958" />
         <source>Snippet sent to %n session(s)</source>
         <translation><numerusform>Сніпет надіслано в %n сесію</numerusform><numerusform>Сніпет надіслано в %n сесії</numerusform><numerusform>Сніпет надіслано в %n сесій</numerusform></translation>
     </message>
@@ -707,27 +790,26 @@
     </message>
     <message>
         <location filename="../src/app/AppControllerProtect.cpp" line="271" />
-        <location filename="../src/app/AppControllerSessions.cpp" line="95" />
-        <location filename="../src/app/AppControllerSessions.cpp" line="171" />
-        <location filename="../src/app/AppControllerSessions.cpp" line="195" />
-        <location filename="../src/app/AppControllerBatch.cpp" line="433" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="96" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="172" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="196" />
+        <location filename="../src/app/AppControllerBatch.cpp" line="435" />
         <source>This host no longer exists.</source>
         <translation>Цього хоста більше не існує.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="98" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="99" />
         <source>Too many wrong attempts. Try again in %1 s.</source>
         <translation>Забагато невдалих спроб. Спробуйте через %1 с.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="513" />
         <location filename="../src/app/AppController.cpp" line="514" />
+        <location filename="../src/app/AppController.cpp" line="515" />
         <location filename="../src/app/AppControllerProtect.cpp" line="220" />
         <location filename="../src/app/AppControllerProtect.cpp" line="235" />
-        <location filename="../src/app/AppControllerKeys.cpp" line="221" />
-        <location filename="../src/app/AppControllerKeys.cpp" line="307" />
-        <location filename="../src/app/AppControllerSessions.cpp" line="106" />
-        <location filename="../src/app/AppControllerBatch.cpp" line="240" />
+        <location filename="../src/app/AppControllerPgp.cpp" line="83" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="107" />
+        <location filename="../src/app/AppControllerBatch.cpp" line="241" />
         <source>Wrong master password.</source>
         <translation>Неправильний майстер-пароль.</translation>
     </message>
@@ -736,7 +818,7 @@
         <translation>Неправильний або прострочений код 2FA.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="114" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="115" />
         <source>Connection check failed</source>
         <translation>Перевірку перед підключенням не пройдено</translation>
     </message>
@@ -749,7 +831,7 @@
         <translation>Підключення скасовано: перевірку 2FA / майстер-пароля не завершено.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="195" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="196" />
         <source>Unlock the vault to reconnect.</source>
         <translation>Розблокуйте сховище, щоб перепідключитися.</translation>
     </message>
@@ -758,68 +840,68 @@
         <translation>Очікую PIN OpenPGP (Kleopatra)…</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="214" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="215" />
         <source>Use the form user@host or user@host:port</source>
         <translation>Формат: user@host або user@host:port</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="220" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="221" />
         <source>Invalid port.</source>
         <translation>Неправильний порт.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="327" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="330" />
         <source>Serial</source>
         <translation>Serial</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="345" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="348" />
         <source>Blocked by kill switch</source>
         <translation>Заблоковано kill switch</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="350" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="353" />
         <source>Kill switch is on: this host has no proxy and no default proxy is set. Direct connection blocked.</source>
         <translation>Kill switch увімкнений: у цього хоста немає проксі, і проксі за замовчуванням не задано. Пряме з'єднання заблоковано.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="359" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="362" />
         <source>The Cloudflare Tunnel route is for SSH hosts.</source>
         <translation>Маршрут Cloudflare Tunnel — для SSH-хостів.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="369" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="372" />
         <source>Tor is starting — press Reconnect in a moment.</source>
         <translation>Tor запускається — за мить натисніть «Перепідключитися».</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="373" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="376" />
         <source>Telnet · direct · not encrypted</source>
         <translation>Telnet · напряму · без шифрування</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="374" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="377" />
         <source>Telnet · %1 · not encrypted</source>
         <translation>Telnet · %1 · без шифрування</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="386" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="389" />
         <source>Starting Tor…</source>
         <translation>Запуск Tor…</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="393" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="396" />
         <source>Tor: %1</source>
         <translation>Tor: %1</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="407" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="410" />
         <source>Starting cloudflared… (the first time a browser window may ask you to log in to Cloudflare Access)</source>
         <translation>Запуск cloudflared… (першого разу браузер може попросити увійти в Cloudflare Access)</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="420" />
-        <location filename="../src/app/AppControllerSessions.cpp" line="426" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="423" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="429" />
         <source>Cloudflare Tunnel: %1</source>
         <translation>Cloudflare Tunnel: %1</translation>
     </message>
@@ -828,124 +910,124 @@
         <translation>SSH-ключ захищено OpenPGP: натисніть «Перепідключитися» і введіть PIN.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="459" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="462" />
         <source> → jump %1</source>
         <translation> → через %1</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="465" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="468" />
         <source>Direct</source>
         <translation>Напряму</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="467" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="470" />
         <source>Connecting…</source>
         <translation>Підключення…</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="468" />
-        <location filename="../src/app/AppControllerSessions.cpp" line="504" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="471" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="507" />
         <source>checking…</source>
         <translation>перевірка…</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="476" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="479" />
         <source>unknown</source>
         <translation>невідомо</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="487" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="490" />
         <source>Cloudflare Tunnel: cloudflared is not running. Press Reconnect.</source>
         <translation>Cloudflare Tunnel: cloudflared не запущений. Натисніть «Перепідключитися».</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="494" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="497" />
         <source>Connecting through Cloudflare…</source>
         <translation>Підключення через Cloudflare…</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="503" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="506" />
         <source>Checking proxy…</source>
         <translation>Перевірка проксі…</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="530" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="533" />
         <source>Kill switch: the proxy exits from your real IP (%1). Connection blocked.</source>
         <translation>Kill switch: проксі виходить з вашого реального IP (%1). З'єднання заблоковано.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="534" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="537" />
         <source>Kill switch: proxy check failed (%1). Connection blocked.</source>
         <translation>Kill switch: перевірка проксі не пройшла (%1). З'єднання заблоковано.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerSessions.cpp" line="538" />
+        <location filename="../src/app/AppControllerSessions.cpp" line="541" />
         <source>proxy check failed: %1</source>
         <translation>перевірка проксі не пройшла: %1</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="1176" />
+        <location filename="../src/app/AppController.cpp" line="1177" />
         <source>Password saved to the vault.</source>
         <translation>Пароль збережено у сховищі.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="1192" />
+        <location filename="../src/app/AppController.cpp" line="1193" />
         <source>Key passphrase saved to the vault.</source>
         <translation>Пароль ключа збережено у сховищі.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="1367" />
+        <location filename="../src/app/AppController.cpp" line="1368" />
         <source>Kill switch enabled</source>
         <translation>Kill switch увімкнено</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="1367" />
+        <location filename="../src/app/AppController.cpp" line="1368" />
         <source>Kill switch disabled</source>
         <translation>Kill switch вимкнено</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="1374" />
+        <location filename="../src/app/AppController.cpp" line="1375" />
         <source>Kill switch enabled: direct session closed.</source>
         <translation>Kill switch увімкнено: пряму сесію закрито.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="1379" />
+        <location filename="../src/app/AppController.cpp" line="1380" />
         <source>Kill switch closed %1 direct session(s).</source>
         <translation>Kill switch закрив прямих сесій: %1.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="1482" />
+        <location filename="../src/app/AppController.cpp" line="1483" />
         <source>Tor: new identity</source>
         <translation>Tor: нова особа</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="1485" />
+        <location filename="../src/app/AppController.cpp" line="1486" />
         <source>New Tor identity: new connections use a different exit. Open sessions keep their route until reconnect.</source>
         <translation>Нова особа Tor: нові підключення підуть через інший вихід. Відкриті сесії зберігають маршрут до перепідключення.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerBatch.cpp" line="69" />
-        <location filename="../src/app/AppControllerBatch.cpp" line="171" />
+        <location filename="../src/app/AppControllerBatch.cpp" line="70" />
+        <location filename="../src/app/AppControllerBatch.cpp" line="172" />
         <source>Choose at least one host.</source>
         <translation>Виберіть хоча б один хост.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerBatch.cpp" line="77" />
+        <location filename="../src/app/AppControllerBatch.cpp" line="78" />
         <source>Protected hosts unlocked with the master password for a batch run</source>
         <translation>Захищені хости відкрито майстер-паролем для групового запуску</translation>
     </message>
     <message numerus="yes">
-        <location filename="../src/app/AppControllerBatch.cpp" line="91" />
+        <location filename="../src/app/AppControllerBatch.cpp" line="92" />
         <source>Command run on %n host(s)</source>
         <translation><numerusform>Команду виконано на %n сервері</numerusform><numerusform>Команду виконано на %n серверах</numerusform><numerusform>Команду виконано на %n серверах</numerusform></translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerBatch.cpp" line="110" />
+        <location filename="../src/app/AppControllerBatch.cpp" line="111" />
         <source>Serial connection: not supported here.</source>
         <translation>Послідовний порт: тут не підтримується.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerBatch.cpp" line="112" />
+        <location filename="../src/app/AppControllerBatch.cpp" line="113" />
         <source>Telnet host: commands can only be run over SSH.</source>
         <translation>Telnet-хост: команди можна виконувати лише через SSH.</translation>
     </message>
@@ -954,77 +1036,77 @@
         <translation>Захищений 2FA / майстер-паролем: введіть майстер-пароль, щоб додати його.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerBatch.cpp" line="193" />
+        <location filename="../src/app/AppControllerBatch.cpp" line="194" />
         <source>Choose a key.</source>
         <translation>Виберіть ключ.</translation>
     </message>
     <message numerus="yes">
-        <location filename="../src/app/AppControllerBatch.cpp" line="213" />
+        <location filename="../src/app/AppControllerBatch.cpp" line="214" />
         <source>Public keys sent to %n server(s)</source>
         <translation><numerusform>Публічні ключі надіслано на %n сервер</numerusform><numerusform>Публічні ключі надіслано на %n сервери</numerusform><numerusform>Публічні ключі надіслано на %n серверів</numerusform></translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerBatch.cpp" line="222" />
+        <location filename="../src/app/AppControllerBatch.cpp" line="223" />
         <source>Another run is still going.</source>
         <translation>Ще триває попередній запуск.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerBatch.cpp" line="225" />
+        <location filename="../src/app/AppControllerBatch.cpp" line="226" />
         <source>Choose the old and the new key.</source>
         <translation>Виберіть старий і новий ключ.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerBatch.cpp" line="229" />
+        <location filename="../src/app/AppControllerBatch.cpp" line="230" />
         <source>The new key must be a different key.</source>
         <translation>Новий ключ має бути іншим ключем.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerBatch.cpp" line="231" />
+        <location filename="../src/app/AppControllerBatch.cpp" line="232" />
         <source>Only the public part of the new key is in the keychain, so ShellWarden cannot log in with it. Choose a key with its private part.</source>
         <translation>У сховищі лише публічна частина нового ключа, тож ShellWarden не може ним увійти. Виберіть ключ разом із приватною частиною.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerBatch.cpp" line="236" />
+        <location filename="../src/app/AppControllerBatch.cpp" line="237" />
         <source>The new key is protected by the master password: enter it.</source>
         <translation>Новий ключ захищено майстер-паролем: введіть його.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerBatch.cpp" line="259" />
+        <location filename="../src/app/AppControllerBatch.cpp" line="260" />
         <source>Enter the passphrase of the new key: it is needed to check that the new key works.</source>
         <translation>Введіть пароль нового ключа: він потрібен, щоб перевірити, що новий ключ працює.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerBatch.cpp" line="275" />
+        <location filename="../src/app/AppControllerBatch.cpp" line="276" />
         <source>Key replacement started</source>
         <translation>Почато заміну ключа</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerBatch.cpp" line="322" />
+        <location filename="../src/app/AppControllerBatch.cpp" line="324" />
         <source>The new key could not be added, nothing changed: %1</source>
         <translation>Новий ключ не вдалося додати, нічого не змінено: %1</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerBatch.cpp" line="335" />
+        <location filename="../src/app/AppControllerBatch.cpp" line="337" />
         <source>The new key did not work here, so the old key was kept: %1</source>
         <translation>Новий ключ тут не спрацював, тому старий лишився: %1</translation>
     </message>
     <message numerus="yes">
-        <location filename="../src/app/AppControllerBatch.cpp" line="362" />
+        <location filename="../src/app/AppControllerBatch.cpp" line="364" />
         <source>Key replaced on %n server(s)</source>
         <translation><numerusform>Ключ замінено на %n сервері</numerusform><numerusform>Ключ замінено на %n серверах</numerusform><numerusform>Ключ замінено на %n серверах</numerusform></translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerBatch.cpp" line="363" />
+        <location filename="../src/app/AppControllerBatch.cpp" line="365" />
         <source>%1 of %2 servers</source>
         <translation>%1 з %2 серверів</translation>
     </message>
     <message numerus="yes">
-        <location filename="../src/app/AppControllerBatch.cpp" line="408" />
+        <location filename="../src/app/AppControllerBatch.cpp" line="410" />
         <source>The key is now used to log in on %n server(s).</source>
         <translation><numerusform>Тепер ключ використовується для входу на %n сервер.</numerusform><numerusform>Тепер ключ використовується для входу на %n сервери.</numerusform><numerusform>Тепер ключ використовується для входу на %n серверів.</numerusform></translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerBatch.cpp" line="483" />
+        <location filename="../src/app/AppControllerBatch.cpp" line="486" />
         <source>Wrong passphrase for the key "%1".</source>
         <translation>Неправильний пароль ключа «%1».</translation>
     </message>
@@ -1037,47 +1119,47 @@
         <translation>Ключ захищено OpenPGP: відкрийте хост у вкладці.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerBatch.cpp" line="116" />
+        <location filename="../src/app/AppControllerBatch.cpp" line="117" />
         <source>Kill switch: this host has no proxy.</source>
         <translation>Kill switch: у цього хоста немає проксі.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerBatch.cpp" line="131" />
+        <location filename="../src/app/AppControllerBatch.cpp" line="132" />
         <source>Cloudflare Tunnel is not started: open this host in a tab once.</source>
         <translation>Cloudflare Tunnel не запущено: один раз відкрийте цей хост у вкладці.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerBatch.cpp" line="146" />
+        <location filename="../src/app/AppControllerBatch.cpp" line="147" />
         <source>Enter the file path.</source>
         <translation>Вкажіть шлях до файлу.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppControllerBatch.cpp" line="150" />
+        <location filename="../src/app/AppControllerBatch.cpp" line="151" />
         <source>Choose two hosts.</source>
         <translation>Виберіть два хости.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="1504" />
+        <location filename="../src/app/AppController.cpp" line="1505" />
         <source>Command Prompt (cmd)</source>
         <translation>Командний рядок (cmd)</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="1513" />
+        <location filename="../src/app/AppController.cpp" line="1514" />
         <source>Default shell (%1)</source>
         <translation>Оболонка за замовчуванням (%1)</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="1527" />
+        <location filename="../src/app/AppController.cpp" line="1528" />
         <source>No shell found on this computer.</source>
         <translation>На цьому комп'ютері не знайдено оболонки.</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="1539" />
+        <location filename="../src/app/AppController.cpp" line="1540" />
         <source>this computer</source>
         <translation>цей комп'ютер</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="1542" />
+        <location filename="../src/app/AppController.cpp" line="1543" />
         <source>Local terminal opened</source>
         <translation>Відкрито локальний термінал</translation>
     </message>
@@ -1094,7 +1176,7 @@
         <translation>SSH-ключ розблоковано через OpenPGP</translation>
     </message>
     <message>
-        <location filename="../src/app/AppController.cpp" line="1556" />
+        <location filename="../src/app/AppController.cpp" line="1557" />
         <source>The agent did not answer.</source>
         <translation>Агент не відповів.</translation>
     </message>
@@ -1373,7 +1455,7 @@
         <translation>Відключено.</translation>
     </message>
     <message>
-        <location filename="../src/app/BatchRunner.cpp" line="125" />
+        <location filename="../src/app/BatchRunner.cpp" line="127" />
         <source>Cancelled</source>
         <translation>Скасовано</translation>
     </message>
@@ -1607,7 +1689,7 @@
     </message>
     <message>
         <location filename="../qml/pages/HostEditor.qml" line="205" />
-        <location filename="../qml/pages/HostEditor.qml" line="750" />
+        <location filename="../qml/pages/HostEditor.qml" line="751" />
         <source>New host</source>
         <translation>Новий хост</translation>
     </message>
@@ -1763,107 +1845,112 @@
         <translation>&lt;a href="rm"&gt;Видалити збережений пароль&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="427" />
+        <location filename="../qml/pages/HostEditor.qml" line="403" />
+        <source>Also encrypted with PGP: GnuPG asks for the PGP passphrase / YubiKey PIN on connect.</source>
+        <translation>Також зашифровано PGP: під час підключення GnuPG запитає пароль PGP / PIN YubiKey.</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/HostEditor.qml" line="428" />
         <source>turned off</source>
         <translation>вимкнено</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="440" />
+        <location filename="../qml/pages/HostEditor.qml" line="441" />
         <source>Through Cloudflare Tunnel: the address above must be the hostname published in Cloudflare (e.g. ssh.example.com); cloudflared is started automatically. The port is not used.</source>
         <translation>Через Cloudflare Tunnel: адреса вище має бути іменем, опублікованим у Cloudflare (напр. ssh.example.com); cloudflared запускається автоматично. Порт не використовується.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="443" />
+        <location filename="../qml/pages/HostEditor.qml" line="444" />
         <source>This proxy is turned off (Proxies page). While it is off the host uses the default proxy; with no default proxy it is blocked by the kill switch.</source>
         <translation>Цей проксі вимкнено (сторінка «Проксі»). Поки він вимкнений, хост іде через проксі за замовчуванням; якщо його немає, kill switch блокує підключення.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="444" />
+        <location filename="../qml/pages/HostEditor.qml" line="445" />
         <source>This proxy is turned off (Proxies page). While it is off the host connects directly, from your real IP.</source>
         <translation>Цей проксі вимкнено (сторінка «Проксі»). Поки він вимкнений, хост підключається напряму, з вашого справжнього IP.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="479" />
+        <location filename="../qml/pages/HostEditor.qml" line="480" />
         <source>TUNNELS</source>
         <translation>ТУНЕЛІ</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="521" />
+        <location filename="../qml/pages/HostEditor.qml" line="522" />
         <source>auto</source>
         <translation>авто</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="521" />
+        <location filename="../qml/pages/HostEditor.qml" line="522" />
         <source>manual</source>
         <translation>вручну</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="524" />
+        <location filename="../qml/pages/HostEditor.qml" line="525" />
         <source>Opens by itself on connect. Click: start it by hand from the Tunnels panel instead.</source>
         <translation>Відкривається сам під час підключення. Натисніть, щоб запускати вручну з панелі «Тунелі».</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="525" />
+        <location filename="../qml/pages/HostEditor.qml" line="526" />
         <source>Started by hand: in the tab press the Tunnels button → Start. Click: open it by itself on connect.</source>
         <translation>Запускається вручну: у вкладці кнопка «Тунелі» → «Запустити». Натисніть, щоб він відкривався сам під час підключення.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="550" />
+        <location filename="../qml/pages/HostEditor.qml" line="551" />
         <source>L — open a server port on this PC</source>
         <translation>L — відкрити порт сервера на цьому ПК</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="550" />
+        <location filename="../qml/pages/HostEditor.qml" line="551" />
         <source>R — open a port of this PC on the server</source>
         <translation>R — відкрити порт цього ПК на сервері</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="550" />
+        <location filename="../qml/pages/HostEditor.qml" line="551" />
         <source>D — SOCKS5 proxy through the server</source>
         <translation>D — SOCKS5-проксі через сервер</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="557" />
+        <location filename="../qml/pages/HostEditor.qml" line="558" />
         <source>Port on the server</source>
         <translation>Порт на сервері</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="557" />
+        <location filename="../qml/pages/HostEditor.qml" line="558" />
         <source>Port on this PC</source>
         <translation>Порт на цьому ПК</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="568" />
+        <location filename="../qml/pages/HostEditor.qml" line="569" />
         <source>Goes to (address:port on this PC's side)</source>
         <translation>Веде до (адреса:порт на боці цього ПК)</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="568" />
+        <location filename="../qml/pages/HostEditor.qml" line="569" />
         <source>Goes to (address:port as the server sees it)</source>
         <translation>Веде до (адреса:порт, як бачить сервер)</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="576" />
+        <location filename="../qml/pages/HostEditor.qml" line="577" />
         <source>Open by itself on connect</source>
         <translation>Відкривати сам під час підключення</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="582" />
+        <location filename="../qml/pages/HostEditor.qml" line="583" />
         <source>Add tunnel</source>
         <translation>Додати тунель</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="594" />
+        <location filename="../qml/pages/HostEditor.qml" line="595" />
         <source>Example: port 8080, goes to 127.0.0.1:80 — then http://127.0.0.1:8080 in your browser opens the web site that runs on the server itself. Or port 18090 → 127.0.0.1:22 and then "ssh -p 18090 user@127.0.0.1" reaches the server's SSH through the tunnel.</source>
         <translation>Приклад: порт 8080, веде до 127.0.0.1:80 — тоді http://127.0.0.1:8080 у браузері відкриє сайт, що працює на самому сервері. Або порт 18090 → 127.0.0.1:22, і тоді «ssh -p 18090 користувач@127.0.0.1» потрапить на SSH сервера через тунель.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="596" />
+        <location filename="../qml/pages/HostEditor.qml" line="597" />
         <source>Example: port 9000 on the server, goes to 127.0.0.1:3000 — programs on the server can then reach a service running on your PC at 127.0.0.1:9000.</source>
         <translation>Приклад: порт 9000 на сервері веде до 127.0.0.1:3000 — програми на сервері дістануться сервісу на вашому ПК за адресою 127.0.0.1:9000.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="597" />
+        <location filename="../qml/pages/HostEditor.qml" line="598" />
         <source>Example: port 1080 — set SOCKS5 proxy 127.0.0.1:1080 in the browser and it browses from the server's IP.</source>
         <translation>Приклад: порт 1080 — вкажіть SOCKS5-проксі 127.0.0.1:1080 у браузері, і він ходитиме в інтернет з IP сервера.</translation>
     </message>
@@ -1902,72 +1989,72 @@
         <translation>Імпортувати ключ (OpenSSH, PEM, PuTTY .ppk)</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="403" />
+        <location filename="../qml/pages/HostEditor.qml" line="404" />
         <source>Key has no passphrase.</source>
         <translation>Ключ без пароля.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="404" />
+        <location filename="../qml/pages/HostEditor.qml" line="405" />
         <source>Passphrase saved in the vault — no prompt.</source>
         <translation>Пароль ключа збережено у сховищі — запиту не буде.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="405" />
+        <location filename="../qml/pages/HostEditor.qml" line="406" />
         <source>Passphrase will be asked on connect (you can save it then).</source>
         <translation>Пароль ключа буде запитано при підключенні (тоді ж його можна зберегти).</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="413" />
+        <location filename="../qml/pages/HostEditor.qml" line="414" />
         <source>ROUTE</source>
         <translation>МАРШРУТ</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="418" />
+        <location filename="../qml/pages/HostEditor.qml" line="419" />
         <source>Proxy</source>
         <translation>Проксі</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="423" />
+        <location filename="../qml/pages/HostEditor.qml" line="424" />
         <source>Default proxy (kill switch)</source>
         <translation>Проксі за замовчуванням (kill switch)</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="423" />
+        <location filename="../qml/pages/HostEditor.qml" line="424" />
         <source>Direct connection</source>
         <translation>Пряме з'єднання</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="446" />
+        <location filename="../qml/pages/HostEditor.qml" line="447" />
         <source>All traffic to this host goes through the proxy. If the proxy fails the connection fails — it never falls back to direct.</source>
         <translation>Увесь трафік до цього хоста йде через проксі. Якщо проксі не працює, з'єднання не встановлюється — переходу на пряме з'єднання не буде ніколи.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="448" />
+        <location filename="../qml/pages/HostEditor.qml" line="449" />
         <source>Kill switch is on: the default proxy will be used.</source>
         <translation>Kill switch увімкнений: буде використано проксі за замовчуванням.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="449" />
+        <location filename="../qml/pages/HostEditor.qml" line="450" />
         <source>Kill switch is on and no default proxy is set: connecting will be blocked.</source>
         <translation>Kill switch увімкнений, а проксі за замовчуванням не задано: підключення буде заблоковано.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="450" />
+        <location filename="../qml/pages/HostEditor.qml" line="451" />
         <source>Connects directly from your IP.</source>
         <translation>Підключення напряму з вашого IP.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="457" />
+        <location filename="../qml/pages/HostEditor.qml" line="458" />
         <source>Jump host (ProxyJump)</source>
         <translation>Jump-хост (ProxyJump)</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="462" />
+        <location filename="../qml/pages/HostEditor.qml" line="463" />
         <source>None — connect to the host itself</source>
         <translation>Немає — підключатися напряму до хоста</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="474" />
+        <location filename="../qml/pages/HostEditor.qml" line="475" />
         <source>Route: proxy (if any) → jump host → this host. The jump host uses its own saved password/key; connect to it directly once to trust its key.</source>
         <translation>Маршрут: проксі (якщо є) → jump-хост → цей хост. Jump-хост використовує власний збережений пароль/ключ; один раз підключіться до нього напряму, щоб довіритися його ключу.</translation>
     </message>
@@ -1984,7 +2071,7 @@
         <translation>L: порт на цьому ПК веде до host:port через сервер. R: порт на сервері веде до host:port з цього ПК. D: SOCKS5-проксі на цьому ПК з виходом із сервера.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="622" />
+        <location filename="../qml/pages/HostEditor.qml" line="623" />
         <source>ADVANCED SECURITY</source>
         <translation>РОЗШИРЕНИЙ ЗАХИСТ</translation>
     </message>
@@ -2023,7 +2110,7 @@
         <translation>Неправильний код. Перевірте, чи правильний час на телефоні.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="634" />
+        <location filename="../qml/pages/HostEditor.qml" line="635" />
         <source>Ask for the master password to connect</source>
         <translation>Запитувати майстер-пароль для підключення</translation>
     </message>
@@ -2032,72 +2119,72 @@
         <translation>Навіть коли сховище розблоковане. Добре для продакшн-серверів.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="647" />
+        <location filename="../qml/pages/HostEditor.qml" line="648" />
         <source>Always ask the key passphrase</source>
         <translation>Завжди запитувати пароль ключа</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="649" />
+        <location filename="../qml/pages/HostEditor.qml" line="650" />
         <source>Ignore a passphrase saved in the vault for this host.</source>
         <translation>Ігнорувати збережений у сховищі пароль ключа для цього хоста.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="660" />
+        <location filename="../qml/pages/HostEditor.qml" line="661" />
         <source>Use keys from the SSH agent</source>
         <translation>Ключі з SSH-агента</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="662" />
+        <location filename="../qml/pages/HostEditor.qml" line="663" />
         <source>Found: %1.</source>
         <translation>Знайдено: %1.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="663" />
+        <location filename="../qml/pages/HostEditor.qml" line="664" />
         <source>No agent is running right now.</source>
         <translation>Зараз агент не запущений.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="664" />
+        <location filename="../qml/pages/HostEditor.qml" line="665" />
         <source>Pageant, the Windows OpenSSH agent, ssh-agent, KeePassXC, a YubiKey… are tried before the key above.</source>
         <translation>Pageant, агент OpenSSH у Windows, ssh-agent, KeePassXC, YubiKey… пробуються перед ключем вище.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="675" />
+        <location filename="../qml/pages/HostEditor.qml" line="676" />
         <source>Agent forwarding (ssh -A)</source>
         <translation>Переадресація агента (ssh -A)</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="677" />
+        <location filename="../qml/pages/HostEditor.qml" line="678" />
         <source>From this server you can go further (git pull, ssh to the next server) with your keys, which never leave this computer. Only for servers you trust: while you are connected, root there can use your agent.</source>
         <translation>З цього сервера можна йти далі (git pull, ssh на наступний сервер) з вашими ключами, які не покидають цей комп'ютер. Лише для довірених серверів: поки ви підключені, root там може користуватися вашим агентом.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="687" />
+        <location filename="../qml/pages/HostEditor.qml" line="688" />
         <source>Remember commands for this host</source>
         <translation>Запам'ятовувати команди для цього хоста</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="689" />
+        <location filename="../qml/pages/HostEditor.qml" line="690" />
         <source>Command history (Ctrl+Shift+H), kept encrypted in the vault. Commands typed in database shells (mysql&gt;, psql) and commands that look like they contain a password or token are never remembered. Turn off for servers where you type secrets.</source>
         <translation>Історія команд (Ctrl+Shift+H), зберігається зашифрованою у сховищі. Команди в оболонках баз даних (mysql&gt;, psql) і команди, схожі на такі, що містять пароль чи токен, не запам'ятовуються ніколи. Вимкніть для серверів, де ви набираєте секрети.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="697" />
+        <location filename="../qml/pages/HostEditor.qml" line="698" />
         <source>NOTES</source>
         <translation>НОТАТКИ</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="718" />
+        <location filename="../qml/pages/HostEditor.qml" line="719" />
         <source>e.g. what runs here, who to call, where the backups are, links to docs…</source>
         <translation>напр. що тут працює, кому дзвонити, де бекапи, посилання на документацію…</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="728" />
+        <location filename="../qml/pages/HostEditor.qml" line="729" />
         <source>Stored encrypted in the vault, like passwords. In an open tab: the notes button in the toolbar.</source>
         <translation>Зберігаються зашифрованими у сховищі, як паролі. У відкритій вкладці — кнопка нотаток на панелі.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="733" />
+        <location filename="../qml/pages/HostEditor.qml" line="734" />
         <source>APPEARANCE</source>
         <translation>ВИГЛЯД</translation>
     </message>
@@ -2106,17 +2193,17 @@
         <translation>Колір (підкреслення вкладки й аватар; A — автоматично за назвою)</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="824" />
+        <location filename="../qml/pages/HostEditor.qml" line="825" />
         <source>Any colour…</source>
         <translation>Будь-який колір…</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="830" />
+        <location filename="../qml/pages/HostEditor.qml" line="831" />
         <source>Host colour</source>
         <translation>Колір хоста</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="777" />
+        <location filename="../qml/pages/HostEditor.qml" line="778" />
         <source>Colour</source>
         <translation>Колір</translation>
     </message>
@@ -2136,7 +2223,7 @@
         <translation>Вимкнути</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="834" />
+        <location filename="../qml/pages/HostEditor.qml" line="835" />
         <source>Terminal theme</source>
         <translation>Тема терміналу</translation>
     </message>
@@ -2146,52 +2233,52 @@
     </message>
     <message>
         <location filename="../qml/pages/HostEditor.qml" line="216" />
-        <location filename="../qml/pages/HostEditor.qml" line="916" />
+        <location filename="../qml/pages/HostEditor.qml" line="917" />
         <source>Delete</source>
         <translation>Видалити</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="608" />
+        <location filename="../qml/pages/HostEditor.qml" line="609" />
         <source>Press "Add tunnel" (or Save — it is added for you).</source>
         <translation>Натисніть «Додати тунель» (або «Зберегти» — його буде додано автоматично).</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="617" />
+        <location filename="../qml/pages/HostEditor.qml" line="618" />
         <source>"auto" — opens together with the connection. "manual" — stays closed; during the session press the Tunnels button in the tab and Start / Stop it whenever you need.</source>
         <translation>«авто» — відкривається разом із підключенням. «вручну» — закритий, поки ви його не запустите: під час сесії натисніть у вкладці кнопку «Тунелі» і «Запустити» / «Зупинити», коли потрібно.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="636" />
+        <location filename="../qml/pages/HostEditor.qml" line="637" />
         <source>Even when the vault is unlocked. The password and the key of this host stay encrypted with your master password and are decrypted only for the moment of connecting. A key used by such a host is protected for every host that uses it. Good for production servers.</source>
         <translation>Навіть коли сховище розблоковане. Пароль і ключ цього хоста лишаються зашифрованими вашим майстер-паролем і розшифровуються лише на момент підключення. Ключ, яким користується такий хост, захищений для всіх хостів, що ним користуються. Добре для продакшн-серверів.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="773" />
+        <location filename="../qml/pages/HostEditor.qml" line="774" />
         <source>preview</source>
         <translation>попередній перегляд</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="824" />
+        <location filename="../qml/pages/HostEditor.qml" line="825" />
         <source>Automatic: picked from the name</source>
         <translation>Автоматично: за назвою</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="850" />
+        <location filename="../qml/pages/HostEditor.qml" line="851" />
         <source>Default</source>
         <translation>За замовчуванням</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="913" />
+        <location filename="../qml/pages/HostEditor.qml" line="914" />
         <source>Cancel</source>
         <translation>Скасувати</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="912" />
+        <location filename="../qml/pages/HostEditor.qml" line="913" />
         <source>Save</source>
         <translation>Зберегти</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HostEditor.qml" line="909" />
+        <location filename="../qml/pages/HostEditor.qml" line="910" />
         <source>Save &amp; connect</source>
         <translation>Зберегти й підключитися</translation>
     </message>
@@ -2845,13 +2932,13 @@
     </message>
     <message>
         <location filename="../qml/pages/KeychainPage.qml" line="39" />
-        <location filename="../qml/pages/KeychainPage.qml" line="225" />
+        <location filename="../qml/pages/KeychainPage.qml" line="244" />
         <source>Import</source>
         <translation>Імпорт</translation>
     </message>
     <message>
         <location filename="../qml/pages/KeychainPage.qml" line="40" />
-        <location filename="../qml/pages/KeychainPage.qml" line="226" />
+        <location filename="../qml/pages/KeychainPage.qml" line="245" />
         <source>Generate key</source>
         <translation>Створити ключ</translation>
     </message>
@@ -2904,27 +2991,27 @@
         <translation>Замкнено вашим ключем OpenPGP %1: кожне підключення спершу питає його PIN (Kleopatra / GnuPG).</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="167" />
+        <location filename="../qml/pages/KeychainPage.qml" line="185" />
         <source>Copy public key</source>
         <translation>Копіювати публічний ключ</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="168" />
+        <location filename="../qml/pages/KeychainPage.qml" line="186" />
         <source>Public key copied</source>
         <translation>Публічний ключ скопійовано</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="171" />
+        <location filename="../qml/pages/KeychainPage.qml" line="189" />
         <source>Save .pub</source>
         <translation>Зберегти .pub</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="221" />
+        <location filename="../qml/pages/KeychainPage.qml" line="240" />
         <source>No keys yet</source>
         <translation>Ключів поки немає</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="222" />
+        <location filename="../qml/pages/KeychainPage.qml" line="241" />
         <source>Generate an Ed25519 key protected by a passphrase, or import an existing one.</source>
         <translation>Створіть ключ Ed25519 з паролем або імпортуйте наявний.</translation>
     </message>
@@ -2946,7 +3033,9 @@
     </message>
     <message>
         <location filename="../qml/pages/KeychainPage.qml" line="147" />
-        <location filename="../qml/pages/KeychainPage.qml" line="363" />
+        <location filename="../qml/pages/KeychainPage.qml" line="393" />
+        <location filename="../qml/pages/KeychainPage.qml" line="576" />
+        <location filename="../qml/pages/KeychainPage.qml" line="624" />
         <source>Master password</source>
         <translation>Майстер-пароль</translation>
     </message>
@@ -2956,232 +3045,363 @@
         <translation>Ним користується хост, що питає майстер-пароль: ключ лишається зашифрованим ним і відкривається лише для підключення. Кожен хост, що користується цим ключем, питає майстер-пароль.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="241" />
+        <location filename="../qml/pages/KeychainPage.qml" line="164" />
+        <source>PGP</source>
+        <translation>PGP</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/KeychainPage.qml" line="169" />
+        <source>Also encrypted with the PGP key %1 (%2). On connect GnuPG asks for that key's passphrase or the YubiKey PIN in its own window.</source>
+        <translation>Також зашифровано PGP-ключем %1 (%2). Під час підключення GnuPG у власному вікні запитає пароль цього ключа або PIN YubiKey.</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/KeychainPage.qml" line="261" />
         <source>Save public key (SSH2 format)…</source>
         <translation>Зберегти публічний ключ (SSH2)…</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="250" />
+        <location filename="../qml/pages/KeychainPage.qml" line="270" />
         <source>Install on servers…</source>
         <translation>На сервери…</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="256" />
+        <location filename="../qml/pages/KeychainPage.qml" line="276" />
         <source>Save private key…</source>
         <translation>Зберегти приватний ключ…</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="266" />
+        <location filename="../qml/pages/KeychainPage.qml" line="286" />
         <source>Change or remove the key passphrase…</source>
         <translation>Змінити або прибрати пароль ключа…</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="266" />
+        <location filename="../qml/pages/KeychainPage.qml" line="286" />
         <source>Add a passphrase to the key…</source>
         <translation>Додати пароль до ключа…</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="271" />
+        <location filename="../qml/pages/KeychainPage.qml" line="292" />
+        <source>Remove the PGP layer…</source>
+        <translation>Прибрати шар PGP…</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/KeychainPage.qml" line="292" />
+        <source>Encrypt with PGP (GnuPG / YubiKey)…</source>
+        <translation>Зашифрувати через PGP (GnuPG / YubiKey)…</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/KeychainPage.qml" line="298" />
         <source>Change saved passphrase…</source>
         <translation>Змінити збережений пароль…</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="271" />
+        <location filename="../qml/pages/KeychainPage.qml" line="298" />
         <source>Save passphrase in vault…</source>
         <translation>Зберегти пароль у сховищі…</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="276" />
+        <location filename="../qml/pages/KeychainPage.qml" line="303" />
         <source>Forget saved passphrase</source>
         <translation>Забути збережений пароль</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="279" />
+        <location filename="../qml/pages/KeychainPage.qml" line="306" />
         <source>Rename…</source>
         <translation>Перейменувати…</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="281" />
-        <location filename="../qml/pages/KeychainPage.qml" line="415" />
+        <location filename="../qml/pages/KeychainPage.qml" line="308" />
+        <location filename="../qml/pages/KeychainPage.qml" line="669" />
         <source>Delete</source>
         <translation>Видалити</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="289" />
+        <location filename="../qml/pages/KeychainPage.qml" line="316" />
         <source>Save private key</source>
         <translation>Зберегти приватний ключ</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="289" />
+        <location filename="../qml/pages/KeychainPage.qml" line="316" />
         <source>Save public key</source>
         <translation>Зберегти публічний ключ</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="290" />
+        <location filename="../qml/pages/KeychainPage.qml" line="317" />
         <source>Private key (*)</source>
         <translation>Приватний ключ (*)</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="290" />
+        <location filename="../qml/pages/KeychainPage.qml" line="317" />
         <source>Public key (*.pub)</source>
         <translation>Публічний ключ (*.pub)</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="290" />
+        <location filename="../qml/pages/KeychainPage.qml" line="317" />
         <source>All files (*)</source>
         <translation>Усі файли (*)</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="297" />
+        <location filename="../qml/pages/KeychainPage.qml" line="324" />
         <source>Export a protected key</source>
         <translation>Експорт захищеного ключа</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="298" />
+        <location filename="../qml/pages/KeychainPage.qml" line="325" />
         <source>This key belongs to a host that asks for the master password, so it is kept encrypted with it. Enter the master password to export it.</source>
         <translation>Цей ключ належить хосту, що питає майстер-пароль, тому зберігається зашифрованим ним. Введіть майстер-пароль, щоб експортувати його.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="299" />
+        <location filename="../qml/pages/KeychainPage.qml" line="326" />
         <source>Export</source>
         <translation>Експортувати</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="300" />
-        <location filename="../qml/pages/KeychainPage.qml" line="303" />
+        <location filename="../qml/pages/KeychainPage.qml" line="328" />
+        <location filename="../qml/pages/KeychainPage.qml" line="333" />
+        <location filename="../qml/pages/KeychainPage.qml" line="434" />
         <source>Saved</source>
         <translation>Збережено</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="315" />
+        <location filename="../qml/pages/KeychainPage.qml" line="345" />
         <source>Save key passphrase</source>
         <translation>Зберегти пароль ключа</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="316" />
+        <location filename="../qml/pages/KeychainPage.qml" line="346" />
         <source>Stored encrypted in the vault so you are not asked on every connection.</source>
         <translation>Зберігається зашифрованим у сховищі, щоб не вводити його при кожному підключенні.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="318" />
+        <location filename="../qml/pages/KeychainPage.qml" line="348" />
         <source>Passphrase</source>
         <translation>Пароль ключа</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="323" />
-        <location filename="../qml/pages/KeychainPage.qml" line="371" />
-        <location filename="../qml/pages/KeychainPage.qml" line="400" />
-        <location filename="../qml/pages/KeychainPage.qml" line="414" />
+        <location filename="../qml/pages/KeychainPage.qml" line="353" />
+        <location filename="../qml/pages/KeychainPage.qml" line="401" />
+        <location filename="../qml/pages/KeychainPage.qml" line="454" />
+        <location filename="../qml/pages/KeychainPage.qml" line="588" />
+        <location filename="../qml/pages/KeychainPage.qml" line="630" />
+        <location filename="../qml/pages/KeychainPage.qml" line="654" />
+        <location filename="../qml/pages/KeychainPage.qml" line="668" />
         <source>Cancel</source>
         <translation>Скасувати</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="326" />
+        <location filename="../qml/pages/KeychainPage.qml" line="356" />
         <source>Verify &amp; save</source>
         <translation>Перевірити й зберегти</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="343" />
+        <location filename="../qml/pages/KeychainPage.qml" line="373" />
         <source>Key passphrase</source>
         <translation>Пароль ключа</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="343" />
+        <location filename="../qml/pages/KeychainPage.qml" line="373" />
         <source>Add a passphrase to the key</source>
         <translation>Додати пароль до ключа</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="344" />
+        <location filename="../qml/pages/KeychainPage.qml" line="374" />
         <source>Change the passphrase of "%1", or leave the new one empty to remove it.</source>
         <translation>Змініть пароль ключа «%1» або залиште новий порожнім, щоб прибрати його.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="345" />
+        <location filename="../qml/pages/KeychainPage.qml" line="375" />
         <source>"%1" has no passphrase. With one, a copy of the key file is useless without it.</source>
         <translation>Ключ «%1» без пароля. З паролем копія файлу ключа без нього нічого не дасть.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="355" />
+        <location filename="../qml/pages/KeychainPage.qml" line="385" />
         <source>Current passphrase</source>
         <translation>Поточний пароль ключа</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="356" />
+        <location filename="../qml/pages/KeychainPage.qml" line="386" />
         <source>New passphrase</source>
         <translation>Новий пароль ключа</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="357" />
+        <location filename="../qml/pages/KeychainPage.qml" line="387" />
         <source>Empty = no passphrase</source>
         <translation>Порожньо = без пароля</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="359" />
+        <location filename="../qml/pages/KeychainPage.qml" line="389" />
         <source>Repeat the new passphrase</source>
         <translation>Повторіть новий пароль ключа</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="361" />
+        <location filename="../qml/pages/KeychainPage.qml" line="391" />
         <source>Save it in the vault (not asked on every connection)</source>
         <translation>Зберегти у сховищі (не питати при кожному підключенні)</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="363" />
+        <location filename="../qml/pages/KeychainPage.qml" line="393" />
+        <location filename="../qml/pages/KeychainPage.qml" line="576" />
+        <location filename="../qml/pages/KeychainPage.qml" line="624" />
         <source>This key is protected by the master password.</source>
         <translation>Цей ключ захищено майстер-паролем.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="366" />
+        <location filename="../qml/pages/KeychainPage.qml" line="396" />
         <source>The key itself stays the same, so nothing changes on the servers. Copies saved earlier (exported files) keep their old passphrase.</source>
         <translation>Сам ключ не змінюється, тож на серверах нічого міняти не треба. Копії, збережені раніше (експортовані файли), лишаються зі старим паролем.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="374" />
+        <location filename="../qml/pages/KeychainPage.qml" line="404" />
         <source>Remove passphrase</source>
         <translation>Прибрати пароль</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="374" />
+        <location filename="../qml/pages/KeychainPage.qml" line="404" />
         <source>Save</source>
         <translation>Зберегти</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="382" />
+        <location filename="../qml/pages/KeychainPage.qml" line="412" />
         <source>Passphrase removed</source>
         <translation>Пароль ключа прибрано</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="382" />
+        <location filename="../qml/pages/KeychainPage.qml" line="412" />
         <source>Passphrase changed</source>
         <translation>Пароль ключа змінено</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="382" />
+        <location filename="../qml/pages/KeychainPage.qml" line="412" />
         <source>Passphrase added</source>
         <translation>Пароль ключа додано</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="395" />
+        <location filename="../qml/pages/KeychainPage.qml" line="432" />
+        <source>Key encrypted with PGP</source>
+        <translation>Ключ зашифровано через PGP</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/KeychainPage.qml" line="433" />
+        <source>PGP layer removed</source>
+        <translation>Шар PGP прибрано</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/KeychainPage.qml" line="434" />
+        <source>Done</source>
+        <translation>Готово</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/KeychainPage.qml" line="448" />
+        <source>Waiting for GnuPG</source>
+        <translation>Очікування GnuPG</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/KeychainPage.qml" line="449" />
+        <source>Enter the passphrase of your PGP key, or the PIN of your YubiKey / smart card, in the GnuPG window (it may open behind this one). Touch the YubiKey if it blinks.</source>
+        <translation>Введіть пароль вашого PGP-ключа або PIN YubiKey / смарт-картки у вікні GnuPG (воно може відкритися позаду цього). Якщо YubiKey блимає, торкніться його.</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/KeychainPage.qml" line="459" />
+        <source>Did not work</source>
+        <translation>Не вийшло</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/KeychainPage.qml" line="465" />
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/KeychainPage.qml" line="479" />
+        <source>Encrypt "%1" with PGP</source>
+        <translation>Зашифрувати «%1» через PGP</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/KeychainPage.qml" line="480" />
+        <source>An extra lock that does not live in ShellWarden: the key is encrypted to your PGP key in GnuPG (Gpg4win / Kleopatra on Windows). To connect, GnuPG asks for that PGP key's passphrase, or for the PIN and a touch of the YubiKey that holds it. Even with the vault and the master password, nobody can use this SSH key without it.</source>
+        <translation>Додатковий замок, який не живе в ShellWarden: ключ шифрується вашим PGP-ключем у GnuPG (на Windows — Gpg4win / Kleopatra). Щоб підключитися, GnuPG запитає пароль цього PGP-ключа або PIN і дотик до YubiKey, на якому він лежить. Навіть маючи сховище й майстер-пароль, без нього ніхто не скористається цим SSH-ключем.</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/KeychainPage.qml" line="503" />
+        <source>Windows: install Gpg4win (gpg4win.org), create or import your PGP key in Kleopatra (or move it to a YubiKey), then come back here.</source>
+        <translation>Windows: встановіть Gpg4win (gpg4win.org), створіть або імпортуйте PGP-ключ у Kleopatra (або перенесіть його на YubiKey), потім поверніться сюди.</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/KeychainPage.qml" line="516" />
+        <source>GnuPG has no PGP key that can encrypt. Create one in Kleopatra (File → New OpenPGP Key Pair) or with gpg --full-generate-key, or set up your YubiKey, then press Refresh.</source>
+        <translation>У GnuPG немає PGP-ключа, яким можна шифрувати. Створіть його в Kleopatra (Файл → Нова пара ключів OpenPGP) або командою gpg --full-generate-key, чи налаштуйте YubiKey, потім натисніть «Оновити».</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/KeychainPage.qml" line="554" />
+        <source>YubiKey / card</source>
+        <translation>YubiKey / картка</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/KeychainPage.qml" line="559" />
+        <source>only the public key here</source>
+        <translation>тут лише публічний ключ</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/KeychainPage.qml" line="569" />
+        <source>until %1</source>
+        <translation>до %1</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/KeychainPage.qml" line="581" />
+        <source>GnuPG asks for the PGP passphrase / PIN once now: the key is changed only after this test works. Keep a backup of the PGP key (or a second YubiKey): without it this SSH key cannot be used any more. The key's own passphrase stays as it is. Vault backups made before today still hold the key without the PGP layer.</source>
+        <translation>Зараз GnuPG один раз запитає пароль PGP / PIN: ключ зміниться, лише якщо ця перевірка пройде. Тримайте резервну копію PGP-ключа (або другий YubiKey): без нього цим SSH-ключем більше не скористатися. Власний пароль ключа лишається як є. Резервні копії сховища, зроблені раніше, ще містять ключ без шару PGP.</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/KeychainPage.qml" line="586" />
+        <source>Refresh</source>
+        <translation>Оновити</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/KeychainPage.qml" line="591" />
+        <source>Encrypt and test</source>
+        <translation>Зашифрувати й перевірити</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/KeychainPage.qml" line="610" />
+        <source>Remove the PGP layer of "%1"?</source>
+        <translation>Прибрати шар PGP з «%1»?</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/KeychainPage.qml" line="611" />
+        <source>GnuPG opens the key once more (PGP passphrase / YubiKey PIN); afterwards the key is kept only in the vault, as before (with its own passphrase, if it has one).</source>
+        <translation>GnuPG ще раз відкриє ключ (пароль PGP / PIN YubiKey); після цього ключ зберігатиметься лише у сховищі, як раніше (зі своїм паролем, якщо він є).</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/KeychainPage.qml" line="621" />
+        <source>PGP key: %1</source>
+        <translation>PGP-ключ: %1</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/KeychainPage.qml" line="633" />
+        <source>Remove PGP layer</source>
+        <translation>Прибрати шар PGP</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/KeychainPage.qml" line="649" />
         <source>Rename key</source>
         <translation>Перейменувати ключ</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="396" />
+        <location filename="../qml/pages/KeychainPage.qml" line="650" />
         <source>Name</source>
         <translation>Назва</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="401" />
+        <location filename="../qml/pages/KeychainPage.qml" line="655" />
         <source>Rename</source>
         <translation>Перейменувати</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="409" />
+        <location filename="../qml/pages/KeychainPage.qml" line="663" />
         <source>Delete "%1"?</source>
         <translation>Видалити «%1»?</translation>
     </message>
     <message>
-        <location filename="../qml/pages/KeychainPage.qml" line="410" />
+        <location filename="../qml/pages/KeychainPage.qml" line="664" />
         <source>The private key is removed from the vault. Export it first if you still need it. Hosts using it will fall back to password login.</source>
         <translation>Приватний ключ буде видалено зі сховища. Експортуйте його, якщо він ще потрібен. Хости, що ним користуються, перейдуть на вхід за паролем.</translation>
     </message>
@@ -3222,6 +3442,7 @@
         <translation>Секретного ключа OpenPGP не знайдено. Створіть його в Kleopatra (Файл → Нова пара ключів OpenPGP) або вставте смарт-картку й відкрийте вікно знову.</translation>
     </message>
     <message>
+        <location filename="../qml/pages/KeychainPage.qml" line="549" />
         <source>(no name)</source>
         <translation>(без імені)</translation>
     </message>
@@ -6077,7 +6298,7 @@ libssh · libvterm · libsodium · Qt
         <translation>Завантажити до…</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="172" />
+        <location filename="../qml/pages/SftpPanel.qml" line="214" />
         <source>Files</source>
         <translation>Файли</translation>
     </message>
@@ -6086,18 +6307,18 @@ libssh · libvterm · libsodium · Qt
         <translation>Вивантажити</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="197" />
-        <location filename="../qml/pages/SftpPanel.qml" line="507" />
+        <location filename="../qml/pages/SftpPanel.qml" line="239" />
+        <location filename="../qml/pages/SftpPanel.qml" line="567" />
         <source>New folder</source>
         <translation>Нова тека</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="227" />
+        <location filename="../qml/pages/SftpPanel.qml" line="269" />
         <source>Type a path; Tab completes folder and file names, Enter opens.</source>
         <translation>Введіть шлях; Tab доповнює назви тек і файлів, Enter відкриває.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="345" />
+        <location filename="../qml/pages/SftpPanel.qml" line="405" />
         <source>Empty folder</source>
         <translation>Порожня тека</translation>
     </message>
@@ -6106,17 +6327,17 @@ libssh · libvterm · libsodium · Qt
         <translation>Відпустіть, щоб вивантажити в %1</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="144" />
+        <location filename="../qml/pages/SftpPanel.qml" line="186" />
         <source>Send to the server — choose files</source>
         <translation>Надіслати на сервер — виберіть файли</translation>
     </message>
     <message numerus="yes">
-        <location filename="../qml/pages/SftpPanel.qml" line="154" />
+        <location filename="../qml/pages/SftpPanel.qml" line="196" />
         <source>Save %n files to this PC — choose a folder</source>
         <translation><numerusform>Зберегти %n файл на цей комп'ютер — виберіть папку</numerusform><numerusform>Зберегти %n файли на цей комп'ютер — виберіть папку</numerusform><numerusform>Зберегти %n файлів на цей комп'ютер — виберіть папку</numerusform></translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="155" />
+        <location filename="../qml/pages/SftpPanel.qml" line="197" />
         <source>Save to this PC — choose a folder</source>
         <translation>Зберегти на цей ПК — виберіть папку</translation>
     </message>
@@ -6149,7 +6370,7 @@ libssh · libvterm · libsodium · Qt
         <translation>Вибрати файли на цьому ПК і надіслати на сервер, у %1</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="175" />
+        <location filename="../qml/pages/SftpPanel.qml" line="217" />
         <source>Transfer ▾</source>
         <translation>Передати ▾</translation>
     </message>
@@ -6158,12 +6379,12 @@ libssh · libvterm · libsodium · Qt
         <translation>Надіслати файли на сервер або зберегти файл із сервера на цей ПК</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="184" />
+        <location filename="../qml/pages/SftpPanel.qml" line="226" />
         <source>To the server: choose files on this PC…</source>
         <translation>На сервер: вибрати файли на цьому ПК…</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="190" />
+        <location filename="../qml/pages/SftpPanel.qml" line="232" />
         <source>To this PC: save "%1"…</source>
         <translation>На цей ПК: зберегти «%1»…</translation>
     </message>
@@ -6184,82 +6405,92 @@ libssh · libvterm · libsodium · Qt
         <translation>Сервер</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="178" />
+        <location filename="../qml/pages/SftpPanel.qml" line="220" />
         <source>Send files to the server or save files from the server to this PC</source>
         <translation>Надіслати файли на сервер або зберегти файли з сервера на цей комп'ютер</translation>
     </message>
     <message numerus="yes">
-        <location filename="../qml/pages/SftpPanel.qml" line="191" />
+        <location filename="../qml/pages/SftpPanel.qml" line="233" />
         <source>To this PC: save %n selected files…</source>
         <translation><numerusform>На цей комп'ютер: зберегти %n вибраний файл…</numerusform><numerusform>На цей комп'ютер: зберегти %n вибрані файли…</numerusform><numerusform>На цей комп'ютер: зберегти %n вибраних файлів…</numerusform></translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="192" />
+        <location filename="../qml/pages/SftpPanel.qml" line="234" />
         <source>To this PC: select files on the server first</source>
         <translation>На цей комп'ютер: спершу виберіть файли на сервері</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="371" />
+        <location filename="../qml/pages/SftpPanel.qml" line="281" />
+        <source>Following the terminal: this panel goes to the folder the shell is in (cd). Click to stop.</source>
+        <translation>Слідує за терміналом: панель переходить у папку, де зараз оболонка (cd). Натисніть, щоб вимкнути.</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/SftpPanel.qml" line="282" />
+        <source>Not following the terminal. Click to go to the shell's folder and follow it.</source>
+        <translation>Не слідує за терміналом. Натисніть, щоб перейти в папку оболонки й слідувати за нею.</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/SftpPanel.qml" line="431" />
         <source>Drop to send to the server, into %1</source>
         <translation>Відпустіть, щоб надіслати на сервер у %1</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="402" />
+        <location filename="../qml/pages/SftpPanel.qml" line="462" />
         <source>Folder</source>
         <translation>Тека</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="402" />
+        <location filename="../qml/pages/SftpPanel.qml" line="462" />
         <source>%1 (%2 bytes)</source>
         <translation>%1 (%2 байт)</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="404" />
+        <location filename="../qml/pages/SftpPanel.qml" line="464" />
         <source>owner %1</source>
         <translation>власник %1</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="406" />
+        <location filename="../qml/pages/SftpPanel.qml" line="466" />
         <source>symbolic link</source>
         <translation>символьне посилання</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="429" />
+        <location filename="../qml/pages/SftpPanel.qml" line="489" />
         <source>Transfers</source>
         <translation>Передавання</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="430" />
+        <location filename="../qml/pages/SftpPanel.qml" line="490" />
         <source>Clear finished</source>
         <translation>Прибрати завершені</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="446" />
+        <location filename="../qml/pages/SftpPanel.qml" line="506" />
         <source>done</source>
         <translation>готово</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="446" />
+        <location filename="../qml/pages/SftpPanel.qml" line="506" />
         <source>cancelled</source>
         <translation>скасовано</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="446" />
+        <location filename="../qml/pages/SftpPanel.qml" line="506" />
         <source>failed</source>
         <translation>помилка</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="485" />
+        <location filename="../qml/pages/SftpPanel.qml" line="545" />
         <source>Edit here</source>
         <translation>Редагувати тут</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="489" />
+        <location filename="../qml/pages/SftpPanel.qml" line="549" />
         <source>Open</source>
         <translation>Відкрити</translation>
     </message>
     <message numerus="yes">
-        <location filename="../qml/pages/SftpPanel.qml" line="490" />
+        <location filename="../qml/pages/SftpPanel.qml" line="550" />
         <source>Save %n selected files to this PC…</source>
         <translation><numerusform>Зберегти %n вибраний файл на цей комп'ютер…</numerusform><numerusform>Зберегти %n вибрані файли на цей комп'ютер…</numerusform><numerusform>Зберегти %n вибраних файлів на цей комп'ютер…</numerusform></translation>
     </message>
@@ -6268,7 +6499,7 @@ libssh · libvterm · libsodium · Qt
         <translation>Зберегти на цей ПК</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="491" />
+        <location filename="../qml/pages/SftpPanel.qml" line="551" />
         <source>Save to this PC…</source>
         <translation>Зберегти на цей ПК…</translation>
     </message>
@@ -6277,54 +6508,54 @@ libssh · libvterm · libsodium · Qt
         <translation>Завантажити…</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="498" />
+        <location filename="../qml/pages/SftpPanel.qml" line="558" />
         <source>Copy path</source>
         <translation>Копіювати шлях</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="499" />
+        <location filename="../qml/pages/SftpPanel.qml" line="559" />
         <source>Rename…</source>
         <translation>Перейменувати…</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="501" />
-        <location filename="../qml/pages/SftpPanel.qml" line="536" />
+        <location filename="../qml/pages/SftpPanel.qml" line="561" />
+        <location filename="../qml/pages/SftpPanel.qml" line="596" />
         <source>Delete</source>
         <translation>Видалити</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="507" />
+        <location filename="../qml/pages/SftpPanel.qml" line="567" />
         <source>Rename</source>
         <translation>Перейменувати</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="509" />
+        <location filename="../qml/pages/SftpPanel.qml" line="569" />
         <source>Name</source>
         <translation>Назва</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="513" />
-        <location filename="../qml/pages/SftpPanel.qml" line="534" />
+        <location filename="../qml/pages/SftpPanel.qml" line="573" />
+        <location filename="../qml/pages/SftpPanel.qml" line="594" />
         <source>Cancel</source>
         <translation>Скасувати</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="516" />
+        <location filename="../qml/pages/SftpPanel.qml" line="576" />
         <source>OK</source>
         <translation>OK</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="529" />
+        <location filename="../qml/pages/SftpPanel.qml" line="589" />
         <source>Delete "%1" on the server?</source>
         <translation>Видалити «%1» на сервері?</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="530" />
+        <location filename="../qml/pages/SftpPanel.qml" line="590" />
         <source>Only empty folders can be deleted.</source>
         <translation>Видаляти можна лише порожні теки.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SftpPanel.qml" line="530" />
+        <location filename="../qml/pages/SftpPanel.qml" line="590" />
         <source>This cannot be undone.</source>
         <translation>Це не можна скасувати.</translation>
     </message>
@@ -6461,264 +6692,300 @@ libssh · libvterm · libsodium · Qt
 <context>
     <name>SshWorker</name>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="48" />
+        <location filename="../src/core/SshWorker.cpp" line="90" />
         <source>Kill switch is on and this host has no proxy. Direct connection blocked.</source>
         <translation>Kill switch увімкнений, а в цього хоста немає проксі. Пряме з'єднання заблоковано.</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="54" />
+        <location filename="../src/core/SshWorker.cpp" line="100" />
         <source>Out of memory.</source>
         <translation>Недостатньо пам'яті.</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="85" />
+        <location filename="../src/core/SshWorker.cpp" line="131" />
         <source>Connecting to jump host %1…</source>
         <translation>Підключення до jump-хоста %1…</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="91" />
+        <location filename="../src/core/SshWorker.cpp" line="137" />
         <source>Jump host failed: %1</source>
         <translation>Помилка jump-хоста: %1</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="96" />
+        <location filename="../src/core/SshWorker.cpp" line="142" />
         <source>Jump host connected, negotiating SSH with %1…</source>
         <translation>Jump-хост підключено, узгодження SSH з %1…</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="98" />
+        <location filename="../src/core/SshWorker.cpp" line="144" />
         <source>Connecting to proxy %1:%2…</source>
         <translation>Підключення до проксі %1:%2…</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="106" />
+        <location filename="../src/core/SshWorker.cpp" line="152" />
         <source>Proxy failed: %1. Direct connection was NOT attempted.</source>
         <translation>Помилка проксі: %1. Пряме з'єднання НЕ виконувалося.</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="111" />
+        <location filename="../src/core/SshWorker.cpp" line="157" />
         <source>Proxy tunnel up, negotiating SSH…</source>
         <translation>Тунель через проксі встановлено, узгодження SSH…</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="113" />
+        <location filename="../src/core/SshWorker.cpp" line="159" />
         <source>Connecting to %1:%2…</source>
         <translation>Підключення до %1:%2…</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="117" />
+        <location filename="../src/core/SshWorker.cpp" line="163" />
         <source>Connection failed: %1</source>
         <translation>Не вдалося підключитися: %1</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="127" />
+        <location filename="../src/core/SshWorker.cpp" line="173" />
         <source>Cannot read the server host key.</source>
         <translation>Не вдалося прочитати ключ хоста сервера.</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="157" />
+        <location filename="../src/core/SshWorker.cpp" line="203" />
         <source>Host key check failed: %1</source>
         <translation>Помилка перевірки ключа хоста: %1</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="167" />
+        <location filename="../src/core/SshWorker.cpp" line="213" />
         <source>Host key not accepted. Connection closed.</source>
         <translation>Ключ хоста не прийнято. З'єднання закрито.</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="174" />
+        <location filename="../src/core/SshWorker.cpp" line="220" />
         <source>Warning: could not save the host key.</source>
         <translation>Увага: не вдалося зберегти ключ хоста.</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="191" />
+        <location filename="../src/core/SshWorker.cpp" line="237" />
         <source>Authenticating as %1…</source>
         <translation>Автентифікація як %1…</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="194" />
+        <location filename="../src/core/SshWorker.cpp" line="240" />
         <source>no authentication (the server let us in)</source>
         <translation>без автентифікації (сервер пустив сам)</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="220" />
+        <location filename="../src/core/SshWorker.cpp" line="266" />
         <source>Access denied. Password for %1@%2</source>
         <translation>Доступ заборонено. Пароль для %1@%2</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="222" />
+        <location filename="../src/core/SshWorker.cpp" line="268" />
         <source>Password for %1@%2</source>
         <translation>Пароль для %1@%2</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="241" />
+        <location filename="../src/core/SshWorker.cpp" line="287" />
         <source>No usable authentication method. Server offers: %1</source>
         <translation>Немає придатного методу автентифікації. Сервер пропонує: %1</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="248" />
+        <location filename="../src/core/SshWorker.cpp" line="294" />
         <source>No SSH agent is running on this computer; skipping it.</source>
         <translation>На цьому комп'ютері немає SSH-агента; пропускаю.</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="255" />
+        <location filename="../src/core/SshWorker.cpp" line="301" />
         <source>This libssh build cannot use an SSH agent.</source>
         <translation>Ця збірка libssh не вміє працювати з SSH-агентом.</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="259" />
+        <location filename="../src/core/SshWorker.cpp" line="305" />
         <source>Trying the keys from the SSH agent…</source>
         <translation>Пробую ключі з SSH-агента…</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="263" />
-        <location filename="../src/core/SshWorker.cpp" line="272" />
+        <location filename="../src/core/SshWorker.cpp" line="309" />
+        <location filename="../src/core/SshWorker.cpp" line="318" />
         <source>a key from the SSH agent</source>
         <translation>ключ з SSH-агента</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="274" />
+        <location filename="../src/core/SshWorker.cpp" line="320" />
         <source>Agent key accepted, the server requires another factor.</source>
         <translation>Ключ агента прийнято, сервер вимагає ще один фактор.</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="277" />
+        <location filename="../src/core/SshWorker.cpp" line="323" />
         <source>The server accepted none of the agent's keys.</source>
         <translation>Сервер не прийняв жодного ключа агента.</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="328" />
+        <location filename="../src/core/SshWorker.cpp" line="374" />
         <source>Passphrase for the private key</source>
         <translation>Пароль приватного ключа</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="340" />
+        <location filename="../src/core/SshWorker.cpp" line="386" />
         <source>Wrong passphrase. Passphrase for the private key</source>
         <translation>Неправильний пароль. Пароль приватного ключа</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="343" />
+        <location filename="../src/core/SshWorker.cpp" line="389" />
         <source>The stored private key could not be read; skipping it.</source>
         <translation>Не вдалося прочитати збережений приватний ключ; його пропущено.</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="367" />
+        <location filename="../src/core/SshWorker.cpp" line="413" />
         <source>key %1</source>
         <translation>ключ %1</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="368" />
+        <location filename="../src/core/SshWorker.cpp" line="414" />
         <source>key "%1" (%2)</source>
         <translation>ключ «%1» (%2)</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="382" />
+        <location filename="../src/core/SshWorker.cpp" line="416" />
+        <source>, opened with PGP</source>
+        <translation>, відкрито через PGP</translation>
+    </message>
+    <message>
+        <location filename="../src/core/SshWorker.cpp" line="430" />
         <source>Key accepted, the server requires another factor.</source>
         <translation>Ключ прийнято, сервер вимагає ще один фактор.</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="385" />
+        <location filename="../src/core/SshWorker.cpp" line="433" />
         <source>The server rejected the key.</source>
         <translation>Сервер відхилив ключ.</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="423" />
+        <location filename="../src/core/SshWorker.cpp" line="471" />
         <source>password</source>
         <translation>пароль</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="424" />
+        <location filename="../src/core/SshWorker.cpp" line="472" />
         <source>keyboard-interactive (password or one-time code)</source>
         <translation>keyboard-interactive (пароль або одноразовий код)</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="433" />
+        <location filename="../src/core/SshWorker.cpp" line="481" />
         <source>Partial success, the server requires another factor.</source>
         <translation>Частковий успіх, сервер вимагає ще один фактор.</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="438" />
+        <location filename="../src/core/SshWorker.cpp" line="486" />
         <source>Access denied.</source>
         <translation>Доступ заборонено.</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="462" />
+        <location filename="../src/core/SshWorker.cpp" line="510" />
         <source>Authentication cancelled.</source>
         <translation>Автентифікацію скасовано.</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="580" />
-        <location filename="../src/core/SshWorker.cpp" line="679" />
+        <location filename="../src/core/SshWorker.cpp" line="628" />
+        <location filename="../src/core/SshWorker.cpp" line="727" />
         <source>Cannot open a session channel: %1</source>
         <translation>Не вдалося відкрити канал сесії: %1</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="684" />
+        <location filename="../src/core/SshWorker.cpp" line="732" />
         <source>The server refused a terminal: %1</source>
         <translation>Сервер відмовив у терміналі: %1</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="696" />
+        <location filename="../src/core/SshWorker.cpp" line="744" />
         <source>Agent forwarding is on, but no SSH agent is running on this computer.</source>
         <translation>Переадресацію агента увімкнено, але на цьому комп'ютері немає SSH-агента.</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="698" />
+        <location filename="../src/core/SshWorker.cpp" line="746" />
         <source>The server refused agent forwarding.</source>
         <translation>Сервер відмовив у переадресації агента.</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="701" />
+        <location filename="../src/core/SshWorker.cpp" line="749" />
         <source>The server refused a shell: %1</source>
         <translation>Сервер відмовив у командній оболонці: %1</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="720" />
+        <location filename="../src/core/SshWorker.cpp" line="768" />
         <source>Connection lost (keepalive failed).</source>
         <translation>З'єднання втрачено (keepalive не пройшов).</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="727" />
+        <location filename="../src/core/SshWorker.cpp" line="775" />
         <source>Connected</source>
         <translation>Підключено</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="752" />
+        <location filename="../src/core/SshWorker.cpp" line="800" />
         <source>Connection lost: %1</source>
         <translation>З'єднання втрачено: %1</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="775" />
+        <location filename="../src/core/SshWorker.cpp" line="824" />
         <source>Session ended (exit code %1).</source>
         <translation>Сесію завершено (код виходу %1).</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="775" />
+        <location filename="../src/core/SshWorker.cpp" line="824" />
         <source>Session ended.</source>
         <translation>Сесію завершено.</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="787" />
+        <location filename="../src/core/SshWorker.cpp" line="836" />
         <source>Write failed: %1</source>
         <translation>Помилка запису: %1</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="808" />
+        <location filename="../src/core/SshWorker.cpp" line="68" />
+        <location filename="../src/core/SshWorker.cpp" line="857" />
         <source>Disconnected.</source>
         <translation>Відключено.</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="972" />
+        <location filename="../src/core/SshWorker.cpp" line="50" />
+        <source>the jump host's key</source>
+        <translation>ключ проміжного сервера</translation>
+    </message>
+    <message>
+        <location filename="../src/core/SshWorker.cpp" line="51" />
+        <source>the key</source>
+        <translation>ключ</translation>
+    </message>
+    <message>
+        <location filename="../src/core/SshWorker.cpp" line="51" />
+        <source>key "%1"</source>
+        <translation>ключ «%1»</translation>
+    </message>
+    <message>
+        <location filename="../src/core/SshWorker.cpp" line="58" />
+        <source>Decrypting %1 with PGP: enter the PGP passphrase or the card PIN (and touch the YubiKey) in the GnuPG window…</source>
+        <translation>Розшифрування %1 через PGP: введіть пароль PGP або PIN картки (і торкніться YubiKey) у вікні GnuPG…</translation>
+    </message>
+    <message>
+        <location filename="../src/core/SshWorker.cpp" line="66" />
+        <source>PGP: %1</source>
+        <translation>PGP: %1</translation>
+    </message>
+    <message>
+        <location filename="../src/core/SshWorker.cpp" line="73" />
+        <source>PGP: the decrypted text is not a private key.</source>
+        <translation>PGP: розшифрований текст — не приватний ключ.</translation>
+    </message>
+    <message>
+        <location filename="../src/core/SshWorker.cpp" line="1114" />
         <source>The monitor stopped on the server.</source>
         <translation>Монітор зупинився на сервері.</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="982" />
+        <location filename="../src/core/SshWorker.cpp" line="1124" />
         <source>Cannot open a channel.</source>
         <translation>Не вдалося відкрити канал.</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="1004" />
+        <location filename="../src/core/SshWorker.cpp" line="1146" />
         <source>No answer in %1 s.</source>
         <translation>Немає відповіді за %1 с.</translation>
     </message>
@@ -6758,7 +7025,7 @@ libssh · libvterm · libsodium · Qt
         <translation>Файл більший за 5 МБ: завантажте його.</translation>
     </message>
     <message>
-        <location filename="../src/core/SshWorker.cpp" line="904" />
+        <location filename="../src/core/SshWorker.cpp" line="954" />
         <location filename="../src/core/SshSftp.cpp" line="38" />
         <source>Not connected.</source>
         <translation>Не підключено.</translation>
@@ -7262,271 +7529,271 @@ libssh · libvterm · libsodium · Qt
 <context>
     <name>TerminalSession</name>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="184" />
+        <location filename="../src/app/TerminalSession.cpp" line="188" />
         <source>Server host key CHANGED</source>
         <translation>Ключ хоста сервера ЗМІНИВСЯ</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="186" />
+        <location filename="../src/app/TerminalSession.cpp" line="190" />
         <source>Verify the server's host key</source>
         <translation>Перевірте ключ хоста сервера</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="194" />
+        <location filename="../src/app/TerminalSession.cpp" line="198" />
         <source>Authentication rejected, asking again</source>
         <translation>Автентифікацію відхилено, запит повторно</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="205" />
-        <location filename="../src/app/TerminalSession.cpp" line="210" />
-        <location filename="../src/app/TerminalSession.cpp" line="393" />
-        <location filename="../src/app/TerminalSession.cpp" line="1029" />
-        <location filename="../src/app/TerminalSession.cpp" line="1218" />
+        <location filename="../src/app/TerminalSession.cpp" line="209" />
+        <location filename="../src/app/TerminalSession.cpp" line="216" />
+        <location filename="../src/app/TerminalSession.cpp" line="406" />
+        <location filename="../src/app/TerminalSession.cpp" line="1095" />
+        <location filename="../src/app/TerminalSession.cpp" line="1284" />
         <source>Connected</source>
         <translation>Підключено</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="211" />
+        <location filename="../src/app/TerminalSession.cpp" line="217" />
         <source>%1 · signed in with %2</source>
         <translation>%1 · вхід: %2</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="235" />
+        <location filename="../src/app/TerminalSession.cpp" line="241" />
         <source>Server sees the client as %1</source>
         <translation>Сервер бачить клієнта як %1</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="236" />
+        <location filename="../src/app/TerminalSession.cpp" line="242" />
         <source>port %1 → server %2</source>
         <translation>порт %1 → сервер %2</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="255" />
-        <location filename="../src/app/TerminalSession.cpp" line="1044" />
+        <location filename="../src/app/TerminalSession.cpp" line="268" />
+        <location filename="../src/app/TerminalSession.cpp" line="1110" />
         <source>Connection failed / lost</source>
         <translation>З'єднання не вдалося / втрачено</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="255" />
-        <location filename="../src/app/TerminalSession.cpp" line="1044" />
+        <location filename="../src/app/TerminalSession.cpp" line="268" />
+        <location filename="../src/app/TerminalSession.cpp" line="1110" />
         <source>Disconnected</source>
         <translation>Від'єднано</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="276" />
+        <location filename="../src/app/TerminalSession.cpp" line="289" />
         <source>Reconnecting (attempt %1 of %2)</source>
         <translation>Перепідключення (спроба %1 з %2)</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="317" />
+        <location filename="../src/app/TerminalSession.cpp" line="330" />
         <source>Uploaded %1</source>
         <translation>Вивантажено %1</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="317" />
+        <location filename="../src/app/TerminalSession.cpp" line="330" />
         <source>Downloaded %1</source>
         <translation>Завантажено %1</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="321" />
+        <location filename="../src/app/TerminalSession.cpp" line="334" />
         <source>Transfer failed: %1</source>
         <translation>Передавання не вдалося: %1</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="337" />
+        <location filename="../src/app/TerminalSession.cpp" line="350" />
         <source>Tunnel opened</source>
         <translation>Тунель відкрито</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="337" />
+        <location filename="../src/app/TerminalSession.cpp" line="350" />
         <source>Tunnel error</source>
         <translation>Помилка тунелю</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="341" />
+        <location filename="../src/app/TerminalSession.cpp" line="354" />
         <source>Connecting…</source>
         <translation>Підключення…</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="342" />
+        <location filename="../src/app/TerminalSession.cpp" line="355" />
         <source>Connecting to %1</source>
         <translation>Підключення до %1</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="370" />
+        <location filename="../src/app/TerminalSession.cpp" line="383" />
         <source>Serial · %1 · %2 baud</source>
         <translation>Serial · %1 · %2 бод</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="375" />
+        <location filename="../src/app/TerminalSession.cpp" line="388" />
         <source>Cannot open %1: %2</source>
         <translation>Не вдається відкрити %1: %2</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="376" />
+        <location filename="../src/app/TerminalSession.cpp" line="389" />
         <source>Serial port error</source>
         <translation>Помилка послідовного порту</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="390" />
+        <location filename="../src/app/TerminalSession.cpp" line="403" />
         <source>Serial port closed: %1</source>
         <translation>Послідовний порт закрито: %1</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="394" />
+        <location filename="../src/app/TerminalSession.cpp" line="407" />
         <source>Serial port opened</source>
         <translation>Послідовний порт відкрито</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="398" />
+        <location filename="../src/app/TerminalSession.cpp" line="411" />
         <source>This build has no serial port support.</source>
         <translation>Ця збірка не підтримує послідовні порти.</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="456" />
+        <location filename="../src/app/TerminalSession.cpp" line="470" />
         <source>Connection blocked</source>
         <translation>З'єднання заблоковано</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="470" />
+        <location filename="../src/app/TerminalSession.cpp" line="484" />
         <source>Session closed by the kill switch</source>
         <translation>Сесію закрито kill switch</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="550" />
+        <location filename="../src/app/TerminalSession.cpp" line="566" />
         <source>Host key accepted</source>
         <translation>Ключ хоста прийнято</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="550" />
-        <location filename="../src/app/TerminalSession.cpp" line="553" />
+        <location filename="../src/app/TerminalSession.cpp" line="566" />
+        <location filename="../src/app/TerminalSession.cpp" line="569" />
         <source>Host key rejected</source>
         <translation>Ключ хоста відхилено</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="552" />
+        <location filename="../src/app/TerminalSession.cpp" line="568" />
         <source>New host key trusted</source>
         <translation>Новий ключ хоста довірено</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="552" />
+        <location filename="../src/app/TerminalSession.cpp" line="568" />
         <source>Changed host key accepted</source>
         <translation>Змінений ключ хоста прийнято</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="564" />
+        <location filename="../src/app/TerminalSession.cpp" line="580" />
         <source>Authenticating…</source>
         <translation>Автентифікація…</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="629" />
+        <location filename="../src/app/TerminalSession.cpp" line="645" />
         <source>Disconnected.</source>
         <translation>Відключено.</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="632" />
+        <location filename="../src/app/TerminalSession.cpp" line="648" />
         <source>Disconnected by user</source>
         <translation>Від'єднано користувачем</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="648" />
-        <location filename="../src/app/TerminalSession.cpp" line="659" />
-        <location filename="../src/app/TerminalSession.cpp" line="671" />
+        <location filename="../src/app/TerminalSession.cpp" line="664" />
+        <location filename="../src/app/TerminalSession.cpp" line="675" />
+        <location filename="../src/app/TerminalSession.cpp" line="687" />
         <source>Not connected.</source>
         <translation>Не підключено.</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="682" />
+        <location filename="../src/app/TerminalSession.cpp" line="698" />
         <source>Created folder</source>
         <translation>Створено теку</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="690" />
+        <location filename="../src/app/TerminalSession.cpp" line="706" />
         <source>Deleted on server</source>
         <translation>Видалено на сервері</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="698" />
+        <location filename="../src/app/TerminalSession.cpp" line="714" />
         <source>Renamed</source>
         <translation>Перейменовано</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="717" />
+        <location filename="../src/app/TerminalSession.cpp" line="733" />
         <source>Download refused: unsafe file name</source>
         <translation>Завантаження відхилено: небезпечне ім'я файлу</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="848" />
+        <location filename="../src/app/TerminalSession.cpp" line="914" />
         <source>Cannot write %1: %2</source>
         <translation>Не вдається записати %1: %2</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="855" />
+        <location filename="../src/app/TerminalSession.cpp" line="921" />
         <source>Session log started</source>
         <translation>Запис сесії розпочато</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="868" />
+        <location filename="../src/app/TerminalSession.cpp" line="934" />
         <source>Session log saved</source>
         <translation>Запис сесії збережено</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="889" />
+        <location filename="../src/app/TerminalSession.cpp" line="955" />
         <source>Tunnel closed</source>
         <translation>Тунель закрито</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="990" />
+        <location filename="../src/app/TerminalSession.cpp" line="1056" />
         <source>This server does not report its load (Linux /proc is needed).</source>
         <translation>Цей сервер не показує навантаження (потрібен Linux /proc).</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="1026" />
+        <location filename="../src/app/TerminalSession.cpp" line="1092" />
         <source>Connecting to %1:%2…</source>
         <translation>Підключення до %1:%2…</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="1030" />
+        <location filename="../src/app/TerminalSession.cpp" line="1096" />
         <source>Telnet connected (not encrypted)</source>
         <translation>Telnet підключено (без шифрування)</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="1041" />
+        <location filename="../src/app/TerminalSession.cpp" line="1107" />
         <source>Session ended.</source>
         <translation>Сесію завершено.</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="1042" />
+        <location filename="../src/app/TerminalSession.cpp" line="1108" />
         <source>Connection lost: %1</source>
         <translation>З'єднання втрачено: %1</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="1042" />
+        <location filename="../src/app/TerminalSession.cpp" line="1108" />
         <source>Cannot connect: %1</source>
         <translation>Не вдалося підключитися: %1</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="1178" />
+        <location filename="../src/app/TerminalSession.cpp" line="1244" />
         <source>SSHFP: the host key matches DNS</source>
         <translation>SSHFP: ключ сервера збігається з DNS</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="1178" />
+        <location filename="../src/app/TerminalSession.cpp" line="1244" />
         <source>SSHFP: the host key does NOT match DNS</source>
         <translation>SSHFP: ключ сервера НЕ збігається з DNS</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="1178" />
+        <location filename="../src/app/TerminalSession.cpp" line="1244" />
         <source>SSHFP: no records in DNS</source>
         <translation>SSHFP: записів у DNS немає</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="1198" />
+        <location filename="../src/app/TerminalSession.cpp" line="1264" />
         <source>This computer · %1</source>
         <translation>Цей комп'ютер · %1</translation>
     </message>
     <message>
-        <location filename="../src/app/TerminalSession.cpp" line="1215" />
+        <location filename="../src/app/TerminalSession.cpp" line="1281" />
         <source>The shell ended (exit code %1).</source>
         <translation>Оболонку завершено (код виходу %1).</translation>
     </message>
@@ -8176,6 +8443,104 @@ libssh · libvterm · libsodium · Qt
         <location filename="../src/core/Minisign.cpp" line="67" />
         <source>Wrong signature of the trusted comment.</source>
         <translation>Неправильний підпис довіреного коментаря.</translation>
+    </message>
+</context>
+<context>
+    <name>pgp</name>
+    <message>
+        <location filename="../src/core/Pgp.cpp" line="116" />
+        <source>GnuPG (gpg) was not found. Install Gpg4win (Windows) or gnupg (Linux) and restart ShellWarden.</source>
+        <translation>GnuPG (gpg) не знайдено. Встановіть Gpg4win (Windows) або gnupg (Linux) і перезапустіть ShellWarden.</translation>
+    </message>
+    <message>
+        <location filename="../src/core/Pgp.cpp" line="160" />
+        <source>GnuPG does not run: %1</source>
+        <translation>GnuPG не запускається: %1</translation>
+    </message>
+    <message>
+        <location filename="../src/core/Pgp.cpp" line="177" />
+        <source>GnuPG could not list its keys: %1</source>
+        <translation>GnuPG не зміг показати свої ключі: %1</translation>
+    </message>
+    <message>
+        <location filename="../src/core/Pgp.cpp" line="253" />
+        <source>Not a PGP key fingerprint.</source>
+        <translation>Це не відбиток PGP-ключа.</translation>
+    </message>
+    <message>
+        <location filename="../src/core/Pgp.cpp" line="274" />
+        <source>GnuPG did not answer.</source>
+        <translation>GnuPG не відповів.</translation>
+    </message>
+    <message>
+        <location filename="../src/core/Pgp.cpp" line="276" />
+        <source>This PGP key cannot encrypt (expired, revoked or without an encryption subkey).</source>
+        <translation>Цим PGP-ключем не можна шифрувати (прострочений, відкликаний або без підключа шифрування).</translation>
+    </message>
+    <message>
+        <location filename="../src/core/Pgp.cpp" line="290" />
+        <source>This is not a PGP message.</source>
+        <translation>Це не PGP-повідомлення.</translation>
+    </message>
+    <message>
+        <location filename="../src/core/Pgp.cpp" line="305" />
+        <source>Cancelled.</source>
+        <translation>Скасовано.</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/core/Pgp.cpp" line="309" />
+        <source>No answer from GnuPG in %n minute(s): the PGP passphrase / PIN window was not answered.</source>
+        <translation><numerusform>GnuPG не відповів за %n хвилину: у вікні пароля PGP / PIN нічого не ввели.</numerusform><numerusform>GnuPG не відповів за %n хвилини: у вікні пароля PGP / PIN нічого не ввели.</numerusform><numerusform>GnuPG не відповів за %n хвилин: у вікні пароля PGP / PIN нічого не ввели.</numerusform></translation>
+    </message>
+    <message>
+        <location filename="../src/core/Pgp.cpp" line="355" />
+        <source>The PGP passphrase / PIN window was cancelled.</source>
+        <translation>Вікно пароля PGP / PIN скасовано.</translation>
+    </message>
+    <message>
+        <location filename="../src/core/Pgp.cpp" line="357" />
+        <source>The PIN of the card is blocked (too many wrong tries). Unblock it with the admin PIN / PUK (Kleopatra or gpg --card-edit).</source>
+        <translation>PIN картки заблоковано (забагато невдалих спроб). Розблокуйте його PIN адміністратора / PUK (Kleopatra або gpg --card-edit).</translation>
+    </message>
+    <message>
+        <location filename="../src/core/Pgp.cpp" line="359" />
+        <source>Wrong PGP passphrase or card PIN.</source>
+        <translation>Неправильний пароль PGP або PIN картки.</translation>
+    </message>
+    <message>
+        <location filename="../src/core/Pgp.cpp" line="361" />
+        <source>Plug in the YubiKey / smart card that holds the PGP key and try again.</source>
+        <translation>Вставте YubiKey / смарт-картку з PGP-ключем і спробуйте ще раз.</translation>
+    </message>
+    <message>
+        <location filename="../src/core/Pgp.cpp" line="363" />
+        <source>GnuPG cannot show its passphrase window (pinentry). Install Gpg4win (Windows) or pinentry-qt / pinentry-gnome3 (Linux).</source>
+        <translation>GnuPG не може показати вікно пароля (pinentry). Встановіть Gpg4win (Windows) або pinentry-qt / pinentry-gnome3 (Linux).</translation>
+    </message>
+    <message>
+        <location filename="../src/core/Pgp.cpp" line="365" />
+        <source>gpg-agent does not run.</source>
+        <translation>gpg-agent не запущено.</translation>
+    </message>
+    <message>
+        <location filename="../src/core/Pgp.cpp" line="367" />
+        <source>The PGP passphrase / PIN window timed out.</source>
+        <translation>Час очікування у вікні пароля PGP / PIN вичерпано.</translation>
+    </message>
+    <message>
+        <location filename="../src/core/Pgp.cpp" line="369" />
+        <source>The PGP secret key for this is not on this computer (or its YubiKey / smart card is not plugged in).</source>
+        <translation>Секретного PGP-ключа для цього немає на цьому комп'ютері (або його YubiKey / смарт-картку не вставлено).</translation>
+    </message>
+    <message>
+        <location filename="../src/core/Pgp.cpp" line="374" />
+        <source>GnuPG failed.</source>
+        <translation>Помилка GnuPG.</translation>
+    </message>
+    <message>
+        <location filename="../src/core/Pgp.cpp" line="374" />
+        <source>GnuPG: %1</source>
+        <translation>GnuPG: %1</translation>
     </message>
 </context>
 </TS>

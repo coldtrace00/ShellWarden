@@ -1,4 +1,7 @@
 #pragma once
+#include <atomic>
+#include <functional>
+#include <memory>
 
 #include "ProxyChecker.h"
 #include "SessionListModel.h"
@@ -58,6 +61,9 @@ class AppController : public QObject
     Q_PROPERTY(QStringList monospaceFonts READ monospaceFonts CONSTANT)
     Q_PROPERTY(QString defaultFont READ defaultFont CONSTANT)
     Q_PROPERTY(QString dataDir READ dataDir CONSTANT)
+    // A key operation that waits for GnuPG (PGP passphrase / YubiKey) runs in the
+    // background; keyJobDone(op, id, error) reports the end.
+    Q_PROPERTY(bool keyJobRunning READ keyJobRunning NOTIFY keyJobChanged)
     Q_PROPERTY(QString vaultPath READ vaultPath CONSTANT)
     Q_PROPERTY(bool portable READ portable CONSTANT)
     Q_PROPERTY(bool serialAvailable READ serialAvailable CONSTANT)
@@ -167,6 +173,20 @@ public:
                                             const QString &confirm, bool saveNew, const QString &masterPassword = {});
     // What the passphrase dialog needs: {encrypted, saved, protected}.
     Q_INVOKABLE QVariantMap keyPassphraseState(const QString &id) const;
+
+    // Extra PGP layer for chosen keys (GnuPG; the PGP secret key stays in GnuPG
+    // or on a YubiKey). {available, program, version, error}
+    Q_INVOKABLE QVariantMap pgpInfo() const;
+    // {keys: [{fingerprint, keyId, userId, algorithm, created, expires, hasSecret, card}], error}
+    Q_INVOKABLE QVariantMap pgpKeys() const;
+    // Encrypts the key's private part to that PGP key, after a test decryption
+    // (GnuPG asks for the PGP passphrase / PIN once). Runs in the background:
+    // "" = started (see keyJobDone), otherwise the error.
+    Q_INVOKABLE QString pgpProtectKey(const QString &id, const QString &fingerprint, const QString &masterPassword = {});
+    // Removes the PGP layer again (GnuPG asks once). Background, like above.
+    Q_INVOKABLE QString pgpUnprotectKey(const QString &id, const QString &masterPassword = {});
+    Q_INVOKABLE void cancelKeyJob();
+    bool keyJobRunning() const { return m_keyJobRunning; }
     Q_INVOKABLE void renameKey(const QString &id, const QString &name);
     Q_INVOKABLE void deleteKey(const QString &id);
     Q_INVOKABLE QString publicKeyLine(const QString &id) const;
@@ -287,6 +307,9 @@ signals:
     void torStatusReady(const QVariantMap &info);
     // Before connecting to a host with "ask the master password": QML shows the dialog.
     void connectChallenge(const QString &hostId, const QString &label);
+    void keyJobChanged();
+    // op: "pgp-add" | "pgp-remove" | "export" | "passphrase"
+    void keyJobDone(const QString &op, const QString &id, const QString &error);
 
 protected:
     bool eventFilter(QObject *obj, QEvent *event) override;
@@ -328,6 +351,24 @@ private:
     static bool isSealed(const QJsonObject &o, const QString &field = {});
     bool hostNeedsMaster(const QJsonObject &host) const;
     QByteArray protectPublicKey() const;
+    // the key's private text (maybe a PGP message) and saved passphrase, opened
+    // with the master password when protected; "" or the error
+    QString openKeyFields(const QJsonObject &k, const QString &master, QByteArray *keyText, QString *savedPass) const;
+    // what is stored for the private key now (to notice a change while GnuPG ran)
+    static QString keySnapshot(const QJsonObject &k);
+    // writes a new private text; edit() may change other fields; re-sealed when
+    // the key is protected. "" or the error (nothing changed then).
+    QString replaceKeyText(const QString &id, const QString &snapshot, const QByteArray &text,
+                           const std::function<void(QJsonObject &)> &edit);
+    // work() runs on a background thread (it may wait for GnuPG), then finish()
+    // on this thread; both get the same bytes, which are wiped afterwards
+    using KeyWork = std::function<QString(QByteArray &, const std::function<bool()> &cancelled)>;
+    void runKeyJob(const QString &op, const QString &id, QByteArray input,
+                   KeyWork work, std::function<QString(QByteArray &)> finish);
+    QString finishPassphraseChange(const QString &id, const QString &snapshot, QByteArray &plainKey, QString oldPass,
+                                   const QString &newPassphrase, bool saveNew, bool wasEncrypted, const QString &pgpFingerprint);
+    bool m_keyJobRunning = false;
+    std::shared_ptr<std::atomic<bool>> m_keyJobCancel;
     // protectedOk: the master password was given for this run; opened: the protected secrets it opened
     BatchRunner::Job batchJob(const QString &hostId, bool protectedOk = false, const QHash<QString, QString> &opened = {}) const;
     void onBatchFinished();

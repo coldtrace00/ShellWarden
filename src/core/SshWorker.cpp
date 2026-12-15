@@ -6,6 +6,8 @@
 #include "KnownHosts.h"
 #include "SecureBytes.h"
 #include "AgentClient.h"
+#include "BackgroundThreads.h"
+#include "Pgp.h"
 
 #include <QElapsedTimer>
 #include <QFile>
@@ -40,6 +42,46 @@ SshWorker::SshWorker(QObject *parent) : QObject(parent) { m_clock.start(); }
 
 SshWorker::~SshWorker() { cleanup(); }
 
+bool SshWorker::openPgpKeys()
+{
+    const auto cancelled = [this] { return m_abortWaits.load() || bgthreads::stopping(); };
+    struct Item { QByteArray *key; bool *pgp; QString what; };
+    const Item items[] = {
+        {&m_p.jump.privateKey, &m_p.jump.privateKeyPgp, tr("the jump host's key")},
+        {&m_p.privateKey, &m_p.privateKeyPgp, m_p.keyName.isEmpty() ? tr("the key") : tr("key \"%1\"").arg(m_p.keyName)},
+    };
+    for (const Item &it : items) {
+        if (!*it.pgp)
+            continue;
+        if (it.key == &m_p.jump.privateKey && !m_p.jump.enabled)
+            continue;
+        emit status(tr("Decrypting %1 with PGP: enter the PGP passphrase or the card PIN (and touch the YubiKey) in the GnuPG window…")
+                        .arg(it.what));
+        QByteArray plain;
+        QString err;
+        const bool ok = pgp::decrypt(*it.key, &plain, &err, cancelled);
+        secure::wipe(*it.key);
+        if (!ok) {
+            if (!m_abortWaits.load())
+                fail(tr("PGP: %1").arg(err));
+            else
+                fail(tr("Disconnected."));
+            return false;
+        }
+        if (!plain.trimmed().startsWith("-----BEGIN") && !plain.trimmed().startsWith("PuTTY-User-Key-File")) {
+            secure::wipe(plain);
+            fail(tr("PGP: the decrypted text is not a private key."));
+            return false;
+        }
+        *it.key = plain;
+        secure::wipe(plain);
+        *it.pgp = false;
+        if (it.key == &m_p.privateKey)
+            m_keyWasPgp = true;   // for the journal
+    }
+    return true;
+}
+
 void SshWorker::start(const ConnectParams &params)
 {
     m_p = params;
@@ -48,6 +90,10 @@ void SshWorker::start(const ConnectParams &params)
         fail(tr("Kill switch is on and this host has no proxy. Direct connection blocked."));
         return;
     }
+    // before any connection: the GnuPG window may take a while, and a server
+    // would drop a login that waits that long
+    if ((m_p.privateKeyPgp || (m_p.jump.enabled && m_p.jump.privateKeyPgp)) && !openPgpKeys())
+        return;
 
     m_session = ssh_new();
     if (!m_session) {
@@ -366,6 +412,8 @@ bool SshWorker::tryPublicKey()
         }
         keyText = m_p.keyName.isEmpty() ? tr("key %1").arg(keyText)
                                          : tr("key \"%1\" (%2)").arg(m_p.keyName, keyText);
+        if (m_keyWasPgp)
+            keyText += tr(", opened with PGP");
     }
     if (rc == SSH_AUTH_SUCCESS) {
         m_authSteps << keyText;
@@ -764,6 +812,7 @@ void SshWorker::pump()
     pumpTransfers();
     pumpAgentChannels();
     pumpMonitor();
+    pumpCwd();
     pumpAddress();
     if (m_done)
         return;
@@ -872,6 +921,7 @@ void SshWorker::cleanup()
         ssh_channel_free(m_monCh);
         m_monCh = nullptr;
     }
+    closeCwd();
     for (AgentChan &a : m_agentChans) {
         if (ssh_channel_is_open(a.ch))
             ssh_channel_close(a.ch);
@@ -942,6 +992,98 @@ void SshWorker::stopMonitor()
     ssh_channel_free(m_monCh);
     m_monCh = nullptr;
     m_monBuf.clear();
+}
+
+// The shell in the terminal runs in its own process on the server; another
+// channel cannot ask it where it is. What it can do: every process started for
+// this SSH connection carries the same $SSH_CONNECTION (our address and port),
+// and only the ones on the terminal have $SSH_TTY. Of those, the one in the
+// foreground of the terminal is the shell at its prompt (or the program it
+// runs), and /proc/<pid>/cwd is its folder. Only processes of the same user
+// can be read, which is exactly what we want.
+static const char kCwdLoop[] =
+    "while read -r _; do\n"
+    "  best=; last=\n"
+    "  for e in $(grep -lF \"SSH_CONNECTION=$SSH_CONNECTION\" /proc/[0-9]*/environ 2>/dev/null); do\n"
+    "    d=${e%/environ}\n"
+    "    grep -qF SSH_TTY= \"$e\" 2>/dev/null || continue\n"
+    "    s=$(cat \"$d/stat\" 2>/dev/null) || continue\n"
+    "    set -- ${s##*) }\n"
+    "    last=$d\n"
+    "    [ \"$3\" = \"$6\" ] && best=$d\n"
+    "  done\n"
+    "  [ -n \"$best\" ] || best=$last\n"
+    "  [ -n \"$best\" ] && readlink \"$best/cwd\" 2>/dev/null\n"
+    "  echo @END\n"
+    "done\n";
+
+void SshWorker::requestCwd()
+{
+    if (!m_session || m_done || !m_channel || m_cwdUnsupported) {
+        emit cwdSeen(QString());
+        return;
+    }
+    if (!m_cwdCh) {
+        // sh -c '…': the script comes as base64 (any login shell, also fish, passes
+        // a single-quoted word through), and stdin stays the channel for `read`.
+        const QByteArray cmd = "sh -c 'eval \"$(echo " + QByteArray(kCwdLoop).toBase64() + " | base64 -d)\"'";
+        ssh_channel ch = ssh_channel_new(m_session);
+        if (!ch || ssh_channel_open_session(ch) != SSH_OK || ssh_channel_request_exec(ch, cmd.constData()) != SSH_OK) {
+            if (ch)
+                ssh_channel_free(ch);
+            m_cwdUnsupported = true;
+            emit cwdSeen(QString());
+            return;
+        }
+        m_cwdCh = ch;
+        m_cwdBuf.clear();
+    }
+    if (ssh_channel_write(m_cwdCh, "\n", 1) == SSH_ERROR) {
+        closeCwd();
+        emit cwdSeen(QString());
+    }
+}
+
+void SshWorker::closeCwd()
+{
+    if (!m_cwdCh)
+        return;
+    if (ssh_channel_is_open(m_cwdCh)) {
+        ssh_channel_send_eof(m_cwdCh);
+        ssh_channel_close(m_cwdCh);
+    }
+    ssh_channel_free(m_cwdCh);
+    m_cwdCh = nullptr;
+    m_cwdBuf.clear();
+}
+
+void SshWorker::pumpCwd()
+{
+    if (!m_cwdCh)
+        return;
+    char buf[4096];
+    for (int guard = 0; guard < 4; ++guard) {
+        const int n = ssh_channel_read_nonblocking(m_cwdCh, buf, sizeof buf, 0);
+        if (n <= 0)
+            break;
+        m_cwdBuf.append(buf, n);
+    }
+    ssh_channel_read_nonblocking(m_cwdCh, buf, sizeof buf, 1);   // stderr is not used
+    int end;
+    while ((end = m_cwdBuf.indexOf("@END\n")) >= 0) {
+        const QString path = QString::fromUtf8(m_cwdBuf.left(end)).trimmed();
+        m_cwdBuf.remove(0, end + 5);
+        // one absolute path on one line, nothing else
+        emit cwdSeen(path.startsWith(QLatin1Char('/')) && !path.contains(QLatin1Char('\n')) && path.size() < 4096
+                         ? path : QString());
+    }
+    if (m_cwdBuf.size() > 64 * 1024)
+        m_cwdBuf.clear();
+    if (ssh_channel_is_eof(m_cwdCh) || ssh_channel_is_closed(m_cwdCh)) {
+        closeCwd();
+        m_cwdUnsupported = true;   // no sh / grep on this server (e.g. Windows OpenSSH)
+        emit cwdSeen(QString());
+    }
 }
 
 void SshWorker::pumpMonitor()

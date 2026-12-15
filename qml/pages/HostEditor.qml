@@ -376,7 +376,7 @@ Drawer {
                             const items = [qsTr("None")]
                             for (let i = 0; i < App.keys.count; ++i) {
                                 const k = App.keys.get(i)
-                                items.push(k.name + "  ·  " + k.type)
+                                items.push(k.name + "  ·  " + k.type + (k.pgpFingerprint ? "  ·  PGP" : ""))
                             }
                             return items
                         }
@@ -400,9 +400,10 @@ Drawer {
                         text: {
                             if (keyBox.currentIndex <= 0) return ""
                             const k = App.keys.get(keyBox.currentIndex - 1)
-                            if (!k.encrypted) return qsTr("Key has no passphrase.")
-                            return k.hasPassphrase ? qsTr("Passphrase saved in the vault — no prompt.")
-                                                   : qsTr("Passphrase will be asked on connect (you can save it then).")
+                            const pgp = k.pgpFingerprint ? " " + qsTr("Also encrypted with PGP: GnuPG asks for the PGP passphrase / YubiKey PIN on connect.") : ""
+                            if (!k.encrypted) return qsTr("Key has no passphrase.") + pgp
+                            return (k.hasPassphrase ? qsTr("Passphrase saved in the vault — no prompt.")
+                                                    : qsTr("Passphrase will be asked on connect (you can save it then).")) + pgp
                         }
                         color: Theme.textFaint
                         font.pixelSize: 11

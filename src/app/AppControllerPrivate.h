@@ -54,6 +54,7 @@ inline const QVariantMap &settingDefaults()
         {QStringLiteral("monitorInterval"), 5},                   // seconds
         {QStringLiteral("monitorItems"), QStringLiteral("cpu,ram,disk,uptime,net")},   // also: load, swap
         {QStringLiteral("lastLockMinutes"), 15},                   // restored when "never lock" is unticked
+        {QStringLiteral("sftpFollowTerminal"), true},             // the file panel goes where the shell is (cd)
     };
     return d;
 }

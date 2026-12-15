@@ -79,6 +79,10 @@ class TerminalSession : public QObject
     Q_PROPERTY(bool broadcast READ broadcast WRITE setBroadcast NOTIFY broadcastChanged)
     Q_PROPERTY(int broadcastCount READ broadcastCount NOTIFY broadcastChanged)
     Q_PROPERTY(QString recordingPath READ recordingPath NOTIFY recordingChanged)
+    // The folder the shell in the terminal is in ("" = not known yet / the server
+    // cannot tell). Kept up to date while followCwd is on (the file panel is open).
+    Q_PROPERTY(QString remoteCwd READ remoteCwd NOTIFY cwdChanged)
+    Q_PROPERTY(bool followCwd READ followCwd WRITE setFollowCwd NOTIFY cwdChanged)
 
 public:
     enum State { Preparing = 0, Connecting, HostKeyPrompt, SecretPrompt, Connected, Closed };
@@ -182,6 +186,11 @@ public:
     Q_INVOKABLE int download(const QString &remote, const QUrl &localFolder);
     Q_INVOKABLE int upload(const QUrl &localFile, const QString &remoteFolder);
     Q_INVOKABLE void cancelTransfer(int id);
+    // Ask the server where the terminal's shell is now (-> cwdChanged / cwdReported).
+    Q_INVOKABLE void refreshCwd();
+    QString remoteCwd() const { return m_remoteCwd; }
+    bool followCwd() const { return m_followCwd; }
+    void setFollowCwd(bool on);
     Q_INVOKABLE void clearFinishedTransfers();
 
     // Tunnels at runtime: type "L" | "R" | "D"
@@ -224,6 +233,8 @@ signals:
     void forwardsChanged();
     void monitorChanged();
     void transfersChanged();
+    void cwdChanged();
+    void cwdReported(const QString &path);   // every answer, also an unchanged or empty one
     void sftpListed(int reqId, const QString &path, const QVariantList &entries, const QString &error);
     void sftpDone(int reqId, const QString &error);
     void sftpFileRead(int reqId, const QString &path, const QString &text, bool binary, const QString &error);
@@ -297,6 +308,12 @@ private:
     QString m_jumpLabel;
     QString m_expectedIp, m_expectedLocation, m_expectedCountry;
     QString m_seenIp, m_seenPort, m_serverIp;
+    QString m_remoteCwd;
+    bool m_followCwd = false;
+    bool m_cwdArmed = false;       // an Enter was sent: ask once the output settles
+    QTimer *m_cwdQuiet = nullptr;  // output quiet for a moment after the Enter
+    QTimer *m_cwdMax = nullptr;    // or at the latest after this
+    void armCwdProbe();
 
     QVariantList m_forwards;
     struct TransferInfo
